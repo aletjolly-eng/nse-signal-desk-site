@@ -12,6 +12,7 @@
     { id: "screen_rsi", label: "RSI_Based Screener" },
     { id: "screen_both", label: "Both Logics" },
     { id: "dmi", label: "DMI_RSI_WMA" },
+    { id: "gapgo", label: "GapGo" },
     { id: "indices", label: "NSE Indices" },
     { id: "fo", label: "F&O" },
     { id: "strategy", label: "Strategy Research" },
@@ -103,6 +104,7 @@
     if (id === "screen_pv") return ` <span class="badge">${c.matched_price_volume + c.matched_both}</span>`;
     if (id === "screen_rsi") return ` <span class="badge">${c.matched_rsi_based + c.matched_both}</span>`;
     if (id === "screen_both") return ` <span class="badge">${c.matched_both}</span>`;
+    if (id === "gapgo" && STATE.snapshot.gap_go) return ` <span class="badge">${STATE.snapshot.gap_go.new.length}</span>`;
     if (id === "dmi" && STATE.snapshot.dmi_rsi_wma) {
       const syms = new Set(Object.values(STATE.snapshot.dmi_rsi_wma.lists).flat().map(r => r.symbol));
       return ` <span class="badge">${syms.size}</span>`;
@@ -186,7 +188,7 @@
       screen_pv: () => renderScreener("Price_Volume", "Price_Volume Screener", r => r.logic_matched === "Price_Volume" || r.logic_matched === "Both"),
       screen_rsi: () => renderScreener("RSI_Based", "RSI_Based Screener", r => r.logic_matched === "RSI_Based" || r.logic_matched === "Both"),
       screen_both: () => renderScreener("Both", "Both Logics", r => r.logic_matched === "Both"),
-      dmi: renderDmiRsiWma, indices: renderIndices, fo: renderOptionsChain, strategy: renderStrategy, news: renderNews, company: renderCompany, methodology: renderMethodology,
+      dmi: renderDmiRsiWma, gapgo: renderGapGo, indices: renderIndices, fo: renderOptionsChain, strategy: renderStrategy, news: renderNews, company: renderCompany, methodology: renderMethodology,
     };
     el.innerHTML = `<div class="view active" id="view-inner"></div>`;
     document.getElementById("view-inner").innerHTML = renderers[STATE.tab] ? renderers[STATE.tab]() : "";
@@ -1523,6 +1525,138 @@
         ${optionStrikeCells(r.symbol, r.fo_eligible)}
       </tr>`).join("")}</tbody></table></div>
       <div class="stat-sub" style="margin:-8px 0 14px">Cross columns: ${unit} the cross happened (latest = on the most recent ${tf === "daily" ? "session" : "weekly bar"}).</div>`;
+  }
+
+  /* ================= GAPGO ================= */
+  /* Gap-and-go signals (src/gap_go.py) + the portfolio backtest (scripts/backtest_gapgo.py), replicating
+     the user's TradingView/Pine setup study. Signals are calculated, not recommendations. */
+  function renderGapGo() {
+    const g = STATE.snapshot?.gap_go;
+    if (!g) return `<div class="section-title"><h2>GapGo</h2></div><div class="banner warn">Not present in this snapshot — refresh to populate (this is a new section).</div>`;
+    const p = g.params, bt = g.backtest;
+    const pf = bt?.all?.profit_factor;
+    return `
+      <div class="section-title"><h2>GapGo</h2><span class="hint">calculated signals · daily bars as of ${esc(g.as_of || "n/a")}</span></div>
+      <div class="banner info"><div>
+        <b>Signal:</b> a stock opens at least ${p.gap_pct}% above the previous close <i>and</i> closes above its open (the gap held
+        through the day). <b>Trade rule, as backtested:</b> buy at the next session's open, sell at the open ${p.hold_bars} sessions
+        later, no stop-loss. In your TradingView setup study this was the only one of 11 setups that beat the baseline 10-day
+        return in all four in-sample / out-of-sample cuts. These are calculated signals, not recommendations.
+      </div></div>
+      <div class="grid grid-4">
+        <div class="card"><div class="stat-label">Scanned</div><div class="stat-value">${fmt.int(g.scanned)}</div><div class="stat-sub">of ${fmt.int(g.scanned_of)} in universe (enough history)</div></div>
+        <div class="card"><div class="stat-label" style="color:var(--pos)">New signals</div><div class="stat-value">${g.new.length}</div><div class="stat-sub">on ${esc(g.as_of || "n/a")} · entry at next open</div></div>
+        <div class="card"><div class="stat-label">In holding window</div><div class="stat-value">${g.active.length}</div><div class="stat-sub">signalled in the last ${p.hold_bars} sessions, not yet exited</div></div>
+        <div class="card"><div class="stat-label">Backtest (Nifty 50, 2016–2026)</div><div class="stat-value">${pf != null ? "PF " + pf : "n/a"}</div><div class="stat-sub">${bt ? `${bt.all.trades} trades · ${bt.all.win_rate}% wins · ${bt.all.avg_net_pct}%/trade net` : "backtest report not found"}</div></div>
+      </div>
+
+      <div class="section-title" style="margin-top:26px"><h2 style="color:var(--pos)">1 — New signals (entry at next open)</h2></div>
+      ${gapNewTable(g)}
+
+      <div class="section-title" style="margin-top:26px"><h2>2 — Inside the ${p.hold_bars}-session holding window</h2>
+        <span class="hint">entered at the open after the signal; exit at the open ${p.hold_bars} sessions after entry</span></div>
+      ${gapActiveTable(g)}
+
+      <div class="section-title" style="margin-top:26px"><h2>3 — Backtest</h2></div>
+      ${gapBacktest(bt)}
+    `;
+  }
+
+  // Every sortable cell carries its raw value in data-sort (numbers / ISO dates), and numeric headers say so
+  // explicitly, so sorting never depends on parsing the formatted text ("+2.31%", "next open", "1,234.50").
+  const NUMH = (label, title = "") => `<th class="num" data-numeric="1"${title ? ` title="${title}"` : ""}>${label}</th>`;
+  const TXTH = label => `<th class="txt" data-numeric="0">${label}</th>`;
+  const numCell = (v, text, cls = "") => `<td class="num ${cls}" data-sort="${v ?? -1e15}">${v == null ? '<span class="na">n/a</span>' : text}</td>`;
+
+  function gapSplit(rows, renderTable, emptyText) {
+    const fo = rows.filter(r => r.fo_eligible), other = rows.filter(r => !r.fo_eligible);
+    const part = (title, list) => `<div class="section-title" style="margin-top:12px"><h3 style="margin:0">${title} — ${list.length}</h3></div>
+      ${list.length ? renderTable(list) : `<div class="na" style="margin-bottom:8px">${emptyText}</div>`}`;
+    return part("F&amp;O stocks", fo) + part("Non-F&amp;O stocks", other);
+  }
+
+  function gapNewTable(g) {
+    if (!g.new.length) return `<div class="na">No stocks gapped up ${g.params.gap_pct}%+ and closed above the open on ${esc(g.as_of || "the latest session")}.</div>`;
+    return gapSplit(g.new, rows => `<div class="table-wrap"><table>
+      <thead><tr>${TXTH("Symbol")}${TXTH("Company")}${TXTH("Sector")}
+        ${NUMH("Prev close")}${NUMH("Open")}${NUMH("Close")}
+        ${NUMH("Gap %", "Open vs previous close")}${NUMH("Open→close %", "Close vs open")}
+        ${NUMH("Vol ×", "Signal-day volume ÷ prior 20-session average")}</tr></thead>
+      <tbody>${rows.map(r => `<tr data-open-symbol="${esc(r.symbol)}">
+        <td class="txt"><b>${esc(r.symbol)}</b></td><td class="txt">${esc(r.company)}</td><td class="txt">${esc(r.sector)}</td>
+        ${numCell(r.prev_close, fmt.num(r.prev_close))}${numCell(r.open, fmt.num(r.open))}${numCell(r.close, fmt.num(r.close))}
+        ${numCell(r.gap_pct, fmt.pct(r.gap_pct), "up")}${numCell(r.body_pct, fmt.pct(r.body_pct), "up")}
+        ${numCell(r.vol_mult, fmt.num(r.vol_mult) + "×")}
+      </tr>`).join("")}</tbody></table></div>`, "No new signals in this group.");
+  }
+
+  function gapActiveTable(g) {
+    if (!g.active.length) return `<div class="na">No earlier signals are still inside their holding window.</div>`;
+    return gapSplit(g.active, rows => `<div class="table-wrap"><table>
+      <thead><tr>${TXTH("Symbol")}${TXTH("Company")}${TXTH("Sector")}
+        ${TXTH("Signal day")}${NUMH("Gap %")}${TXTH("Entry day")}${NUMH("Entry (open)")}
+        ${NUMH("Last close")}${NUMH("Return %")}${NUMH("Sessions held")}${NUMH("Exit", "Sessions until the exit open")}</tr></thead>
+      <tbody>${rows.map(r => `<tr data-open-symbol="${esc(r.symbol)}">
+        <td class="txt"><b>${esc(r.symbol)}</b></td><td class="txt">${esc(r.company)}</td><td class="txt">${esc(r.sector)}</td>
+        <td class="txt" data-sort="${esc(r.signal_date)}">${esc(r.signal_date)}</td>${numCell(r.gap_pct, fmt.pct(r.gap_pct))}
+        <td class="txt" data-sort="${esc(r.entry_date)}">${esc(r.entry_date)}</td>${numCell(r.entry_price, fmt.num(r.entry_price))}
+        ${numCell(r.last_close, fmt.num(r.last_close))}${numCell(r.return_pct, fmt.pct(r.return_pct), fmt.cls(r.return_pct))}
+        ${numCell(r.sessions_held, r.sessions_held)}
+        ${numCell(r.sessions_left, r.sessions_left === 0 ? "next open" : `in ${r.sessions_left} session${r.sessions_left === 1 ? "" : "s"}`)}
+      </tr>`).join("")}</tbody></table></div>`, "No open trades in this group.") +
+      `<div class="stat-sub" style="margin-top:6px">Return % = last close vs the entry open, before costs (the backtest charges 0.19% per side).
+        A stock can appear twice if it signalled again while an earlier trade was still open; each is a separate trade.</div>`;
+  }
+
+  function gapEquitySvg(points) {
+    if (!points?.length) return "";
+    const W = 640, H = 150, P = 6, vals = points.map(p => p[1]);
+    const lo = Math.min(...vals), hi = Math.max(...vals);
+    const x = i => P + i * (W - 2 * P) / (points.length - 1), y = v => H - P - (v - lo) / ((hi - lo) || 1) * (H - 2 * P);
+    const isIdx = points.findIndex(p => p[0] > "2023-07");
+    return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;max-width:${W}px;height:auto;display:block" role="img" aria-label="Backtest equity curve">
+      ${isIdx > 0 ? `<line x1="${x(isIdx)}" x2="${x(isIdx)}" y1="${P}" y2="${H - P}" stroke="var(--border)" stroke-dasharray="3 3"/>
+        <text x="${x(isIdx) + 4}" y="${P + 10}" font-size="10" fill="var(--text-faint)">out-of-sample →</text>` : ""}
+      <polyline fill="none" stroke="var(--accent)" stroke-width="1.6" points="${points.map((p, i) => `${x(i).toFixed(1)},${y(p[1]).toFixed(1)}`).join(" ")}"/>
+      <text x="${P}" y="${H - P - 2}" font-size="10" fill="var(--text-faint)">${esc(points[0][0])}</text>
+      <text x="${W - P}" y="${H - P - 2}" font-size="10" text-anchor="end" fill="var(--text-faint)">${esc(points[points.length - 1][0])} · ₹1 → ₹${vals[vals.length - 1].toFixed(2)}</text>
+    </svg>`;
+  }
+
+  function gapBacktest(bt) {
+    if (!bt) return `<div class="banner warn">Backtest report not found (data/raw/backtest_gapgo_report.json) — run scripts/backtest_gapgo.py.</div>`;
+    const s = bt.study_reference, r = bt.rules, tv = bt.tv_crosscheck;
+    const row = (label, ours, study) => `<tr><td class="txt">${label}</td><td class="num">${ours ?? "n/a"}</td><td class="num">${study ?? "n/a"}</td></tr>`;
+    return `
+      <div class="stat-sub" style="margin-bottom:8px">${esc(r.universe)}, ${esc(r.start)} → ${esc(r.end)}; in-sample to ${esc(r.is_end)}, out-of-sample after.
+        ${r.slots} equal slots, ${r.cost_per_side_pct}% cost per side, idle cash earns nothing. Data: ${esc(r.data)}.</div>
+      <div class="table-wrap" style="max-width:760px"><table style="min-width:0" data-no-sort="1">
+        <thead><tr><th class="txt">Metric</th><th class="num">This site's replication</th><th class="num">Your TradingView study</th></tr></thead>
+        <tbody>
+          ${row("Trades", bt.all.trades, s.trades)}
+          ${row("Win rate", bt.all.win_rate + "%", s.win_rate + "%")}
+          ${row("Profit factor (all / in-sample / out-of-sample)", `${bt.all.profit_factor} / ${bt.is.profit_factor} / ${bt.oos.profit_factor}`, `${s.profit_factor} / ${s.is_pf} / ${s.oos_pf}`)}
+          ${row("Average net return per trade", bt.all.avg_net_pct + "%", s.avg_net_pct + "%")}
+          ${row("t-statistic", bt.all.t_stat, "≈4.7")}
+          ${row("CAGR (strategy vs NIFTY 50)", `${bt.cagr_pct}% vs ${bt.nifty_cagr_pct}%`, `${s.cagr_pct}% vs ${s.nifty_cagr_pct}%`)}
+          ${row("Out-of-sample CAGR (strategy vs NIFTY 50)", `${bt.oos_cagr_pct}% vs ${bt.oos_nifty_cagr_pct}%`, `${s.oos_cagr_pct}% vs ${s.oos_nifty_cagr_pct}%`)}
+          ${row("Max drawdown, month-end (strategy vs NIFTY 50)", `${bt.max_dd_month_end_pct}% vs ${bt.nifty_max_dd_month_end_pct}%`, `${s.max_dd_pct}% vs ${s.nifty_max_dd_pct}%`)}
+          ${row("Time in market (exposure)", bt.exposure_pct + "%", s.exposure_pct + "%")}
+        </tbody></table></div>
+      <h4 style="margin:16px 0 4px">Equity curve (this site's replication, month-end, ₹1 start)</h4>
+      ${gapEquitySvg(bt.equity_monthly)}
+      <div class="banner info" style="margin-top:14px"><div>
+        <b>TradingView cross-check:</b> the study verified ${esc(tv.symbol)} trade-by-trade in Pine (${tv.tv_trades} trades, ${tv.tv_wins} wins,
+        one position at a time). The same rule on this site's data gives ${tv.our_trades} trades and ${tv.our_wins} wins. Spot-checked
+        TradingView's own bars for one gap day (${esc(tv.symbol)}, 30 May 2016: open 100 vs prior close 91.90 = +8.81%), which matches.
+        The small differences elsewhere come from Yahoo vs TradingView prices and from the study's own runs (2 books of 25 symbols).
+      </div></div>
+      <div class="banner warn"><div>
+        <b>Caveats:</b> the universe is <i>today's</i> Nifty 50, so stocks that dropped out of the index are missing (survivorship bias,
+        flatters results). The strategy trails NIFTY 50 over the full period (it is only in the market about a quarter of the time),
+        but drew down far less and beat it out of sample. No stop-loss. In the study, a 20-day hold scored better but was chosen after
+        seeing results, so it is not used here. Past backtest results do not guarantee future returns.
+      </div></div>`;
   }
 
   /* ================= NEWS & FILINGS ================= */
