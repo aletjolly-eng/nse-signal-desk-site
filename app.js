@@ -10,9 +10,9 @@
     { id: "sectors", label: "Sector Rankings" },
     { id: "screen_pv", label: "Price_Volume Screener" },
     { id: "screen_rsi", label: "RSI_Based Screener" },
-    { id: "screen_both", label: "Both Logics" },
     { id: "dmi", label: "DMI_RSI_WMA" },
     { id: "gapgo", label: "GapGo" },
+    { id: "all_logics", label: "All Logics" },
     { id: "indices", label: "NSE Indices" },
     { id: "fo", label: "F&O" },
     { id: "strategy", label: "Strategy Research" },
@@ -103,7 +103,7 @@
     if (id === "sectors") return ` <span class="badge">${STATE.snapshot.sector_rankings.ranked.length}</span>`;
     if (id === "screen_pv") return ` <span class="badge">${c.matched_price_volume + c.matched_both}</span>`;
     if (id === "screen_rsi") return ` <span class="badge">${c.matched_rsi_based + c.matched_both}</span>`;
-    if (id === "screen_both") return ` <span class="badge">${c.matched_both}</span>`;
+    if (id === "all_logics") return ` <span class="badge">${allLogicsSets().all.length}</span>`;
     if (id === "gapgo" && STATE.snapshot.gap_go) return ` <span class="badge">${STATE.snapshot.gap_go.new.length}</span>`;
     if (id === "dmi" && STATE.snapshot.dmi_rsi_wma) {
       const syms = new Set(Object.values(STATE.snapshot.dmi_rsi_wma.lists).flat().map(r => r.symbol));
@@ -187,7 +187,7 @@
       overview: renderOverview, sectors: renderSectors,
       screen_pv: () => renderScreener("Price_Volume", "Price_Volume Screener", r => r.logic_matched === "Price_Volume" || r.logic_matched === "Both"),
       screen_rsi: () => renderScreener("RSI_Based", "RSI_Based Screener", r => r.logic_matched === "RSI_Based" || r.logic_matched === "Both"),
-      screen_both: () => renderScreener("Both", "Both Logics", r => r.logic_matched === "Both"),
+      all_logics: renderAllLogics,
       dmi: renderDmiRsiWma, gapgo: renderGapGo, indices: renderIndices, fo: renderOptionsChain, strategy: renderStrategy, news: renderNews, company: renderCompany, methodology: renderMethodology,
     };
     el.innerHTML = `<div class="view active" id="view-inner"></div>`;
@@ -217,6 +217,13 @@
       const sym = ocEl.dataset.toggleOptionChain;
       STATE.expandedOptionChain = STATE.expandedOptionChain === sym ? null : sym;
       renderView();
+      return;
+    }
+    const ovEl = e.target.closest("[data-overlap]");
+    if (ovEl) {
+      STATE.allLogicsSel = ovEl.dataset.overlap;
+      renderView();
+      document.getElementById("all-logics-results")?.scrollIntoView({ block: "start", behavior: "smooth" });
       return;
     }
     const foEl = e.target.closest("[data-select-fo-stock]");
@@ -659,7 +666,7 @@
     `;
   }
 
-  function screenerTable(rows, containerId, sectors, withOptions) {
+  function screenerTable(rows, containerId, sectors, withOptions, extra) {
     return `
       <div id="${containerId}">
         <div class="toolbar">
@@ -683,10 +690,11 @@
             <th class="num" data-key="rsi_daily" data-numeric="1">RSI(14) d</th><th class="num" data-key="rsi_1h" data-numeric="1">RSI(14) 1h</th>
             <th class="num" data-key="pe" data-numeric="1">P/E</th>
             ${dmiHeaders()}
+            ${extra ? extra.headers : ""}
             ${withOptions ? optionStrikeHeaders() : ""}
           </tr></thead>
           <tbody>
-            ${rows.map(w => screenerRow(w, withOptions)).join("")}
+            ${rows.map(w => screenerRow(w, withOptions, extra)).join("")}
           </tbody>
         </table>
         </div>
@@ -801,7 +809,7 @@
       <div class="stat-sub" style="margin-top:4px">▲/▼ = current side; d / w = sessions / weeks since it crossed there (0 = latest bar). Signal = passes the full DMI_RSI_WMA screen.</div>`;
   }
 
-  function screenerRow(w, withOptions) {
+  function screenerRow(w, withOptions, extra) {
     const v = w.volume || {}, b = w.breakout || {};
     const NA = -1e15; // sentinel so "n/a" rows sort to the bottom, never silently as zero
     // Liquidity proxy: 125-session average volume x screening close = average rupee value traded on a
@@ -828,6 +836,7 @@
       <td class="num" data-sort="${w.rsi_1h ?? NA}">${w.rsi_1h ?? '<span class="na">n/a</span>'}</td>
       <td class="num" data-sort="${w.pe ?? NA}">${w.pe ?? '<span class="na">n/a</span>'}</td>
       ${dmiCells(w.symbol)}
+      ${extra ? extra.cells(w) : ""}
       ${withOptions ? optionStrikeCells(w.symbol, w.fo_eligible) : ""}
     </tr>`;
   }
@@ -1493,31 +1502,52 @@
         <div class="card"><div class="stat-label" style="color:var(--pos)">Bullish (daily / weekly)</div><div class="stat-value">${d.lists.bull_daily.length} / ${d.lists.bull_weekly.length}</div><div class="stat-sub">${d.lists.bull_daily.filter(r => r.other_timeframe_pass).length} pass on both</div></div>
         <div class="card"><div class="stat-label" style="color:var(--neg)">Bearish (daily / weekly)</div><div class="stat-value">${d.lists.bear_daily.length} / ${d.lists.bear_weekly.length}</div><div class="stat-sub">${d.lists.bear_daily.filter(r => r.other_timeframe_pass).length} pass on both</div></div>
       </div>
-      ${section("bull", "Section 1 — Bullish", "pos")}
-      ${section("bear", "Section 2 — Bearish", "neg")}
+      ${section("bull", "Section 1 — Bullish (price vs WMA(" + p.wma_period + "))", "pos")}
+      ${section("bear", "Section 2 — Bearish (price vs WMA(" + p.wma_period + "))", "neg")}
+      ${d.lists.wx_bull_daily ? `
+      <div class="section-title" style="margin-top:34px"><h2>WMA(${p.wx_fast}) / WMA(${p.wx_slow}) crossover screen</h2></div>
+      <div class="banner info"><div>
+        Same DMI and RSI rules as above, but the WMA condition is a moving-average crossover instead of price vs WMA(${p.wma_period}).
+        <b>Bullish:</b> WMA(${p.wx_fast}) crosses above WMA(${p.wx_slow}); +DI crosses above −DI <i>and</i> above ADX; RSI crosses above ${p.rsi_level}.
+        <b>Bearish:</b> WMA(${p.wx_slow}) crosses above WMA(${p.wx_fast}) (i.e. WMA(${p.wx_fast}) falls below it); +DI crosses below −DI <i>and</i> below ADX;
+        RSI crosses below ${p.rsi_level}. The WMA and DMI crosses must happen within the last ${wd.dmi_window} sessions (daily) / ${ww.dmi_window} weeks
+        (weekly) and still hold; the RSI cross within the last ${wd.rsi_window} sessions / this week. Your rule didn't give a window for the WMA
+        cross, so it uses the DMI window.
+      </div></div>
+      <div class="grid grid-4">
+        <div class="card"><div class="stat-label" style="color:var(--pos)">Bullish (daily / weekly)</div><div class="stat-value">${d.lists.wx_bull_daily.length} / ${d.lists.wx_bull_weekly.length}</div><div class="stat-sub">${d.lists.wx_bull_daily.filter(r => r.other_timeframe_pass).length} pass on both</div></div>
+        <div class="card"><div class="stat-label" style="color:var(--neg)">Bearish (daily / weekly)</div><div class="stat-value">${d.lists.wx_bear_daily.length} / ${d.lists.wx_bear_weekly.length}</div><div class="stat-sub">${d.lists.wx_bear_daily.filter(r => r.other_timeframe_pass).length} pass on both</div></div>
+      </div>
+      ${section("wx_bull", "Section 3 — Bullish (WMA crossover)", "pos")}
+      ${section("wx_bear", "Section 4 — Bearish (WMA crossover)", "neg")}` : ""}
     `;
   }
 
   function dmiTable(d, dir, tf) {
     const key = `${dir}_${tf}`, rows = d.lists[key], cc = d.condition_counts[key];
     const unit = tf === "daily" ? "sessions ago" : "weeks ago";
-    const diLabel = dir === "bull" ? "+DI×−DI ↑" : "+DI×−DI ↓";
-    const adxLabel = dir === "bull" ? "+DI×ADX ↑" : "+DI×ADX ↓";
-    const rsiLabel = dir === "bull" ? "RSI×50 ↑" : "RSI×50 ↓";
+    const bull = dir.endsWith("bull"), wx = dir.startsWith("wx_"), p = d.params;
+    const diLabel = bull ? "+DI×−DI ↑" : "+DI×−DI ↓";
+    const adxLabel = bull ? "+DI×ADX ↑" : "+DI×ADX ↓";
+    const rsiLabel = bull ? "RSI×50 ↑" : "RSI×50 ↓";
+    const wxLabel = `WMA${p.wx_fast}×WMA${p.wx_slow} ${bull ? "↑" : "↓"}`;
     const head = `<div class="section-title"><h3 style="margin:0">${tf === "daily" ? "Daily" : "Weekly"} timeframe — ${rows.length} match${rows.length === 1 ? "" : "es"}</h3>
       <span class="hint">individually: DMI ${cc.dmi} · RSI ${cc.rsi} · WMA ${cc.wma} of ${fmt.int(d.available[tf])} evaluated</span></div>`;
     if (!rows.length) return `${head}<div class="na" style="margin-bottom:14px">No stocks match all three conditions on the ${tf} timeframe this refresh.</div>`;
     const cross = v => v === 0 ? "latest" : v;
     return `${head}<div class="table-wrap" style="margin-bottom:14px"><table>
       <thead><tr><th>Symbol</th><th class="txt">Company</th><th class="txt">Sector</th><th>F&amp;O</th>
-        <th class="num">Close</th><th class="num">WMA(${d.params.wma_period})</th><th class="num">+DI</th><th class="num">−DI</th><th class="num">ADX</th><th class="num">RSI</th>
+        <th class="num">Close</th>${wx ? `<th class="num">WMA(${p.wx_fast})</th><th class="num">WMA(${p.wx_slow})</th>` : `<th class="num">WMA(${p.wma_period})</th>`}
+        <th class="num">+DI</th><th class="num">−DI</th><th class="num">ADX</th><th class="num">RSI</th>
+        ${wx ? `<th class="num" title="${unit}">${wxLabel}</th>` : ""}
         <th class="num" title="${unit}">${diLabel}</th><th class="num" title="${unit}">${adxLabel}</th><th class="num" title="${unit}">${rsiLabel}</th>
         <th>Other timeframe</th>${optionStrikeHeaders()}</tr></thead>
       <tbody>${rows.map(r => `<tr data-open-symbol="${esc(r.symbol)}">
         <td class="txt"><b>${esc(r.symbol)}</b></td><td class="txt">${esc(r.company)}</td><td class="txt">${esc(r.sector)}</td>
         <td class="txt">${r.fo_eligible ? "Yes" : "No"}</td>
-        <td class="num">${fmt.num(r.close)}</td><td class="num">${fmt.num(r.wma)}</td>
+        <td class="num">${fmt.num(r.close)}</td>${wx ? `<td class="num">${fmt.num(r.wma_fast)}</td><td class="num">${fmt.num(r.wma_slow)}</td>` : `<td class="num">${fmt.num(r.wma)}</td>`}
         <td class="num">${fmt.num(r.plus_di)}</td><td class="num">${fmt.num(r.minus_di)}</td><td class="num">${fmt.num(r.adx)}</td><td class="num">${fmt.num(r.rsi, 1)}</td>
+        ${wx ? `<td class="num" data-sort="${r.wma_cross_age}">${cross(r.wma_cross_age)}</td>` : ""}
         <td class="num" data-sort="${r.di_cross_age}">${cross(r.di_cross_age)}</td>
         <td class="num" data-sort="${r.adx_cross_age}">${cross(r.adx_cross_age)}</td>
         <td class="num" data-sort="${r.rsi_cross_age}">${cross(r.rsi_cross_age)}</td>
@@ -1657,6 +1687,150 @@
         but drew down far less and beat it out of sample. No stop-loss. In the study, a 20-day hold scored better but was chosen after
         seeing results, so it is not used here. Past backtest results do not guarantee future returns.
       </div></div>`;
+  }
+
+  /* ================= ALL LOGICS ================= */
+  /* Stocks present in all four screens at once: Price_Volume, RSI_Based (together = the "Both" logic),
+     DMI_RSI_WMA (any of its lists) and GapGo (new signal or still inside its holding window). Computed
+     client-side from the snapshot, so it updates with every refresh. */
+  const DMI_LIST_LABELS = {
+    bull_daily: "Bull D", bull_weekly: "Bull W", bear_daily: "Bear D", bear_weekly: "Bear W",
+    wx_bull_daily: "WMA-X Bull D", wx_bull_weekly: "WMA-X Bull W", wx_bear_daily: "WMA-X Bear D", wx_bear_weekly: "WMA-X Bear W",
+  };
+
+  function allLogicsSets() {
+    const s = STATE.snapshot || {};
+    const wl = s.watchlist || [];
+    const pv = new Set(wl.filter(w => w.logic_matched === "Price_Volume" || w.logic_matched === "Both").map(w => w.symbol));
+    const rsi = new Set(wl.filter(w => w.logic_matched === "RSI_Based" || w.logic_matched === "Both").map(w => w.symbol));
+    const dmiHits = {};
+    Object.entries(s.dmi_rsi_wma?.lists || {}).forEach(([k, rows]) => rows.forEach(r => (dmiHits[r.symbol] ||= []).push(k)));
+    const gapHits = {};
+    [...(s.gap_go?.new || []).map(r => ({ ...r, is_new: true })), ...(s.gap_go?.active || [])]
+      .forEach(r => (gapHits[r.symbol] ||= []).push(r));
+    const sets = { "Price_Volume": pv, "RSI_Based": rsi, "DMI_RSI_WMA": new Set(Object.keys(dmiHits)), "GapGo": new Set(Object.keys(gapHits)) };
+    // How many of the four screens each stock is in -> exact-count groups (disjoint).
+    const screensOf = {};
+    Object.entries(sets).forEach(([name, set]) => set.forEach(sym => (screensOf[sym] ||= []).push(name)));
+    const groups = { "All Four": new Set(), "All Three": new Set(), "All Two": new Set(), "Just one": new Set() };
+    const byCount = { 4: "All Four", 3: "All Three", 2: "All Two", 1: "Just one" };
+    Object.entries(screensOf).forEach(([sym, list]) => groups[byCount[list.length]].add(sym));
+    const all = [...groups["All Four"]].sort();
+    return { sets, groups, screensOf, all, dmiHits, gapHits };
+  }
+
+  const ALL_LOGICS_GROUP_HINT = {
+    "All Four": "in all four screens", "All Three": "in exactly three screens",
+    "All Two": "in exactly two screens", "Just one": "in exactly one screen",
+  };
+
+  // A row for the shared screener table. Stocks only in DMI_RSI_WMA or GapGo aren't in the screener watchlist,
+  // so their row is built from the company profile; screener-only fields (volume spike, breakout) show n/a.
+  function allLogicsRow(sym) {
+    const s = STATE.snapshot;
+    const w = s.watchlist.find(x => x.symbol === sym);
+    if (w) return w;
+    const p = s.company_profiles?.[sym] || { symbol: sym };
+    return {
+      symbol: sym, company: p.company || p.long_name || sym, sector: p.sector || "—", fo_eligible: !!p.fo_eligible,
+      logic_matched: null, last_price: p.last_price, last_price_time_unix: p.last_price_time_unix,
+      daily_change_pct: p.daily_change_pct, screening_close: p.screening_close, rsi_daily: p.rsi_daily, rsi_1h: null,
+      pe: p.pe_trailing, volume: {}, breakout: {},
+    };
+  }
+
+  function renderAllLogics() {
+    const s = STATE.snapshot;
+    const { sets, groups, screensOf, dmiHits, gapHits } = allLogicsSets();
+    const screenNames = Object.keys(sets);
+    const SHORT = { Price_Volume: "PV", RSI_Based: "RSI", DMI_RSI_WMA: "DMI", GapGo: "GapGo" };
+    // Exact combinations: stocks grouped by the precise set of screens they are in.
+    const combos = {};
+    Object.entries(screensOf).forEach(([sym, list]) => {
+      const key = screenNames.filter(n => list.includes(n)).join("+");
+      (combos[key] ||= []).push(sym);
+    });
+    const comboList = Object.entries(combos).map(([key, syms]) => ({ key, names: key.split("+"), syms }))
+      .sort((x, y) => y.names.length - x.names.length || y.syms.length - x.syms.length || x.key.localeCompare(y.key));
+    const comboLabel = names => names.length === 1 ? `${names[0]} only` : names.join(" + ");
+    // Selection: a group ("All Four"...), a single screen, or "combo:<A+B>".
+    const sel = STATE.allLogicsSel;
+    let selKey = "All Four", selected = [...groups["All Four"]], selTitle = `All Four (${ALL_LOGICS_GROUP_HINT["All Four"]})`;
+    if (typeof sel === "string" && sel.startsWith("combo:") && combos[sel.slice(6)]) {
+      selKey = sel; selected = [...combos[sel.slice(6)]]; selTitle = `Exactly ${comboLabel(sel.slice(6).split("+"))}`;
+    } else if (typeof sel === "string" && groups[sel]) {
+      selKey = sel; selected = [...groups[sel]]; selTitle = `${sel} (${ALL_LOGICS_GROUP_HINT[sel]})`;
+    } else if (typeof sel === "string" && sets[sel]) {
+      selKey = sel; selected = [...sets[sel]]; selTitle = `${sel} (every stock in this screen)`;
+    }
+    selected.sort();
+    const rows = selected.map(allLogicsRow);
+    const sectors = [...new Set(rows.map(w => w.sector))].sort();
+    const latestGap = sym => gapHits[sym] ? [...gapHits[sym]].sort((a, b) => b.signal_date.localeCompare(a.signal_date))[0] : null;
+    const na = '<td class="num" data-sort="-1e15"><span class="na">—</span></td>';
+    const extra = {
+      headers: `<th data-numeric="0" title="Which of the four screens this stock is in">Screens</th>
+        <th data-numeric="0" title="Which DMI_RSI_WMA lists the stock is in (D = daily, W = weekly; WMA-X = WMA(20)/WMA(50) crossover screen)">DMI screens</th>
+        <th data-numeric="0">GapGo signal day</th><th class="num" data-numeric="1">GapGo gap %</th>
+        <th data-numeric="0">GapGo status</th><th class="num" data-numeric="1" title="Last close vs entry open, before costs">GapGo return %</th>`,
+      cells: w => {
+        const sc = screensOf[w.symbol] || [];
+        const g = latestGap(w.symbol);
+        const dmi = (dmiHits[w.symbol] || []).map(k => `<span class="tag ${k.includes("bull") ? "rsi" : "none"}"${k.includes("bear") ? ' style="color:var(--neg)"' : ""}>${DMI_LIST_LABELS[k] || k}</span>`).join(" ");
+        const status = g && (g.is_new ? "New — entry next open" : `Held ${g.sessions_held} · exit ${g.sessions_left === 0 ? "next open" : `in ${g.sessions_left}`}`);
+        return `<td data-sort="${sc.length}">${sc.map(n => `<span class="tag none">${n}</span>`).join(" ")}</td>
+          <td>${dmi || '<span class="na">—</span>'}</td>
+          ${g ? `<td class="txt" data-sort="${esc(g.signal_date)}">${esc(g.signal_date)}</td>
+            <td class="num up" data-sort="${g.gap_pct}">${fmt.pct(g.gap_pct)}</td>
+            <td class="txt" data-sort="${g.is_new ? -1 : g.sessions_left}">${status}</td>
+            <td class="num ${fmt.cls(g.return_pct)}" data-sort="${g.return_pct ?? -1e15}">${g.return_pct == null ? '<span class="na">n/a</span>' : fmt.pct(g.return_pct)}</td>`
+          : `<td class="txt" data-sort=""><span class="na">—</span></td>${na}<td class="txt" data-sort="99"><span class="na">—</span></td>${na}`}`;
+      },
+    };
+    const isSel = k => k === selKey;
+    const selStyle = k => isSel(k) ? "outline:2px solid var(--accent);outline-offset:-2px;" : "";
+    // (1) How many screens each stock is in
+    const groupCards = Object.keys(groups).map(g => {
+      const n = groups[g].size;
+      return `<div class="card" data-overlap="${esc(g)}" style="cursor:pointer;${selStyle(g)}" title="List the stocks ${ALL_LOGICS_GROUP_HINT[g]}">
+        <div class="stat-label">${g === "All Four" ? "All four" : g === "All Three" ? "Exactly three" : g === "All Two" ? "Exactly two" : "Just one"}</div>
+        <div class="stat-value" style="${n ? "" : "color:var(--text-faint)"}">${n}</div>
+        <div class="stat-sub">stocks ${ALL_LOGICS_GROUP_HINT[g]}</div></div>`;
+    }).join("");
+    // (2) Exact combinations, ranked
+    const maxN = Math.max(1, ...comboList.map(c => c.syms.length));
+    const dots = names => screenNames.map(n => `<span title="${n}" style="display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;border:1.5px solid ${names.includes(n) ? "var(--text)" : "var(--text-faint)"};background:${names.includes(n) ? "var(--text)" : "transparent"}"></span>`).join("");
+    const comboRows = comboList.map(c => {
+      const k = `combo:${c.key}`, n = c.syms.length;
+      return `<div data-overlap="${esc(k)}" title="List these ${n} stocks" style="display:grid;grid-template-columns:minmax(170px,260px) 90px minmax(0,1fr) 50px;align-items:center;gap:12px;padding:6px 8px;border-bottom:1px solid var(--border);cursor:pointer;${isSel(k) ? "background:var(--accent-weak);" : ""}">
+        <span>${esc(comboLabel(c.names))}</span><span>${dots(c.names)}</span>
+        <span><div style="height:12px;border-radius:3px;background:var(--accent);width:${Math.max(1, Math.round(n / maxN * 100))}%"></div></span>
+        <span class="num" style="text-align:right;font-weight:600">${n}</span></div>`;
+    }).join("");
+    return `
+      <div class="section-title"><h2>All Logics</h2><span class="hint">stocks in all four screens at once · ${groups["All Four"].size} today</span></div>
+      <div class="banner info"><div>
+        A stock is listed only if it is <b>in every one</b> of: <b>Price_Volume</b> (P/E filter + volume spike),
+        <b>RSI_Based</b> (P/E filter + daily RSI(14) in [${s.thresholds.rsi_band[0]}, ${s.thresholds.rsi_band[1]}]),
+        <b>DMI_RSI_WMA</b> (any of its bullish/bearish lists, daily or weekly, either WMA variant) and <b>GapGo</b>
+        (a new gap-and-go signal, or one still inside its 10-session holding window). Price_Volume and RSI_Based
+        together are the old "Both" logic, so this is Both ∩ DMI_RSI_WMA ∩ GapGo. The table shows every column from those tabs.
+        Click a card or a combination below to list any other set of stocks.
+      </div></div>
+      <div class="grid grid-4">
+        ${screenNames.map(n => `<div class="card" data-overlap="${esc(n)}" style="cursor:pointer;${selStyle(n)}" title="List every stock in ${n}"><div class="stat-label">${n}</div><div class="stat-value">${sets[n].size}</div><div class="stat-sub">stocks in this screen</div></div>`).join("")}
+      </div>
+      <div class="section-title" style="margin-top:20px"><h3 style="margin:0">How many screens each stock is in</h3><span class="hint">click a card to list those stocks</span></div>
+      <div class="grid grid-4">${groupCards}</div>
+      <div class="section-title" style="margin-top:20px"><h3 style="margin:0">Exact combinations</h3>
+        <span class="hint">each stock counted once, under the exact set of screens it is in · dots = ${screenNames.map(n => SHORT[n]).join(" · ")} · click a row to list</span></div>
+      <div class="card" style="padding:4px 8px">${comboRows || '<span class="na">No stock is in any of the four screens this refresh.</span>'}</div>
+      <div class="section-title" id="all-logics-results" style="margin-top:22px"><h2>${esc(selTitle)} — ${selected.length} stock${selected.length === 1 ? "" : "s"}</h2>
+        ${selKey === "All Four" ? "" : `<span class="hint"><a href="#" data-overlap="All Four" onclick="event.preventDefault()">back to All Four</a></span>`}</div>
+      ${rows.length
+        ? `<div class="banner info">${dmiNote()}</div><div class="banner info">${optionStrikeNote()}</div>${screenerTable(rows, "tbl-all-logics", sectors, true, extra)}`
+        : `<div class="banner warn">No stocks ${selKey === "All Four" ? "are in all four screens" : "match this selection"} this refresh. The rules were not relaxed to force a result; click a card or combination above to explore the overlaps.</div>`}
+    `;
   }
 
   /* ================= NEWS & FILINGS ================= */
