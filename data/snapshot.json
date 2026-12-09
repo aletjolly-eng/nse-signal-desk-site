@@ -1,10 +1,10 @@
 {
-  "generated_at_ist": "2026-12-09T00:17:14.756600+05:30",
+  "generated_at_ist": "2026-12-09T05:42:28.582771+05:30",
   "market_status": {
     "status": "PRE_OPEN",
     "is_trading_day": true,
     "holiday_reason": null,
-    "as_of_ist": "2026-12-09T00:17:14.756600+05:30",
+    "as_of_ist": "2026-12-09T05:42:28.582771+05:30",
     "last_completed_trading_day": "2026-12-08"
   },
   "screening_close_session": "2026-12-08",
@@ -39627,24 +39627,376 @@
   },
   "news": {
     "available": true,
-    "generated_at_ist": "2026-12-09T00:17:14.756600+05:30",
-    "source_note": "Fetched automatically every refresh: 10 Google News topic searches + 5 publisher RSS feeds (12/15 OK this run), headlines from the last 48h, duplicates removed. Per-stock news: Google News search per Price_Volume/Both-logic matched company, last 7 days. Region/theme tags come from which search or feed surfaced the headline, not from reading the article.",
+    "generated_at_ist": "2026-12-09T05:42:28.582771+05:30",
+    "source_note": "Fetched automatically every refresh: 10 Google News topic searches + 5 publisher RSS feeds (14/15 OK this run), headlines from the last 48h, duplicates removed. Per-stock news: Google News search per Price_Volume/Both-logic matched company, last 7 days. Region/theme tags come from which search or feed surfaced the headline, not from reading the article.",
     "macro_news": {
       "items": [
         {
-          "headline": "Fed expected to raise interest rates again",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10RXZLeS01bkJzWXJMVUpJYTVFcWhaRVNxb05xTW1SMjRCdTl2ekpWNjFvc0VldFNjRk9WT0t1bzJlQ1lFcDVRR2JTSndiRFVoWmtxTkJ1bVFlNFRESS1FdzRNU0hadWMzRDlYbER0SkI5eWct?oc=5",
-          "published_unix": 1796755985,
-          "provider": "The San Joaquin Valley Sun",
+          "headline": "Stock futures slip as traders await Fed interest rate decision: Live updates",
+          "link": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+          "published_unix": 1796775951,
+          "provider": "CNBC World Markets",
+          "region": "US / World",
+          "theme": "Markets"
+        },
+        {
+          "headline": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+          "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+          "published_unix": 1796775794,
+          "provider": "CNBC World Markets",
+          "region": "US / World",
+          "theme": "Markets"
+        },
+        {
+          "headline": "Wall Street gains as tech rebounds, investors await Fed decision",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4MEdsLVpmV190T0RXb1YxcFB3bEItX0ItMUVTV3FOZ2t6T1VtelIzTmlocEdDZU5rWjI2OXhxVmplS0tvT3Z5SEV6T0piX0paSTZHLVU3clFucGR1WHVpb0NpYlVHUQ?oc=5",
+          "published_unix": 1796775457,
+          "provider": "Reuters",
+          "region": "US / World",
+          "theme": "Markets"
+        },
+        {
+          "headline": "Wall Street Finds Its Footing As Tech Rebounds Ahead Of Fed Call",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXRIdWxfcVhvOXJackdqMDExQkZlTjFEaEVVOG9wdUxGZ0RKQTVrUHRWNEQxdHdoVFhKTzRkcHRhblhHc2JXZ2FMLU94QUpOU0VHbUZKUlNhUlNpVnNOUTJDT1NIajY1OGkwSjFHNlpINkNDcGhVLUpVdTA1V0JTUERoNlI3TUJSTjRTdkxzbGlqSEI5RVZNczNnaXdkX0FQSlE0SzFnWWNHWGljM3c?oc=5",
+          "published_unix": 1796775277,
+          "provider": "BusinessToday Malaysia",
+          "region": "US / World",
+          "theme": "Markets"
+        },
+        {
+          "headline": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+          "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+          "published_unix": 1796775051,
+          "provider": "CNBC World Markets",
+          "region": "US / World",
+          "theme": "Markets"
+        },
+        {
+          "headline": "The Federal Reserve is poised to hike interest rates for the second time this year",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQi16NEhEbktQSjFHNmcwRVdPOVUzTUpaMzRKcE9JY1hTX1pfZUpIODVNdWJQWURYaDRzTFZXenNtQWNTeWM3QXplT3Jrdlo1RE5MQnNqN0xEY1VJYTRlU1pwaDNvZXpLMURqdS0tTzgwQl9rVUFLYzI1ckEyVXQyVzRwY2tzcXRXYjZiSzRndHdWdVFQa3FuV2pVUC0tdk0?oc=5",
+          "published_unix": 1796774400,
+          "provider": "NBC News",
           "region": "US / World",
           "theme": "Fed / rates"
         },
         {
-          "headline": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
-          "link": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
-          "published_unix": 1796755656,
+          "headline": "Fed Seen Raising Rates, Signaling 2027 Hikes: Decision-Day Guide",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUjJUT1JLQ1MtWmI0cjZhbEd6ZUFkVlE2eHdVckZFODU1VFBQREZrMnpDNzVPeFAweUUzM2NSUlhWNW5uNE1pNGxmNGwzYkYzellreW4xUTk5NnkwMHNUdzZFeTZuS29LOGhFMkpzVDIwanpwaHgzQlR5QUhsR0o5LWxkcUtpSUl3d25FRE1zdi01WnlXRUMtbl9TRm5jY3dDcGRqdnlNbDQzM1pvZUd4TDlYSQ?oc=5",
+          "published_unix": 1796774400,
+          "provider": "Bloomberg.com",
+          "region": "US / World",
+          "theme": "Fed / rates"
+        },
+        {
+          "headline": "Jim Cramer says higher interest rates won\u2019t fix America\u2019s inflation problem. Here\u2019s why",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS2VDVE1fNXBvYVRhRndMcFJacjlaSjNjZGhXd2hoQmRkemNKNGhDdWJEaDAyNkVtekJzVHVJY2EzRTNRV2h4dl9JZmlyUUkzSVk2U09YbkpOanIyTnVIeTRYTFRJdHBPMEhRSWhqVkhJVlZqeG9YVlQyNWI0b2dudC1xWmk1Z0o5YTFOa0lfbk0tckFvT1g1SmFJaWdoUVIxU1UxS002MW00UdIBrwFBVV95cUxQbUtYelhGT29LRTlQQUJ3ZEw2Z2xvVW1BbldxOUFUalRZWDJJZnNBdDJ6QVlBVjFoSzIwSFFOQlp5eVZhQ0FWUUc3Zks2WE4xWm5FRnJvME95dVlNS1huVUZUVDRYOFp3dEVfU2ttc1l6SGl2REs4dnZ1MmNIb1hrcHJyV3E1bnpHTGJtZ0VvWmlJeTU0Vi1veFVKVlFlYnlyd3VWYXo1MV9ZT1dQeFdr?oc=5",
+          "published_unix": 1796773872,
+          "provider": "CNBC",
+          "region": "US / World",
+          "theme": "Fed / rates"
+        },
+        {
+          "headline": "Saudi-led coalition says it intercepted 2 Houthi missiles fired at Riyadh",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQc19qZm9QdzNSVzVmNERkbGZrNWNEeE5DTG5jQWw2M3VLYzJZdnB2T216UXBsVUI4Tko0U1JZeUhDemtqT0pTN2t2NWYtc2M3RlJZZ0RrYktEWnJhVHBqZDZrcXpHc2ZHcDlOTnRid2EwaVVvY1VROEZORjVfc2lTWlZnZmE1dVl5OWFRNGtJTHNWbTJMeGlGeWtGcVBRaG04UXZwVTJkTWZ5S0xNYmpQUno3MzBVOXlVZGl5TllhZGU1dVlzTlU3UVhRNDdwbjd0VHNJelVEOU1rZw?oc=5",
+          "published_unix": 1796773607,
+          "provider": "www.tmgm.com",
+          "region": "Global",
+          "theme": "Geopolitics / oil"
+        },
+        {
+          "headline": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+          "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+          "published_unix": 1796773267,
           "provider": "CNBC World Markets",
           "region": "US / World",
+          "theme": "Markets"
+        },
+        {
+          "headline": "Broadridge (BR) to put its own stock onchain, claiming to be first S&P 500 firm to do so",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNV3hlc2x3RGxIUE16d0VNMWhCYXhBYXFCRFF1d0ZUaHptc2VKaEpLcndjbEtwX1lPNnpZVkI4RWJRckxiOGJYUFVVMFVRQ1Y3MUdvU3FCVHY0MEp5R1o5U1VlMTdrQ2hJN0xoNmphMlduQkY2QlJQZDBHU05JWUQ5RllrM2xMdWxVeEtTWnBEamdqTmhPY0VlZVh3RlFpOG5Ea0JibUlVS005dm1PQlpXMGZ1TjBoX21WMkRjcWdQb0VUMFRVcDVwY1U0UFQ4TVZOS3k0OFJIQQ?oc=5",
+          "published_unix": 1796773216,
+          "provider": "CoinDesk",
+          "region": "US / World",
+          "theme": "Markets"
+        },
+        {
+          "headline": "US STOCKS-Wall Street indexes advance as tech rebounds, investors await Fed decision",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNakJHdE04QURuenhoYURuM3RGeTNHNGVQUjdIODFUaGRfa3ZTRlh3c3ZmWnRSSklPT2xTU2pQTHF2NVo0T3liZnBoYk5CUWFyLTZILUZGUjZGOExYY1RyLWVEeFdCbXZ5Tmx5cUhMNXhCSUJPakhaOFJ2dFh2Q2dnMWFtX2M1VDNmWlFzWS01RWRfSjREZUhkdlJNM0o2U3dFd1ppR2MzQkJGLXVhUDVzdFJ4MWpXSTI0cHAya2dCU2h2bnpJU3p3?oc=5",
+          "published_unix": 1796773063,
+          "provider": "Metrobank Wealth Insights",
+          "region": "US / World",
+          "theme": "Markets"
+        },
+        {
+          "headline": "European Stocks Fall for Third Straight Session Ahead of Fed Decision; Stellantis Hits Record Low, Thyssenkrupp Plunges 11%",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hb3VPVEQ5MXBpbVBEbEc4akZ4VExudXZ5YVE5V0xrMjUzUXdLZkQwaWMxRkJiZUhLQ09wYldCaDh3NkpGeFpzMTc3WUVtQ2l2TXV3c3ZQOWhCNlV0endkcFRVdC1MLU9XMEtKS0Exc254bThBZGc?oc=5",
+          "published_unix": 1796772900,
+          "provider": "BigGo Finance",
+          "region": "EU",
+          "theme": "Markets"
+        },
+        {
+          "headline": "Gold loses momentum to near $3,750 ahead of Fed rate decision",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOEJqYkJoS2VteVkyUlEwZkpIZG9vdEVmank0T0t0WUVRT2k3Mm55a3Zma2xXQ3ZubnBTTllxYVNzRDdzeUZ3WUpZT2Nla1VSS3JWekNNMzBwMS05allkMTZ3MG5LSnNCVkg5MERzbDNGRFlHSEZpMFhkS3lGdmNZYlhSdXpjb2tEVmw1emRsdE1aQXhvZHhqaEl3WlY2SHFLbGtYNlJ0YlNWQ1FmUlZaZ1B0OV82cG96VHJJa21WNW5oZW5FNVdINQ?oc=5",
+          "published_unix": 1796772755,
+          "provider": "www.tmgm.com",
+          "region": "US / World",
+          "theme": "Fed / rates"
+        },
+        {
+          "headline": "Fed expected to raise interest rates again as inflation stays above target",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPankwRlY1WDRDWUtyV1NIS0tfdC15eVE4bkpCS0thWGZFOVRuRHlkNkxXcklCbjk5M0sxVmszSXJrUlYweE0yMl9STENxbTNpWm51ZVFzUHRWUEpjUW1xUzlMbjd2NG94bG9mT2VoMWV2dzJXVWNJYnVvNE5LN2xCazZuMUktalhncldtcDkzdlZqOTFXZDk1OTFJOWc2TEZ6SHpHYklURGY?oc=5",
+          "published_unix": 1796772692,
+          "provider": "KSNV",
+          "region": "US / World",
+          "theme": "Fed / rates"
+        },
+        {
+          "headline": "Asia Stocks Get Tech Boost But Gains Look Fragile",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSkRTUVVycHNyX2JzRDdyZExjem1neTFubEZndi1EUEV1T2RveVk1alByNDIwMTRDV1RSSUdsams2WDV5OEJhYUNmZE1mMTg2aG03ckRveXFMcGVlSDBUTUxPUEFwOFRqMk9HYVJuQUJBZ01IZDFSQU55U0hjdmJBalVRbDNkdUNmWEp3?oc=5",
+          "published_unix": 1796772552,
+          "provider": "WSJ",
+          "region": "US / World",
+          "theme": "Markets"
+        },
+        {
+          "headline": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
+          "published_unix": 1796772285,
+          "provider": "Bloomberg.com",
+          "region": "US / World",
+          "theme": "Fed / rates"
+        },
+        {
+          "headline": "Insider Trader Pleads Guilty After \u20ac20 Million Haul on GE Deal",
+          "link": "https://www.livemint.com/market/insider-trader-pleads-guilty-after-20-million-haul-on-ge-deal-11796771627443.html",
+          "published_unix": 1796771626,
+          "provider": "Livemint Markets",
+          "region": "India",
+          "theme": "Markets"
+        },
+        {
+          "headline": "Federal Reserve expected to raise interest rates again Wednesday",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUnpxd3AyM2hocmdNZ1E2VXhxdW9sM20xbEE0ejFMaUl5Zk5DM05BdjZHOUlZS21UTXhFV2o5RHBKVEsxc29KN2I5ZGphSjlaNXRVeVhqeHRfbGw1UlNHTE9jVXIwUnU0U0t3YkNOX19QNHNuU1lRZ0U1QjNRbGh4aDVpdGRPMXhyYllhVXF2NndmZGI2X0tFNXVHTlAzNDE1Umo2SF9rTHRQZEdYZV9zYnRDN1dIT04xSlVHazJ5cF9SWVhoMFVHVFMwdHpFXzJxZWVMMlgxYjFSVDlJZ2hxQU9nc1d6NUFjaFRzSEx3?oc=5",
+          "published_unix": 1796771314,
+          "provider": "kcentv.com",
+          "region": "US / World",
+          "theme": "Fed / rates"
+        },
+        {
+          "headline": "Gold price (XAU) forecast 2027: Bullion slips ahead of Fed rate decision",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MNjNjS0g2bkNxczVudG9XcWxQMTJrV1h4clVqVkVRY09FUFpVdzRqLS01QkpDOEE4V0laOWl5ajM3WmwzSkpubUwwQm9pYzhkOHN0OExDNXpPSmRNYmVQeWVaRG5OWmZqLW9aLXh6TDA3dDI2YXk1Qg?oc=5",
+          "published_unix": 1796770392,
+          "provider": "Beinsure",
+          "region": "US / World",
+          "theme": "Fed / rates"
+        },
+        {
+          "headline": "Governor Newsom releases blueprint to protect Californians at the pump and compete for the clean energy economy",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOG9kNjlPdXc4VFl4eWo3eFdYcTk4QzBnRFh0UEJtYzhVZ0RUSkd0ajZHOUNJR05aVjFtTnNUM1JSRDR0TE96ZmJ0VkFRTFhpQ3pSeDlwOWNSVGhuQlJvTi05aUZoVWxla2VxekhDVFQ0dnpGM1lPenNhaUt3VmNFaW1obWNXNjVGNkRveW1pZlZZTW12ejhqMEEzTUdnWU5XUTN2dlBtNHZGa3ZRSXdtLTJDS25JSmZOd1Nqa2xRVXhlTmxhXzJaRDJBalZNdTlhNEp5MkhVYVA1TmVLa0hR?oc=5",
+          "published_unix": 1796769687,
+          "provider": "California State Portal | CA.gov",
+          "region": "Global",
+          "theme": "Geopolitics / oil"
+        },
+        {
+          "headline": "Sensex Ends Flat, Nifty Holds Above 25,900 As Investors Await Fed Policy Decision",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZGdybkJhWXpHNlYtOXhYemk2SzJTUk9lbHJlUUxidmtzYXRLeElzckNydGFFLVJ3SnFYS3dPelVQMDZ1WC16dUFLSFJnbnl5a0g2OTAwMFl6VmNGbDJZb1lHXzFaSWxsVmFzWXMyeFFhZGsyVTVpRTJ2VmVRSzM1ZjFwZFdZUzJwbjRNNmdydkVmUXh6RmVNbW9XeVBzV2NGaG1JenNqamg0dzhlcTBhcmo5bmlGc3NVVFVNd1o1aDE4dw?oc=5",
+          "published_unix": 1796769571,
+          "provider": "BW Businessworld",
+          "region": "India",
+          "theme": "Markets"
+        },
+        {
+          "headline": "Wall Street indexes advance as tech rebounds",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52MXpDZTFzeWF4ZENQSTFGYzBQU0QzZk1SVmlXZ2R5QTU5aEVrWnppakpZeUxxdlAzLVN4ZTBfUWZkZU5xQkJ5eVhJcUZtZU5zaDFEOEhwMVJzdUJKUkJ4MWM5Z0x5b1pDbGhkd1NOTQ?oc=5",
+          "published_unix": 1796768940,
+          "provider": "\u9999\u6e2f\u96fb\u53f0\u65b0\u805e\u7db2",
+          "region": "US / World",
+          "theme": "Markets"
+        },
+        {
+          "headline": "The Unpersuasive Arguments Against a Fed Rate Hike",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU2VYODAxUm81VEFIMnRmQ2JNam1uVTkwME9JV2Jqcm5fRTBWQmxISGowM01JRUNsT3BGMHdLTVJjUXNwT1AtbTdSb2M0MzlwTDZmMGw4eGZQZ3pfcnRWdEdjQjJJc1d1SGNaVHRuU3RlaTBwemdhdGNYT1hvNUR5d2xOd0RXbGtMbG9qN3lkblMxQQ?oc=5",
+          "published_unix": 1796768885,
+          "provider": "National Review",
+          "region": "US / World",
+          "theme": "Fed / rates"
+        },
+        {
+          "headline": "Investors Are Anxious Ahead of the Federal Reserve's Interest-rate Decision. These Charts Show Why.",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWWltVXAxWFl6dlhJdWRfOFJ3aU9RdHY1enRYVVh2dHVRWmZIdl9VeVdpYzloMnlfSHpSeFpxd0UxOUg3bWdOeDYyRlBuQ3JLTEUwVkpEMG92d1NTLUJ6d3RDaW1rejNOanptS3dnSkRLYm1qQ09STkdhSFNGZHJENEtNQ2tVN2lhVVBPVlNKWVhadWhoeS1mWGlTYzdOcWE2amtReFBtUHo?oc=5",
+          "published_unix": 1796768256,
+          "provider": "Moomoo",
+          "region": "US / World",
+          "theme": "Fed / rates"
+        },
+        {
+          "headline": "US diesel prices to stay high into 2027 amid Iran conflict: FT",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbzF1Rm4tcDZTMDdrcHg4M0Z6SG5UTXNxZU1sVzQ4dm03QUdicjVLVzY3cTVpSmxyZ1pkTFZUZUhUSW0zWnhmSDBtZ0dfTGNpRzJuZXEyOTRDbXNXejMwRVdTTjNZbHdaRGQ4V0FQdHR4Wmc4UmVvTnRSZGMzS3I0ejI2bHl0WXpjR20yVVQ1OGxwQms?oc=5",
+          "published_unix": 1796767809,
+          "provider": "Crypto Briefing",
+          "region": "Global",
+          "theme": "Geopolitics / oil"
+        },
+        {
+          "headline": "SEC Pauses NYSE Bid to Kick Off Tiny Firms After Legal Fight",
+          "link": "https://www.livemint.com/market/sec-pauses-nyse-bid-to-kick-off-tiny-firms-after-legal-fight-11796767267563.html",
+          "published_unix": 1796767267,
+          "provider": "Livemint Markets",
+          "region": "India",
+          "theme": "Markets"
+        },
+        {
+          "headline": "Stocks making the biggest moves after hours: AeroVironment, Lululemon, Synopsys & more",
+          "link": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
+          "published_unix": 1796766456,
+          "provider": "CNBC World Markets",
+          "region": "US / World",
+          "theme": "Markets"
+        },
+        {
+          "headline": "Wall Street Is Losing Confidence in Seagate Stock. How You Should Play It Here",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUi1Oa1prSUw0S2lJdXFwY2lwVFdsbVJxTVZTanVINzYyQmM3a3BPdTRLc291MTFUSHZIX3R0N0VuMDl6R1VUVUtvb3VMZmIzN3pCcWtvVU51SVVXZVJUaEhtY0Jfa1Nfd2xxSjdvV2NBaXVGb01aTnE5blZ2ZGxkTjk3R3NQa1pyaHM0WlU2dXZxUFVEUXpOeWhGUUVYMTJ5Vk56c2FXczB4djBncjhPTGdoT2t3WDUzYzMxWmV3?oc=5",
+          "published_unix": 1796766024,
+          "provider": "Barchart.com",
+          "region": "US / World",
+          "theme": "Markets"
+        },
+        {
+          "headline": "Dow Jones closes 313 points higher as technology stocks lead Wall Street rebound",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaHEwdHZYSVBVWWd5eHJORFNheEpZUThoaC05TlRQY2lsNlhMUC1rZ3k4Y0hGMVc0UGFSMmRjZzFaZmozc0tqeHhKZVJFRUNkeWVNYjZoTnpxdGlNd1N0MGpYbTcwSDU1QlNYUm5WUVRoYTV3Mk1tbjJxSDZ3dlFsZTkwZXhzU3BoaW53SllrMzNvTEtDREQ5TUVLcExOQUVSWWtJa3Vmb3dYQ1Z3SFdCSEZ6ejVCVDZ1dGlN?oc=5",
+          "published_unix": 1796766023,
+          "provider": "Invezz",
+          "region": "US / World",
+          "theme": "Markets"
+        },
+        {
+          "headline": "US stocks advance ahead of Fed decision",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSDFWU3ZCRmNkUEZ1NEpMLUQwNS1jMkdSbjRveWg4U1JjTUpyYWQwQ1hJaGk1QV9rbkJLSmtoaVR2a1ppNzhFSXNzNjhMc0U3Y1VDOFZYZTd0ck1OMTI5MkZydm1YTjR2UFFRbl9vSUxYXzZtMl9CVVY4YzdBOEFldldn?oc=5",
+          "published_unix": 1796765633,
+          "provider": "Yahoo Finance Singapore",
+          "region": "US / World",
+          "theme": "Markets"
+        },
+        {
+          "headline": "AUGMONT ENTERPRISES LTD Share Price",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pOGJlSExaX3FzWnFkQURKdGFqUmRmalIwbE9SZUFTWlpUQS1IT2hXV1RPQ2xXbHJTNVB0c1lRU0tBZmJCUlBxV0Q5TnlaUUtxSWpvUmR3RnBROFBXYmh0MDB0Y3E3eTZaTUlCWm95Yw?oc=5",
+          "published_unix": 1796764586,
+          "provider": "Upstox",
+          "region": "India",
+          "theme": "FII / DII flows"
+        },
+        {
+          "headline": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX2lEbzJxeHpMZElPTUpZUTE5MDhpSDZJUTZlMjZtMUJIY0p1T1Q5aFR5QUk2bmlNWElFMzZXOVBqME0zSzVwdVdWS080SEZRNkh0ajF6QktrZllxSU9sSDdVeWZTZFBXQ0RYLXdHWDJYMEpfNTBzeXM2Smd4ZVQzMjEySnNtMUNzdTRvem1sVmlMOU5nR244LTZTbFNaOWhGSkE?oc=5",
+          "published_unix": 1796764199,
+          "provider": "WHEC.com",
+          "region": "Global",
+          "theme": "Geopolitics / oil"
+        },
+        {
+          "headline": "Central Bank eases Foreign Investment Rules in corporate debt market",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQlZRaWxoXzltUDhYUmlzSlZUSGlHbFNrZEpoWkZWbHBwVzlValRkRHYwYTBpaW9mQXNMTEE5M3p0eTA4NWJBblUza2tCTFQtSDJ4cnhCTllSb1hNU1BZS1FscTFxbk1SUWtJcnROc3FROXV6SldtdVJzb3hsWkRUeFZBTGctU3lCc0t0Q0U4QWdUeHMwTVg3R3pwcw?oc=5",
+          "published_unix": 1796763886,
+          "provider": "News On AIR",
+          "region": "India",
+          "theme": "Policy"
+        },
+        {
+          "headline": "Battered in the AI sell-off: The data center buildout is only half the story for this stock",
+          "link": "https://www.cnbc.com/2026/12/08/ttm-technologies-stock-valuation.html",
+          "published_unix": 1796763296,
+          "provider": "CNBC World Markets",
+          "region": "US / World",
+          "theme": "Markets"
+        },
+        {
+          "headline": "Australia Private Credit Flows Sink 65% as Sector Loses Luster",
+          "link": "https://www.livemint.com/market/australia-private-credit-flows-sink-65-as-sector-loses-luster-11796763145421.html",
+          "published_unix": 1796763145,
+          "provider": "Livemint Markets",
+          "region": "India",
+          "theme": "Markets"
+        },
+        {
+          "headline": "ECB\u2019s Measured Rate Increases Appropriate, Vujcic Tells Euronews",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ1JfNFBmc0duaFROWXIyR2tXNzBJNjhmbW8yUmowcTN0QUh6MXVXeTNBeFptMFQwYjRrdG1KY3E0WGx3NHpPWTZab255YUl3QWJtQ19Ucy1kUmhLSEZpWVpkOVAzazREMEhVbWdwci0xSDJhenVmRjN4ZDNNZ2V4eUhsY19sUC1lUVpMaUhhWnlFT0l2aDZ4aWZFbXJUZmIzQWlPTlU5bWdpUWRuRVpnYWxFaFI?oc=5",
+          "published_unix": 1796760600,
+          "provider": "Bloomberg.com",
+          "region": "EU",
+          "theme": "ECB / rates"
+        },
+        {
+          "headline": "LEAP INDIA LIMITED Share Price",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXUzBDbHlYWm5Hb2h4dGVRaEpYME5Ib1RGVjB4XzV3bkhiYkpRbk9MQ1E2TktlaHNkNEpleWdTcEUySWp1bGc3cm5QMWw2elJvekhRUEgweG5mVVRzTHB0YWpFQ3dVcUpW?oc=5",
+          "published_unix": 1796760421,
+          "provider": "Upstox",
+          "region": "India",
+          "theme": "FII / DII flows"
+        },
+        {
+          "headline": "How Tech Exposure Splits European Stocks into Leaders and Laggards",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMlVzeWRVV3hvLTFZbkRERHNjQkVkTGZBMDFpZnVBMjZPejlKbk1nRlI3Y1l4Z0FkWXJTbXJzU0lOUEdIRjdtRjVUMHg1Ml9QZXJ2Q3dHaEFhMGo5M25XUnFNVG16ZE9DSGVfUUVXaGdYREtqSnIzYkNwYlZQZ3ZESWpKZXVhLTF4TjZnLW8zNnNlcEY0OUVnOUQ3UXlMTlZWUllpVw?oc=5",
+          "published_unix": 1796760413,
+          "provider": "StoneX",
+          "region": "EU",
+          "theme": "Markets"
+        },
+        {
+          "headline": "METALIC TECHNOFORGE LTD Share Price",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwMXZ5aWdNel8zdHFUZjhsQTM1bi1SUmstcGlhZTU1UHlIQTd3YnBOY3c4SC1FN0J5MWU5YTdPa2dvMHNLcEJPMWVPS0J5Y0QwTUpSdUNvSTdZNE0ydFg2UkxZd2liYmM0c2ZJTkVZRQ?oc=5",
+          "published_unix": 1796760267,
+          "provider": "Upstox",
+          "region": "India",
+          "theme": "FII / DII flows"
+        },
+        {
+          "headline": "Bitcoin Pares Losses on Anthropic Move as $35,000 Puts Draw Bids",
+          "link": "https://www.livemint.com/market/bitcoin-pares-losses-on-anthropic-move-as-35-000-puts-draw-bids-11796758938413.html",
+          "published_unix": 1796758937,
+          "provider": "Livemint Markets",
+          "region": "India",
+          "theme": "Markets"
+        },
+        {
+          "headline": "Singapore Exchange stock adds two China technology ETFs",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeDBzNGhKbWZEUU4wQXJ2cHZ4VHFNckpzblRqS0d4SWtVV1Jhak8tUXNzZk9SQ3o1eDIwUEplTTdKdFFtaEZHNzhKeGpzZTFUNzktdWk4Y25JVE5Ia3JpX1YxMVlJem55dXJva21NU2lnVlFDX1piVGg2b3FuTjQtRkdudUFuRkFvYWVKZEtMUkYxMkpBWm5Xalc1R0RjcmdfSmxqOWZTZkFXYlphNW1OcDgwZ1NDdTRHZEE?oc=5",
+          "published_unix": 1796758103,
+          "provider": "ad-hoc-news.de",
+          "region": "ASEAN",
+          "theme": "Markets"
+        },
+        {
+          "headline": "Gold edges down as traders brace for Feds final rate decision of the year",
+          "link": "https://www.livemint.com/market/gold-edges-down-as-traders-brace-for-feds-final-rate-decision-of-the-year-11796757274082.html",
+          "published_unix": 1796757273,
+          "provider": "Livemint Markets",
+          "region": "India",
+          "theme": "Markets"
+        },
+        {
+          "headline": "SBI FUNDS MANAGEMENT LTD Share Price - Live NSE: SBIFUNDS Stock Price & Chart",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iR3N0X3ZRWmNrR0l0TFpyRkl1R1JfamY0Y1VkdnBsQmxIRWtjNWxPWlhhVElkY01BdlhmNnZNcktvRWdZMmtReWNVTTFmOVotUXp0QkxyTTBjN2gyWTdTVWh1bmtyMU9oMF9OYlpIZUg?oc=5",
+          "published_unix": 1796756886,
+          "provider": "Upstox",
+          "region": "India",
+          "theme": "FII / DII flows"
+        },
+        {
+          "headline": "Why The Us Sanctions Iranian Oil Shipping Networks Harder No",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KTk96NTIwM1BVVmJ0aWg3TDV0bk5jZEQzTnA3UzJGSjhYRlhiX3RpN3BpbzZETjZvSWt3RWRhOEg0OGR0R0ZNWlhCN2Utb2VPNU0xaHhVWUVRekh4MlRUcEstQ0NXUEpUUlVXb0tsYl9uQ21xVlJqT0tiRlI4U2M?oc=5",
+          "published_unix": 1796756867,
+          "provider": "\u0418\u0424\u0417 \u0420\u0410\u041d",
+          "region": "Global",
+          "theme": "Geopolitics / oil"
+        },
+        {
+          "headline": "SEC Crackdown on Foreign Stock Manipulation Cites More Brokers",
+          "link": "https://www.livemint.com/market/sec-crackdown-on-foreign-stock-manipulation-cites-more-brokers-11796756774489.html",
+          "published_unix": 1796756774,
+          "provider": "Livemint Markets",
+          "region": "India",
           "theme": "Markets"
         },
         {
@@ -39654,22 +40006,6 @@
           "provider": "Seeking Alpha",
           "region": "Global",
           "theme": "Geopolitics / oil"
-        },
-        {
-          "headline": "Allspring Global Investments Forecasts Fed Rate Hike and Continued Volatility Through 2027",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEhQNklFYjNtU1FOVGJtZ2ptOUpZd21BVEhFVzRlWkF2Q0pCcEJyUG5rRzd3WFd0OUEySE1yVzFFUEdfWEhsTk5oWkFnelg4SnFtRG1MbXBOekQ5V3YyY09pWTJZQVJQamtodGhzWHpUWUJhb3pxSGhlalhaU05SNDhLSUNXWWItVkszUU1MUTNTcnotMXNtMmdkQlhhaHp5a1Q5M2Nyd3pmRVpKMHFFd0doRQ?oc=5",
-          "published_unix": 1796755483,
-          "provider": "FF News",
-          "region": "US / World",
-          "theme": "Fed / rates"
-        },
-        {
-          "headline": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-          "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-          "published_unix": 1796755482,
-          "provider": "CNBC World Markets",
-          "region": "US / World",
-          "theme": "Markets"
         },
         {
           "headline": "Wall Street Sees Record Muni Sales Above $600 Billion in 2027",
@@ -39688,78 +40024,6 @@
           "theme": "RBI / rates"
         },
         {
-          "headline": "The Fed is expected to raise rates this week. Here's why mortgage rates may not budge \u2014 even in 2027",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Mb3lXZDZjT0doUTk4bElXSWNuVGFlYzZtZGRMeEFqeFBSbUREbFJpdjJ1TmVCT3FsSFFhdERpR2pwZGlMalIwMEFta1EwRHFkSV9IVHpGOHRwN1cwVzhPckJwVG9kdDJxUWlKd3NrVUF0U1JtM1d3?oc=5",
-          "published_unix": 1796755008,
-          "provider": "Inman Real Estate News",
-          "region": "US / World",
-          "theme": "Fed / rates"
-        },
-        {
-          "headline": "Treasury yields are little changed ahead of Fed\u2019s December meeting",
-          "link": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
-          "published_unix": 1796754968,
-          "provider": "CNBC World Markets",
-          "region": "US / World",
-          "theme": "Markets"
-        },
-        {
-          "headline": "How 23-hour stock trading works, and what Wall Street is learning from the rollout",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMm9vNnRHQ1ZtV2tQbWVyRTVyN25FQzZNRkN1MHBxUU5aQjEweXpWYVRkSlZTTHdyLUNQdDdobXVGc2xoWklDU3UtNVdTZm9SLVdhOW5EUkdGWmlpZFJRVFhQZDM3eTBTX3ZSYlRsOXA0cmNmVFc1OXN6VHQ0YW96aTRMcEZoSU04RE1aZm5tOVNyVkloMHQ5SElBS19IY1NvQmIwVk12YlktT3pKcjNVeFRTQll1Zi13Q3JYeERMUGtWSWpOeFQ2THdmc0diZ1hoNk9nMQ?oc=5",
-          "published_unix": 1796754407,
-          "provider": "Yahoo Finance",
-          "region": "US / World",
-          "theme": "Markets"
-        },
-        {
-          "headline": "ASX set to decline, Wall Street wobbles ahead of Fed decision",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZDJHd0N2R0ZHbldvTVJyTWVGMy1IU0xoQUJwRnJjVHNQS3VmUjQ1MVZmVkZoTUNMQ3RxdXB1cWJocWFaQ2VOVWdmbXNaUzdjSXlFejFNODZxdzJkR2hrZHZJb2cyWEU1aG00N3BzTVRCelFCZWs5M05ZTU5nZWljWnhxbXJCbzY5UkNnMDdqVEV2NGp2bzBISHlodWY2R2FPZlVaWmJqa1VZbFFCNERaSFFGVkNjT1RuZEJGdFdB?oc=5",
-          "published_unix": 1796754131,
-          "provider": "SMH.com.au",
-          "region": "US / World",
-          "theme": "Markets"
-        },
-        {
-          "headline": "Markets today: Wall Street wobbles ahead of Fed decision, ASX set to decline",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHNLeTdKaWVqT1ZsZjJ5ZTZoUTUtZ1V1Uk1XZWstV2dwTURwbnB1cGk0a1V6NU5EWG8xY2hRN2hPQUlIVThCVElBOHhsRWE4dDdIRmhIMXVacUsxdF9iTXY5b3NrMXpnV2M4STBrMUlkaTAzVVhzZ0ZTN1oxanpNYzdCSm1JbGd0N1FFT1dNcFNybnpFNUR0SnVjTEVva0hKZXBSOFFnTTVyMXFZSElaU094TC1RTm5Od2tvNHhYekhXUQ?oc=5",
-          "published_unix": 1796754131,
-          "provider": "The Age",
-          "region": "US / World",
-          "theme": "Markets"
-        },
-        {
-          "headline": "European shares end lower as caution sets in ahead of Fed decision; Thyssenkrupp falls",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTFNIZWxLQ3p1WHAyTXE5NmRHRldHNGRsYXNqNHdlNzg2eVJsSk5OSWk2YnIwTS1jNnJMdmFUVnZ1TG5GaGpiOTl0N3h0eklIajA4bTZqVFBYYUZPUzdDMkpXcE1UTnlmZE1uWV9SLUdpa3d5ZmtpS2ZHUGpzOWN2azJueks1bkc1aHBmYzdrNXNBbHpHcmdOTUY0UWxOaWlmTWc2ZQ?oc=5",
-          "published_unix": 1796753948,
-          "provider": "Yahoo Finance",
-          "region": "US / World",
-          "theme": "Fed / rates"
-        },
-        {
-          "headline": "Federal Reserve likely to raise rates to keep up inflation fight",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OVFp6SmdwQXlhSlMxZDZQZzZiVDJHZzluU0lSWDRBSUo2UUpIWFd5TjdxajEzSUJ4QWh1YTlJZXlZRkNXVlVLdkZXcktWSWd5akxGQUNmeHpHNFZkaXpyTWoycks2UGdad3JuSHZ6Q21xZUNWRjZ30gF8QVVfeXFMT2lHZzdfYjlaQ3NmNFV6dkJIbUJrcWZGN00wTm1BVGVxS2tGbkd3YUpNd0pxZVJKdkFfM0taNS1QQ1oxVzZPTkkyUG95bjIwTzI4NS1EQ1ZTSzZEdzMtaDVlQWl6cEtiNXJDM210LWVWamVGelNJOFRZcjdjUg?oc=5",
-          "published_unix": 1796753940,
-          "provider": "The Hill",
-          "region": "US / World",
-          "theme": "Fed / rates"
-        },
-        {
-          "headline": "Gold price slips below $3,800 as Fed's 2027 rate path looms",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRkJlS0ZhU2RQUEFJN3NCNmt3bC1tLXZrb01ETTZlSDZZNlladDUxMkJlY055ZGVmRzBxZmI2WGwyTlc0eS1VdTY4ZF9aMUw3VHNnbWZsVVUyU2VhMUhTUExYeXNlTnJ0eS0wcHg0Q29rNUNheGg5MGNjdDZBSDlfeE85R01MT3FlXzV4R0FEdkVGcnpkWFBTaWxWM0xSS0JaSTMtcngwRTJxTzUyN09pX2ZyUUNxZzc4TWEzZWYzZFQ?oc=5",
-          "published_unix": 1796753915,
-          "provider": "www.tmgm.com",
-          "region": "US / World",
-          "theme": "Fed / rates"
-        },
-        {
-          "headline": "The Fed Meets Dec. 9: Here Are 3 Things Investors Should Watch",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNVNYS181VHdLZzl0VjFEZGc5OGpOZjJmbzcwQlJncDZHNHk2eUNmcXNXclBZX0pMQUpPMXdZQWpQcWNzTzRaTjZkeW10R3I2SGEwSHp4d3U0ZFNHLVVOVzFZQ0o3TmQwUkZ3YjdHV19kbERyNmpabVdWYnNPMWJNSm5ObWhGdlRBd0NnRC1COTRRLTRBTHotTVBrMkttVE5HVEpFNWZaWHhPODBDcUhzVERGcmdDdl9kTlp2NS1DQ0otNEF1LTJYcXRmTm80WjFHWkZPSEdvZnJHUU52cmc?oc=5",
-          "published_unix": 1796753889,
-          "provider": "The Globe and Mail",
-          "region": "US / World",
-          "theme": "Fed / rates"
-        },
-        {
           "headline": "Manchester United shares surge 22% as Saudi investors reportedly eye takeover; how much could club fetch?",
           "link": "https://www.livemint.com/market/stock-market-news/manchester-united-shares-surge-22-as-saudi-investors-reportedly-eye-takeover-how-much-could-club-fetch-11796752469429.html",
           "published_unix": 1796753661,
@@ -39768,36 +40032,20 @@
           "theme": "Markets"
         },
         {
-          "headline": "Stocks making the biggest moves midday: Strategy, Toll Brothers, Cogent Biosciences, Thor Industries, Comcast & more",
-          "link": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
-          "published_unix": 1796753086,
-          "provider": "CNBC World Markets",
-          "region": "US / World",
+          "headline": "Indonesia stocks lower at close of trade; IDX Composite Index down 0.19%",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM3BQZDNKTmhKVERPZmNhNDdSZGp1U0xTUnpHQXVpdHBqd1lFb0tYX3NLUWNNZG45QlNFd1dMOWJWYjNRN2t1WTBXay02bEZKZENJR2dHQy04UHp4TE53X3p1TXM1WGs4N1B3SW1PM3ZzcHhjOEtFQU00NVRZX2pkaDhNY1o4Ym9WOW96RkVhdFUySXlxMXAtMnFJbHg1MFVEZDMtblBfYnN4MVZSOExaTVV0MzJhR1Y3SUUxQzRrbFNPWXlX?oc=5",
+          "published_unix": 1796752977,
+          "provider": "Investing.com",
+          "region": "ASEAN",
           "theme": "Markets"
         },
         {
-          "headline": "Uber Stock Looks Cheap. One Wall Street Firm Still Hit the Brakes.",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQmk5ZHljTGZPM1RpZ3lPRkZINThRbFNpYTdOTnhubWY2YVVrdHdDZDF4UzlfSjBGbzVrTWdhNzVBZEZ3M2RkVWs2OVpzSXZwYUQ4UThuMlNlNGM0cllid1FiZllyLVAtVGtneVQyYUNvMnVnemlVVlFKcWxFVWYtbFdGVHJFdFNsVURScg?oc=5",
-          "published_unix": 1796752800,
-          "provider": "Barron's",
-          "region": "US / World",
-          "theme": "Markets"
-        },
-        {
-          "headline": "US Lowers Forecasts For 2027 Gasoline Prices as Oil Crunch Eases",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM19mN0RiZ2xQSVpqS1VKcktzaDlIc1ZYS0FYREdzZFNCcXo5S19qX3VSMFRfaGNrTHAxS3g3U1M5X0hGdEJzR3ZrdVJUZlpMUGpOVXVVYnBxUU1JaXlDQmkwMm1YdmVBdkVCbFppNEotVlNzekQyM1dleDZ2U3drN2xOU1doNnYwbWszRWNkMTRIbWlEXzBTbUdWTnZNVEtrUE84N1FJU0RuY0wwQXJmVC1kUW9rdw?oc=5",
-          "published_unix": 1796752772,
+          "headline": "Why China's Stock Market Can't Keep Up With India's",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOFdlaGxDR3ZaWUdwSlN2VkZCUjh4eEJYTTdaTjlpNHlBQk9TVG9OaWhjcHB1cnpnYTVzYjc2eWhLMzF2VzZEZmlzc1lBYWYwMXlYejMzam14LXhwTzk1SkdQYi1SMWRPYS1jSEptYk45c0tnbE44N2NIVHhOclNoclJYTmFwelllZS1zSG1SQTJoN0g4Q1VuMA?oc=5",
+          "published_unix": 1796752883,
           "provider": "Bloomberg.com",
-          "region": "Global",
-          "theme": "Geopolitics / oil"
-        },
-        {
-          "headline": "Stocks Edge Higher as Tesla Continues Slide",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa3M2WkcyaVlCdFFWbi1TUDVyU2phbnlzR3FCSFpSaEhWUk9hNnpzaWZuQVk5Y1NrU1J4bzZaWnhTTU42RTNXUWpLZXBsV1NCUVRWYVdwVzhQdnEwYjRzVlpPdW1VZEhDWkpUMG02SVdPZVllVVpGbnFjOElPUEpqdGJJX0haS2J5Y1Y2ag?oc=5",
-          "published_unix": 1796752440,
-          "provider": "WSJ",
-          "region": "US / World",
-          "theme": "Markets"
+          "region": "India",
+          "theme": "Policy"
         },
         {
           "headline": "Sensex slips 71 points, Nifty ends marginally higher as investors await Fed decision",
@@ -39805,38 +40053,6 @@
           "published_unix": 1796752407,
           "provider": "The Indian Awaaz",
           "region": "India",
-          "theme": "Markets"
-        },
-        {
-          "headline": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXR2YUp5QlBSUElXcVZGb3hTM3lHUlFuSXdfUFhOMlg5LTNpVkFQTEhCMHJ2MFBvYTM0Q2VLUmxfNVlMY2hUQ0hFclpiSXNHejFqTU04YmU5cXBEMXFDY2tHV0RqX3hXc0NHQ19rMThUUXFmUUZiUmlGMVZfN2xGaUdId0ZXZ3JZeEVhYmhyR05UZ0xfMGc?oc=5",
-          "published_unix": 1796751840,
-          "provider": "AP News",
-          "region": "US / World",
-          "theme": "Fed / rates"
-        },
-        {
-          "headline": "How Tech Exposure Splits European Stocks into Leaders and Laggards",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaWh0RGduei1IUnZmMVZUY1Z5Vl9uckZ1eFhtaDdrSEM0MF9TdThDeV9GOU5WOV9SdEExamV6OEdEOGdDTHpLZTVnaVdzZmRfOW1iTFZTNnZ3dGh4TTRMZWtrQjdZTTBKTlg2OTU2N0VhOHZWdHUxczlPb2c5ZWd1RTMwR0tLWGhiOHpLRGhVX0E1NDZ5NXA1a0ZNalBuLS1yc1BpLVI2eFc?oc=5",
-          "published_unix": 1796751194,
-          "provider": "StoneX",
-          "region": "EU",
-          "theme": "Markets"
-        },
-        {
-          "headline": "Wall Street Just Witnessed One of the Rarest Stock Market Phenomena Since 1990. Here's What It Could Mean for Investors.",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOM2NNZHFzRXIxaTEtc3FGdWRKR3hnU1o0UVY2cGpnaU42QngzMEtvWkpUYU9YelZqUllGNVR2RVptaU42WEJzVkRQSlpYbmFBNE9abU1TbXJrZzB1d3kxY0V0REFSLXdKOE12eEJVVVJiVDFST2pNOXFuYlNzMWc0b3VhcDgzVEh2QUg2b1NjOGI0dm0zbWxkVklKNUFmZ0hiRHRCRkE3WXg4M2xLc1Bray10Y0pCRGYyVG1OekFtOW9CNmdTM3IxTVlvc2tBWHZmOTFoanlxM002V24xTGpJTkdQRmp1ZEJhY0VxYmk1c3ZKcFE?oc=5",
-          "published_unix": 1796751002,
-          "provider": "The Motley Fool",
-          "region": "US / World",
-          "theme": "Markets"
-        },
-        {
-          "headline": "Wall Street wobbles under the weight of big technology companies following a two-day sell-off",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbENlR25LeGY5bHFtazZOWTlBUUJlV2J4X3QwRFNjMzg1LUpEYkx3LWtaTHRkajE2dlNEQkYxLWNQTWpoM29rdDFJMXFsWndUWmVDQk8tamp4dzgtdktDNEx6THpOT2FCdGZtQ1BzeTRKV0U0ZUltTnlNN2hSd3ZvdlRBb3Rhb2NlS2o5aVZoUm1QMTRaTTlNcW1pTmo?oc=5",
-          "published_unix": 1796750820,
-          "provider": "AP News",
-          "region": "US / World",
           "theme": "Markets"
         },
         {
@@ -39856,35 +40072,11 @@
           "theme": "FII / DII flows"
         },
         {
-          "headline": "Federal Reserve: Dropping dot plot could lift rate volatility \u2013 TD Securities | FXStreet",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByV29WNEVkRXkxZ2ZKd3IybWpESWIzM2FRVi16NzRZNGlwRUplWWNEZEtHZlJud25ZcU9xRldKTy1BNDBDZzFIdjZqMFBJalRhWExv?oc=5",
-          "published_unix": 1796750333,
-          "provider": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-          "region": "US / World",
-          "theme": "Fed / rates"
-        },
-        {
           "headline": "European stocks close lower as Thyssenkrupp sinks 11% and Moonpig 19%",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzVDa2R2NFVNYWJEd1BpYVpiVFpneGRFUFNKUE01MWt0QXV6X01GVWZIWkpxdmdzNlc1azlhZ0IyY2RTWWJfYUNOLUNBbFJrbGtoMzRmQjRRUjZndmhzLU9vYlZNWGlLM1lLUFRmN2Z5My1iR08zOHI3dDZ4OThiTXVxc1RtZmZrUFhjRkNkTTRxQQ?oc=5",
-          "published_unix": 1796749447,
+          "published_unix": 1796750527,
           "provider": "MLQ.ai",
           "region": "EU",
-          "theme": "Markets"
-        },
-        {
-          "headline": "Battered in the AI sell-off: The data center buildout is only half the story for this stock",
-          "link": "https://www.cnbc.com/2026/12/08/ttm-technologies-stock-valuation.html",
-          "published_unix": 1796749260,
-          "provider": "CNBC World Markets",
-          "region": "US / World",
-          "theme": "Markets"
-        },
-        {
-          "headline": "U.S. indexes move past choppiness, rising as Wall Street awaits Fed's decision (SP500:)",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc0hscTMyWGRhQU5GUUhxQ29OXzFtZWxMa0xBenNVWEFIdjZOWWczbUNLQjBLanhETGR4R2VFc2k3eWR1M3k1QjV6T2hOYkFMUEV6VnhfQVYtMlQxcnhHUV84b3Y5Vkc3dThmc1R2NmpVN0k2ZFBCV1JFRTdabDU2Y0NKUmJXVnN4RzM3OVFQX3g?oc=5",
-          "published_unix": 1796749175,
-          "provider": "Seeking Alpha",
-          "region": "US / World",
           "theme": "Markets"
         },
         {
@@ -39896,12 +40088,20 @@
           "theme": "Markets"
         },
         {
-          "headline": "Six Banks Including HDFC and PNB Raise Loan Rates After RBI Repo Rate Hike to 6%",
+          "headline": "Six Banks Including HDFC and PNB Hike Lending Rates After RBI Raises Repo Rate to 6%",
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY2pCeWhsMDVqVzFwN2FtYmR3cjB4OGM4MDVOeEpHSXNNOFd6UnJidDFDSE40X08zUXlyZjZMTGw5YXBUZnE5cXlWY01MNHJaLVBVajN2WGFaN2EyV1RMcHhFWDY5c0FBUzBhZzVOdnladTFyTk1rY0VJN1JpNWpDRGJpcjc4RElDUW5XeEFLZUxuQTJ2djdfelczOXRQdVpoX0pKWUhBRHVBNEl5Wm5pZk5YUGM2UE5PWUxxZ1lFWkR0a2J2QzI0aG5nLUdhdw?oc=5",
           "published_unix": 1796748840,
           "provider": "PSU Connect",
           "region": "India",
           "theme": "RBI / rates"
+        },
+        {
+          "headline": "TEMPORARY DEAL - US Eases Russia Oil Sanctions to Tame Price Surge, Riling European Allies",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZEwteXNCcjlLa1dveThnYmJJMnFFdWNySXl3T19HZThyeUw1Rk52ay1Vak55WFhYNmp4Mk4tbVBjMDBDdUVEVFR0dzFmTmc4MjFKY0NjQXo1eFBicmptSF8tR1NLRUlYQTVjTFZ3UjJSUTdxNExiYUdLNy1tX2pHQS1aS19UUTdVdXF3c3RiU0JmdU9nR1NNb0FycmlxYlZsU2Jhck5WeklVWmRQQjlnT2o0ZmJDQlVv?oc=5",
+          "published_unix": 1796748826,
+          "provider": "EnergyNow",
+          "region": "Global",
+          "theme": "Geopolitics / oil"
         },
         {
           "headline": "Where Did the FTSE 100 (NYSEARCA:EWU) Land at a Record 10,976.93 as Continental Stocks Declined?",
@@ -39912,12 +40112,12 @@
           "theme": "Markets"
         },
         {
-          "headline": "Midday Need to Know: Nvidia weighs further quarterly filing delay, Wall Street leans bullish, & more",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbnNoZGhyd25lR1dPd0hhallocEJjZlhIN2VJR25nbHVoWkdEUEVPU3ViamJTUnpaMEEzUmx5UjEzRWZzVmNyVzJEeTBzOXNJTUNUSGdjYURnRm5jSWZHTnM4blFxSzhSd0tCcGoySElxWmJacU03VExKTU1UcGtLUDZGOURZemRPdmZJekZtVmRWZDRuczFWSVdqY1dFMkhadnRlak8waTFBdElCVDR5RWVWMTZ3aU1MU0NaNHoxTk53NU9LejB5WA?oc=5",
-          "published_unix": 1796747983,
-          "provider": "Seeking Alpha",
-          "region": "US / World",
-          "theme": "Markets"
+          "headline": "IFS Bets Big on India\u2019s Industrial AI Market",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOGZGT3RoTVkzRG95TjFQal9KZmZYT3RqSnRsZjdmOGJfNWNFZFZueURPNFhBQ185RlZ5LWlSQjlNcnZaTGlaYVJiaHRlSXVlUjNvdF9vZ3NPMHd5OVFGR3JGbm9wb3lGYXBwX1h4cnVWNmhYNTFmLU5oYTlabllQV3dZQQ?oc=5",
+          "published_unix": 1796748162,
+          "provider": "India Business Trade",
+          "region": "India",
+          "theme": "Policy"
         },
         {
           "headline": "Alufluoride board approves strike off of Singapore subsidiary Alufluoride International",
@@ -39926,6 +40126,22 @@
           "provider": "scanx.trade",
           "region": "ASEAN",
           "theme": "Markets"
+        },
+        {
+          "headline": "Iran Peace Deal No Silver Bullet for Fed\u2019s Inflation Dilemma: Mike Dolan",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUjJDTHdtOHVpZ2tWbTUwRW5KeUp4YnVBU0t1cGFHaGE1WmpqQ1Q0d0s1c1hncTNybUR3TUFETElIWWVoSFJNUW1OLVFnVzRhZkl0VU9NbzFkSG5SdG1aT2dwNFBfWkFsT0kxSW1yTjFBSlNRUUx0Njh1NkpyOFV6cE5oQU9BWi1SeGx3dy1iN1lZNkNTVlphNnFuVFdPSzJNLXc?oc=5",
+          "published_unix": 1796747774,
+          "provider": "EnergyNow",
+          "region": "Global",
+          "theme": "Geopolitics / oil"
+        },
+        {
+          "headline": "Manufacturing Momentum:Building a Self-Reliant India",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvRmtvLV9MbC1nX2RudWdiZ2xQUnpCRmtTTU0xNkF2eV96Zi1kUUhkVjlrMWNGUkVKZzZXRUdEQjN0eGZRS3AxSm1BWC0tbnVHOXU2LUJDNlR1eDVpY1B0N09Ga01xUG9XSzVRejNpOHRvREdBS3c?oc=5",
+          "published_unix": 1796747295,
+          "provider": "www.pib.gov.in",
+          "region": "India",
+          "theme": "Policy"
         },
         {
           "headline": "\u2018Take your 5%\u2019: Why the market may keep moving into bonds through the Fed's next rate hike",
@@ -39944,6 +40160,14 @@
           "theme": "RBI / rates"
         },
         {
+          "headline": "3 European Dividend Stocks That Could Benefit From Higher ECB Rates",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR2NPQWEyT3JJQm1lVkdGdzlTakNOMTVzTi1BZHpCenIwX2w0d3NmbjZNOHJrVkpILTJPN3FDYV9MbU1FSkVkaVNJd3pnd08tRV9tSkxaQzA0WEVYdWV4N1lVOU5UZko2bHFwYU9XblRYdzM1ekFkOFZnSkk2eWtscWR1MURMQU5DM0Nfa19vbElpeDV5eUdCU1FJR0R3dw?oc=5",
+          "published_unix": 1796746289,
+          "provider": "Yahoo Finance",
+          "region": "EU",
+          "theme": "ECB / rates"
+        },
+        {
           "headline": "Peterson: Why this could be the last boring Fed meeting",
           "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
           "published_unix": 1796745905,
@@ -39960,19 +40184,19 @@
           "theme": "RBI official"
         },
         {
-          "headline": "Sensex Falls 71 Points as Banking Stocks Weigh on Markets; Midcaps Outperform",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUmc0Nlkwd2htUE1TU1ZJOTJBNzQzdGhpRHYtd2NNUlc4dkNvRmV5U0lSTl9KaVVfS0FjTjVUT3M1OG56N1g4aDV6RnNrQ2lpVGZJZHFKN05hdUVwVWJubTlGbHRoRF9IeTJUTGNpaVNaQVdXTlVMYXM2YU9hT185Nm9nRlowVEZjdUF3ZG5FeERNYk90Qm9UMUhYMndQRGNJSG16QWVzUVQ?oc=5",
-          "published_unix": 1796745854,
-          "provider": "INDIA New England News",
-          "region": "India",
-          "theme": "Markets"
+          "headline": "Oil Slides as Middle East Uncertainty Keeps Markets on Edge",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYWMwWlJlWUVqWVcxYjY3eDRvdXVwdVlhbVByQWdWNnFqNDZkOEl6QXhaQTVzZUpCNlpVSmFUNzR3c09Uc3JOeVJDUXNLZWk5eVBobXB5RGtSRjJHUXlXTWpyaE55MzVNeXBPd0ZQVEFnbF9neFB1QXpsUW5ZTVMwYzhCa1NUZUs5ZXJUWFFOZi0zMFRi?oc=5",
+          "published_unix": 1796745690,
+          "provider": "EnergyNow.com",
+          "region": "Global",
+          "theme": "Geopolitics / oil"
         },
         {
-          "headline": "Wall Street Heads for an Average Year as AI Fears Spook Investors",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTTJpLVpjOUs3WlVUdEhjTFRVeklTdWlRLVBoQkdHZFd3OWNienRCM0FadVB0N0NSbHp6RmNSb0RUbVV4d055amg3Zk5FbzJuX2JxTVlBejRnMzZad1BWSHJTa3FQMHM3RDhfVlJVS1dGNHBIdHpVU2hnNi1ZS2dfZExPZk5kS2dYYkRkRXVLQTFVVlpQQVlBMQ?oc=5",
-          "published_unix": 1796745840,
-          "provider": "Yahoo Finance",
-          "region": "US / World",
+          "headline": "Sensex Falls 71 Points as Banking Stocks Weigh on Markets; Midcaps Outperform",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUmc0Nlkwd2htUE1TU1ZJOTJBNzQzdGhpRHYtd2NNUlc4dkNvRmV5U0lSTl9KaVVfS0FjTjVUT3M1OG56N1g4aDV6RnNrQ2lpVGZJZHFKN05hdUVwVWJubTlGbHRoRF9IeTJUTGNpaVNaQVdXTlVMYXM2YU9hT185Nm9nRlowVEZjdUF3ZG5FeERNYk90Qm9UMUhYMndQRGNJSG16QWVzUVQ?oc=5",
+          "published_unix": 1796745657,
+          "provider": "INDIA New England News",
+          "region": "India",
           "theme": "Markets"
         },
         {
@@ -39984,12 +40208,20 @@
           "theme": "Markets"
         },
         {
-          "headline": "Oil prices hold near two-week low as economic worries weigh",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
-          "published_unix": 1796745480,
-          "provider": "Reuters",
+          "headline": "US sanctions shipping network it says transported oil for Iran",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWTE0bDJTVlI5bUkwQVN4TTBQNEpxdFhEQy15aFdncmpFRGNVYmF3emdRdkpZNkx1Y0NaMmQtaUtDMXktTjFNVHlMYVU1NEY0MzN3X0RJbERSU0dDeEFuelFCN0ZRSjhIREo3U1dWcVJrV1VJUm1LVk0zZG1FWG5rNzdQWVNtTUxIc2ljTTd4SUFzTUtGSzdlenFpOU5LeFJZZFHSAVNBVV95cUxOZnVyTEhYbzdPb3FOazg2NmN6a0oxa0N1bWhHS2d6MDhpWlRXZXlTOVRsOEozaFVwdGZGXzhWd3VqYngxZWtvVzZIREtleG52SWI2cw?oc=5",
+          "published_unix": 1796744962,
+          "provider": "Aaj English TV",
           "region": "Global",
           "theme": "Geopolitics / oil"
+        },
+        {
+          "headline": "Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PQ1htbHJWQ2cxak5KY2xBSDRvakhKZlRxQTlIdUk2U21adi1ZS2lzX0tjLVFiRUFrT2FVVlVSTEZkNWpsM2ZwTkc4NTFzZnNzaUJUVjJzSEpRcUN2WTZrWkhoSG43aGZXTXBoU2V0Yk1SMnc?oc=5",
+          "published_unix": 1796744367,
+          "provider": "LiveChennai",
+          "region": "India",
+          "theme": "RBI / rates"
         },
         {
           "headline": "Nifty expiry passes without sharp swings under revised CAS framework",
@@ -40016,34 +40248,18 @@
           "theme": "FII / DII flows"
         },
         {
-          "headline": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
-          "link": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
-          "published_unix": 1796743652,
-          "provider": "CNBC World Markets",
-          "region": "US / World",
-          "theme": "Markets"
+          "headline": "Who pays for India's green energy transition? CJI Surya Kant flags consumer costs and legal...",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRzhNM1ZJNzBVSXVUZE9FTllXeXcxaGx0TTAzNnN3aHVlV01tU1A3MXNhSzY3ZVo4eUREbUtZbXNock5pc1J5S0hqVVc1OXBFYnNaS3d3NVZRQml4U1QyUzNoc2hhRWdBMXU1c1FLRjJKcTdGeUs1RVNFM29SNURpUkhLZGFOeFdkdzJvZWZNeWlrbGQ2ZlJ2bjdYeWUtNW0tc0NXT1k4dTk1QzREWFlfSTh1bk1Ya21Tc3NrSHYwZDBTUm92QTlsNFlkM0Q4aEVWYXVFd19NNHNCY2ZWNzdidzFSc3pGVmtHbFdvUU1ka0vSAfABQVVfeXFMTUc4TTNWSTcwVUl1VGRPRU5ZV3l3MWhsdE0wMzZzd2h1ZVdNbVNQNzFzYUs2N2VaOHlERG1LWW1zaHJOaXNSeUtIalVXNTlwRWJzWkt3dzVWUUJpeFNUMlMzaHNoYUVnQTF1NXNRS0YySnE3RnlLNUVTRTNvUjVEaVJIS2RhTnhXZHcyb2VmTXlpa2xkNmZSdm43WHllLTVtLXNDV09ZOHU5NUM0RFhZX0k4dW5NWGttU3Nza0h2MGQwU1JvdkE5bDRZZDNEOGhFVmF1RXdfTTRzQmNmVjc3YncxUnN6RlZrR2xXb1FNZGtL?oc=5",
+          "published_unix": 1796743361,
+          "provider": "Moneycontrol.com",
+          "region": "India",
+          "theme": "Policy"
         },
         {
           "headline": "Market Trading Guide: Voltas, Gabriel India among 5 stocks to buy on Wednesday for good returns",
           "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-voltas-gabriel-india-among-5-stocks-to-buy-on-wednesday-for-good-returns/slideshow/136566622.cms",
           "published_unix": 1796743214,
           "provider": "Economic Times Markets",
-          "region": "India",
-          "theme": "Markets"
-        },
-        {
-          "headline": "ConocoPhillips stock: Singapore court backs ICSID award enforcement",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMzU1TmtTeGltV0RUdnNZRm1UTWRock9QTUsxNXQ4N1E1UmIwdnlOWVdVRXdwcXRJLUtzMGdqUlprT1ROS0ZXb3ZqX0gybVZkVzlPQ245Y1FoVjU1MkdSYXctcERQeDhPNHVVLXE3RlRsaEt5c01sdzNNTUgtLVhWQzk4S1FDeGpVeGRMWFhaNXZBZ0NzR3FCdzRqOWlGSm96b1JTOUtrRlFUNG5wd0dDXzB4ZHJ3NXBhcG5GZWU1Z2JjTFZiYTJVcg?oc=5",
-          "published_unix": 1796742714,
-          "provider": "ad-hoc-news.de",
-          "region": "ASEAN",
-          "theme": "Markets"
-        },
-        {
-          "headline": "Gold price forecast: Can MCX gold reclaim  \u20b91.50 lakh or fall towards  \u20b91 lakh after US Fed meeting? Experts' views",
-          "link": "https://www.livemint.com/market/commodities/gold-price-forecast-can-mcx-gold-reclaim-1-50-lakh-or-fall-towards-1-lakh-after-us-fed-meeting-experts-views-11796738864467.html",
-          "published_unix": 1796741480,
-          "provider": "Livemint Markets",
           "region": "India",
           "theme": "Markets"
         },
@@ -40064,20 +40280,20 @@
           "theme": "RBI / rates"
         },
         {
-          "headline": "Trump\u2019s Iran War Oil Shield is Cracking: Bousso",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd1FvMGlBcHhfNUgtOUsyUHNRcWtHMjVaNGwxc1JabERURTZLVng1UU55bFNTQ2MtUWcwWG9oYlJnYWp5Z1BmVDUxZDhuZ2dWWmx3QXVqdUFrbmtGdjlIcExtdHdEUjRqQTQxTWdxVjVWbXR1SjViWEpNclk4cTh6Ng?oc=5",
-          "published_unix": 1796740835,
-          "provider": "EnergyNow",
-          "region": "Global",
-          "theme": "Geopolitics / oil"
+          "headline": "The New Era of Indian Agriculture and Allied Sectors",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSUZxUkRCX05waVZTZThYT1g1a2h3NXFOTGlfSFFTS0lTTVBDcTl5eXhQZW03aHNzY0E2R0U1VWs3VXNzN2hYRkRpdTJWeGx6MXB0VEpPMGI2dkxzdmg5bmJnSFZhdDRKODlmLW1hb0wzbDh2N3lQQzNwaXRKWXhBbmlWY09ia2FJRXJvTW1Wd2NSMjhkcnYxTEhn?oc=5",
+          "published_unix": 1796741174,
+          "provider": "www.pib.gov.in",
+          "region": "India",
+          "theme": "Policy"
         },
         {
-          "headline": "Oil and gas markets show signs of normalizing despite war",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSzBCdWRSWmhmLXRqb00yNWxsenlDSjQzWmptSEtnbFRXV2FXcDVXLURTbkRUcnp1bUdSMUlSclhKaEVOSTUyQmJRSmJWdm84QS1QSjNUVWxpTjBMNWJxc3VMQ2VKZXRmdFZDRW55N2x5Xy1BOV9WbGhzYVp2TWhlZG9SUVVWejVNTFg3eGowRGFLS1QwcFpWY01QMW5IWTFKUnc?oc=5",
-          "published_unix": 1796740800,
-          "provider": "Semafor",
-          "region": "Global",
-          "theme": "Geopolitics / oil"
+          "headline": "Union Minister Shri Chirag Paswan to Inaugurate NUTRA SAMHITA 2026",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZjBqZWRFdVM3ekxqSmdtVU1fVG5PSEVPLTBQakxHQ0J4enh1dURvU3dqaURtNE44Tlk4bWw5aldGWVlxM1M5QVJxZGlLRFR0SDhxbURnZWxIZVhabktMOFJVSkVGUXRVRnU2aWVNZXNwTnVLN083WmNuOXc3cm5fbWRCSjIxVWtZQUw0VUtKUEZVbnJfMXpaejFZb0laNFRsSlZxTmt4aFlScW5FSktXSHhYX29BcFdWcFZ3RXdmN203RFREXzFINHYxaHNyaGxvM2JfRUhkM1NYalIzVFFtd3FQR0s4UdIB5gFBVV95cUxPZjBqZWRFdVM3ekxqSmdtVU1fVG5PSEVPLTBQakxHQ0J4enh1dURvU3dqaURtNE44Tlk4bWw5aldGWVlxM1M5QVJxZGlLRFR0SDhxbURnZWxIZVhabktMOFJVSkVGUXRVRnU2aWVNZXNwTnVLN083WmNuOXc3cm5fbWRCSjIxVWtZQUw0VUtKUEZVbnJfMXpaejFZb0laNFRsSlZxTmt4aFlScW5FSktXSHhYX29BcFdWcFZ3RXdmN203RFREXzFINHYxaHNyaGxvM2JfRUhkM1NYalIzVFFtd3FQR0s4UQ?oc=5",
+          "published_unix": 1796740814,
+          "provider": "Business Standard",
+          "region": "India",
+          "theme": "Policy"
         },
         {
           "headline": "India\u2019s GST Revenue Jumps 27.2% as DBS Sees Strong GDP Growth",
@@ -40096,12 +40312,12 @@
           "theme": "Markets"
         },
         {
-          "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
-          "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-          "published_unix": 1796740377,
-          "provider": "CNBC World Markets",
-          "region": "US / World",
-          "theme": "Markets"
+          "headline": "Repo Rate Hike: How Will Changing Borrowing Costs Shape India's Real Estate Market In 2026",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTVFpZXhBSm5DLTRqQ0xWck1CXzh4TjBBWDlvNnBGcjBjSFJkU3dzZW5OQ1VtelVOcDMzUVZ4cmcyUUtqSFNQcUhIUW90enFuOGJzdTA2STRTUVAzcnZBU01JVkZhajFyeXNkdmJjeHRsamJtSEZqY1dBZDdLT25tQWZNclNiVWc0NXhtZXJ4Z1VGM2xjTm1OZUNDRU5fRjV1b0NxNTFlZTZPRkZZdnZYMEM5WnJ1U2tjT1NBaXEwSFNwTUV5LTVqQW9RTGxFcVlqdUpRa1JVSzBBUWZIMmM2WGxR0gHiAUFVX3lxTE1NUWlleEFKbkMtNGpDTFZyTUJfOHhOMEFYOW82cEZyMGNIUmRTd3Nlbk5DVW16VU5wMzNRVnhyZzJRS2pIU1BxSEhRb3R6cW44YnN1MDZJNFNRUDNydkFTTUlWRmFqMXJ5c2R2YmN4dGxqYm1IRmpjV0FkN0tPbm1BZk1yU2JVZzQ1eG1lcnhnVUYzbGNObU5lQ0NFTl9GNXVvQ3E1MWVlNk9GRll2dlgwQzlacnVTa2NPU0FpcTBIU3BNRXktNWpBb1FMbEVxWWp1SlFrUlVLMEFRZkgyYzZYbFE?oc=5",
+          "published_unix": 1796740020,
+          "provider": "Outlook Business",
+          "region": "India",
+          "theme": "RBI / rates"
         },
         {
           "headline": "Banks hike deposit rates after RBI\u2019s repo rate increase",
@@ -40112,19 +40328,11 @@
           "theme": "RBI / rates"
         },
         {
-          "headline": "European shares flat ahead of high-stakes Fed meeting",
+          "headline": "European shares fall ahead of high-stakes Fed meeting",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQVJzZTd6OVZPMFliNlpvb0o3bnVVTTJQQ1ZRREN6VFhnZGdhdUp6WXhqY1k4SEFxcVNGVjJOeU9pR25scFhIWU00dW1oaGxIbHZKanpMcTJWS3hGdkdvRkFFUGZUN3VWcXlVdjVua2JROC1ZUF9sNk1MNENMRGZNbnZNblVqd3JHcFpVbkRJVXN0RmZYbS15d25YZmZXSzBmZHF1Z3Y1TE1FTlNzM1lsWEFnaGV5LU5pOURlaUJqTFhUQQ?oc=5",
           "published_unix": 1796739121,
           "provider": "Investing.com",
           "region": "EU",
-          "theme": "Markets"
-        },
-        {
-          "headline": "Upcoming IPO: Aditya Creative Ornaments issue to open on Dec 9 \u2013 Price band, issue size, and bidding end date",
-          "link": "https://www.livemint.com/market/ipo/upcoming-ipo-aditya-creative-ornaments-issue-to-open-on-dec-9-price-band-issue-size-and-bidding-end-date-11796735469686.html",
-          "published_unix": 1796739081,
-          "provider": "Livemint Markets",
-          "region": "India",
           "theme": "Markets"
         },
         {
@@ -40136,14 +40344,6 @@
           "theme": "RBI / rates"
         },
         {
-          "headline": "Adani Power shares: Up 26% in 2026 | Bernstein remains bullish with \u2018outperform\u2019 rating | Here's what it said",
-          "link": "https://www.livemint.com/market/stock-market-news/adani-power-shares-up-26-in-2026-bernstein-remains-bullish-with-outperform-rating-heres-what-it-said-11796735705904.html",
-          "published_unix": 1796738633,
-          "provider": "Livemint Markets",
-          "region": "India",
-          "theme": "Markets"
-        },
-        {
           "headline": "European Stocks Trade in Narrow Ranges Ahead of Federal Reserve Interest Rate Decision: DAX, CAC, FTSE100",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZU1hRC04MTF5WUltSVVZWWgzcGNrYVBOSVQ1Z2p6RVo2amV5WmhkeElnWXllVlVVcE13bV9kTGgyR3BVbmZKblVQQ19hRmlvYXF5aXo3X1ViNG55NVlVNEMtOVM4YWc1RlJiWjBBQ2JtRzdta2dERVYzekFNWmtRYjA3Z1dlenFvX0FVcg?oc=5",
           "published_unix": 1796738608,
@@ -40152,36 +40352,12 @@
           "theme": "Markets"
         },
         {
-          "headline": "Traders raise a toast to return of VWAP with sharply higher options transactions",
-          "link": "https://www.livemint.com/market/traders-raise-a-toast-to-return-of-vwap-with-sharply-higher-options-transactions-11796732410642.html",
-          "published_unix": 1796738487,
-          "provider": "Livemint Markets",
-          "region": "India",
-          "theme": "Markets"
-        },
-        {
-          "headline": "Sensex Ends Flat, Nifty Holds Above 25,900 As Investors Await Fed Policy Decision",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNE5HZ21EdFBGUzlGX25pSTh1TjBuMUNnTzZFcGs1Ty1KbTdKMXZhQ1RXQ0JuOUo2NElmeUZjbHhGVUMwc3F5NXV2ZDQtUG5ZRzhtSUNubFJEeE4wZWtpaXZ5Z1pRV3FXQ1hRMG4xdTg0cUdtSzkxekVKX1FTNXBHWDhJX2dJYzgxQms3elpJdkNsbUVLalRfb3h2VlZlNm5IbzRodUhaZ2tvaE5hN3ZCRDNpaDlrNnBDcS1rWGRPWFVIZ3EzRGhiRk9qZEUtOVRrME9V?oc=5",
-          "published_unix": 1796738477,
-          "provider": "TradingView",
-          "region": "India",
-          "theme": "Markets"
-        },
-        {
-          "headline": "Nifty 50 eyes positive 2026 close after sharp November recovery: How close is Dalal Street to a comeback?",
-          "link": "https://www.livemint.com/market/stock-market-news/nifty-50-eyes-positive-2026-close-after-sharp-november-recovery-how-close-is-dalal-street-to-a-comeback-11796737767063.html",
-          "published_unix": 1796738310,
-          "provider": "Livemint Markets",
-          "region": "India",
-          "theme": "Markets"
-        },
-        {
-          "headline": "Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqb0FiTl9uSU5YSmNmaFVJSDIyUGNyRVY5RW84UDh4TFJJT3hXZ2hkdGZsNU1icW8tbnBjNlNUcU56eFVHOGhmbkJ5bWs4X3BZTFRQeFRHT3BLRjF0QVJZc282QmQ4MkZ1STBQbzFGUUFsLUE?oc=5",
-          "published_unix": 1796738260,
-          "provider": "LiveChennai",
-          "region": "India",
-          "theme": "RBI / rates"
+          "headline": "ECB and Czech National Bank Rate Decisions on 17 December 2026: What to Expect for Mortgages and Savings",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQVRaNTBXVG1ZSGRFR2RNT2U3VkxEc1dCZ3ZTRklrVHpNc25qa1hERTJNZjhZcmw2VDYxRFZMR29zOXRJeGY0cUVuQnVjMXNBY0RjRmU1anJmVlljeFpxWVhMRDA0d0RBV1RRWC03UG1QSFZ4cjl5QWlCVFdQMFpRS1RzVEFiR25sX2ZuNkNEUy01Y0I2SlRmZjM2TFpXdGItRmRIcEtScDJQM0U4cDJyamdyakNaM00t?oc=5",
+          "published_unix": 1796738212,
+          "provider": "Around Prague",
+          "region": "EU",
+          "theme": "ECB / rates"
         },
         {
           "headline": "ARDEE INDUSTRIES LIMITED Share Price",
@@ -40193,27 +40369,11 @@
         },
         {
           "headline": "Ireland surpasses Singapore in FPI assets under custody, takes third spot",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVnRWV3hxVmY1ZnFuVGpMbTNxVmtEX2hXSzhvaDR6VWJ0SkNiLUVfMEJMU1Y1UWVfU0kxdjRlem1Fdm9UNWVhdjQtdDJvbkFKZWJ6YldvRWRTUkpJa1FSaGlmYXVSTWxXRUVHcXVDcjhJWks4ZFNHemNsRmNJVlR6NlhZNFAzSUMxMnFFc3pDSFJXSlB0NFZ0aEk2SUlWZ19ZVzN2X28zNEpkR3d1eExoTVhiWGJXY3RqZjNzN0w4bHZCX3otTmFudVNaRWJuaFdmZnZoWVBR0gHbAUFVX3lxTFBURWoxRERNY3VfbEhZZDJMRklYT01hSTBuVUZZS0xfV3NicDdfaFRfeXlCVmhvUzRvUjItNzM5dnZocW0xUzNkYUFFdFczVGVmQ3p4eWZRMWJqWWpEZVRBLWF4cmlTUENwSTRsaGl3dHNfcWNpN1hNRjVqY3RiZ2Z0WXdZWVk4dXpyd0FWY3IzbW9oWV85UXYxamtwSlQ0bERtOWliQmxfVnJKdmJFcnBFOWltYWxid2NwbXNpNFJNX0Q2bjg0QTE0bUoxSmhEMG40MUpWcEpvUlNuTQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVEVqMURETWN1X2xIWWQyTEZJWE9NYUkwblVGWUtMX1dzYnA3X2hUX3l5QlZob1M0b1IyLTczOXZ2aHFtMVMzZGFBRXRXM1RlZkN6eHlmUTFiallqRGVUQS1heHJpU1BDcEk0bGhpd3RzX3FjaTdYTUY1amN0YmdmdFl3WVlZOHV6cndBVmNyM21vaFlfOVF2MWprcEpUNGxEbTlpYkJsX1ZySnZiRXJwRTlpbWFsYndjcG1zaTRSTV9ENm44NEExNG1KMUpoRDBuNDFKVnBKb1JTbk3SAdsBQVVfeXFMUFRFajFERE1jdV9sSFlkMkxGSVhPTWFJMG5VRllLTF9Xc2JwN19oVF95eUJWaG9TNG9SMi03Mzl2dmhxbTFTM2RhQUV0VzNUZWZDenh5ZlExYmpZakRlVEEtYXhyaVNQQ3BJNGxoaXd0c19xY2k3WE1GNWpjdGJnZnRZd1lZWTh1enJ3QVZjcjNtb2hZXzlRdjFqa3BKVDRsRG05aWJCbF9Wckp2YkVycEU5aW1hbGJ3Y3Btc2k0Uk1fRDZuODRBMTRtSjFKaEQwbjQxSlZwSm9SU25N?oc=5",
           "published_unix": 1796737621,
           "provider": "Business Standard",
           "region": "ASEAN",
           "theme": "Markets"
-        },
-        {
-          "headline": "Current price of oil as of Dec. 8, 2026",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1YnRPUk1ObzBjVTM4SmFtQ3BxUkdtSjlUb1pKWDJkdElZWkN6Q2tjRzBLQnNDSTBaYXJNazRUa0hzOGpmdHNIZzlZMEdUTFY5X21WSmQtaWpXNG9ELWROUTl3?oc=5",
-          "published_unix": 1796737500,
-          "provider": "Fortune",
-          "region": "Global",
-          "theme": "Geopolitics / oil"
-        },
-        {
-          "headline": "Iran War Upends IEA\u2019s Oil Market Outlook as Global Supply and Demand to Contract in 2026",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPak5XcGxWUXBlNVhTbFd3RkFvM2dzMUdvcm84a3Nzc2hxLVJYMU1zOHBsYlY0eV90Z2NlY0xDajNSdUxweFJ6WVprRjNzOHVrT0cwbXM0LUZvRHRmdF9VMEN0NUZpZ1VjYjFNeEdiSHZ1SHpyZ2otTVhyLXVsb09yVm1NUUhQM2dMMUNkQjFCalh1a2Y3bjlqX1ZNOHFVRDM5Ylh2clBwd0JmTUFtcmZUeUUyRnhsRXNjeUE?oc=5",
-          "published_unix": 1796737283,
-          "provider": "EnergyNow.com",
-          "region": "Global",
-          "theme": "Geopolitics / oil"
         },
         {
           "headline": "Standard Chartered Cuts Bitcoin 2027 Target to $100,000",
@@ -40232,22 +40392,6 @@
           "theme": "Markets"
         },
         {
-          "headline": "Castrol India open offer: Will Sebi intervene in  \u20b911.50 dividend deduction case? All about case and who raised it",
-          "link": "https://www.livemint.com/market/stock-market-news/castrol-india-open-offer-will-sebi-intervene-in-11-50-dividend-deduction-case-all-about-case-and-who-raised-it-11796732764496.html",
-          "published_unix": 1796735270,
-          "provider": "Livemint Markets",
-          "region": "India",
-          "theme": "Markets"
-        },
-        {
-          "headline": "WTI Oil ticks up above $80.00 but remains near two-week lows",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQjV5ZTlIbGhrQm1pcHhaU3h4ZE8yaHY0cDVTdDJ0V1Q1Nl9WRVVtYmtabXg5Q2NkQlIwaENzZzlib05mRlU5QXUwcld0V3l1dldSSjB0UGowSWxHYWpfSU9ZSTNfYUNGME91cldrT2dYLWFOTy0xYjA4NW12UkFrOHNjS3REakg2ejNDVVpjZzRNOVM3Z2gzRU9JSF9KQkEwSktGNUNBNUEyMkQ3NWJfVmxCSzVJX3FyZU1rcFVhQ19aaWVURHc?oc=5",
-          "published_unix": 1796735073,
-          "provider": "www.tmgm.com",
-          "region": "Global",
-          "theme": "Geopolitics / oil"
-        },
-        {
           "headline": "Tesla-SpaceX mega-merger falls through after months of talks. What went wrong?",
           "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/tesla-spacex-mega-merger-falls-through-after-months-of-talks-what-went-wrong/slideshow/136562390.cms",
           "published_unix": 1796734770,
@@ -40264,12 +40408,12 @@
           "theme": "Markets"
         },
         {
-          "headline": "Repo Rate Hike: How Will Changing Borrowing Costs Shape India's Real Estate Market in 2026",
-          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNQ2ViS0phNVJMbDlEV3QyMnlldUVHbE5zNmdHRXpPbXFIWjY1RU5UWXdNMGxxdUdOWlRjekt1OFlXQlJNV256cl84dXdEUkhjcV85OTRXRGN3bmFtYkNLN2IxcThvOFptYWlNdEhodzR5dGpldDdwckJqV3h3Tkg0N1NwN0pJMEZUR0ZFZEZLZlhwTTZpMzFFdlRGTUs5S1dTRkM0cTVYMklzRW9TZThpQkhJS0Y3MmplQUVEQWhoVzlfTnZ0TFI4T1ZrSnRncWJ4VWlaN2lXVGt3MEFma1c3ZXNYT2NIWTl5ZzZNUldTRFQySjNOYW1MX2FBRnExQjJxWDl6RldCR3BMWEE4MVBPWHhpNjVNOURYNjEycw?oc=5",
-          "published_unix": 1796733552,
-          "provider": "Dailyhunt",
+          "headline": "Indian paper imports face industry call for a 25% duty",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aWkFIYTlFWU1UMmttdTI5cnNTTzU4LXo0R0tqdk1ESTlFY2owVWlhbElWUXpfREdBblUydmpxVl91NGtfcWY1X2c4QW1TcnVWR3l2MkNtVDE?oc=5",
+          "published_unix": 1796733888,
+          "provider": "Papnews",
           "region": "India",
-          "theme": "RBI / rates"
+          "theme": "Policy"
         },
         {
           "headline": "Piccadily Agro Industries among 8 stocks that hit 52-week lows and fell up to 20% in a month",
@@ -40284,22 +40428,6 @@
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa3dkXzQwRTNId09MZ1JlbzNybjNkbDJlRUo0eFRlSjQ3bDhZbXdCY3VOaWphZWJRd2UzejhzV213MkVNSF9rek5NNTRPcGhFN2J5QW1GWl9SZWktSGdUZmdubmdDUTZoQTNCY3Z5RFAtY055WGFhank4Zzc1YnF3NmFwTW1BWDJjZzdXREwtQmMtejhELUFTTDZjRjZTOGhPQWZHbGFpUTZnQkFDeWZYTVp2NU9kbWJBRTRqYTVteDRYTXpX0gHLAUFVX3lxTE9kSmVmWDVtTGlLempnM0RCNjAwZllldFpKd1lIVFZIQ2FkQV8tbGNHdFk2bDlDd2FxVkNUU0R5TWdYNzB3Y2x2Sm1fZXc3NnllQ3laN2VZSGlXOFJ0WGNvdGlZajg0NUY2VkF3U0lvMjB4Qzd0eVR0OTJDMkNZOXlLRWk4Mnp0S3lsZzc1SVIzX2hkZF9rUVQ2MVB6VHlRTDhQQkZVbkZMMC10RVpndG10bmhCSkQwdkZkaUxDZW9fcm1XSzczVVdpWnJj?oc=5",
           "published_unix": 1796733039,
           "provider": "BusinessLine",
-          "region": "India",
-          "theme": "Markets"
-        },
-        {
-          "headline": "Stock market today: Sensex ends lower at 84,406, Nifty rises for third day",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaTVqLWN1dDQ4NjB4akRTZ1Zwai14MWFvQXJIUlliV1l3U3dUdl85N3FaWTRuYm5zd0RhTGxUQnNJZXR6YndQbG1OaDRYaFIxb0FXczl6cWQyWGJoeEV4Q1RmWWR2MVE2c1pMM2FUUXkzUWZlYWN5c1VrRTFWRHpvV3Z0OC1LZFVOZEpLUjdsOGZoY0kzbGtzMlhfRDR4cTJNUlc1d0JyM1ZBelZoSXM0Z05nS3lYQdIBtgFBVV95cUxQaTVqLWN1dDQ4NjB4akRTZ1Zwai14MWFvQXJIUlliV1l3U3dUdl85N3FaWTRuYm5zd0RhTGxUQnNJZXR6YndQbG1OaDRYaFIxb0FXczl6cWQyWGJoeEV4Q1RmWWR2MVE2c1pMM2FUUXkzUWZlYWN5c1VrRTFWRHpvV3Z0OC1LZFVOZEpLUjdsOGZoY0kzbGtzMlhfRDR4cTJNUlc1d0JyM1ZBelZoSXM0Z05nS3lYQQ?oc=5",
-          "published_unix": 1796732701,
-          "provider": "The Pioneer",
-          "region": "India",
-          "theme": "Markets"
-        },
-        {
-          "headline": "News | Mid-Day Nifty, Sensex Gain; Adani Power Falls 9% on Block Deals",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbTQtTEFTZEpHdGl5UEZyMlFrWktnYm83WUFXY0VlcFY5MGUtVVVNY3IyQUpRM0xmZDRmdUpxelBodkRYZ2psODVGSHFPSk1VLVdTVEZJWk53RG5aLXNXSFVLeXNUQWwyRDNOY21JZU5zMnJSOENiVkhqdGZEN1FmVkVnTjZJb1FhYWgtUE9Pdm9lS0lQWVRxRXhtTmo0Q2V2QWxtNmdVX1lZbmd0UlRYOA?oc=5",
-          "published_unix": 1796732512,
-          "provider": "Kalkine India",
           "region": "India",
           "theme": "Markets"
         },
@@ -40328,20 +40456,44 @@
           "theme": "Markets"
         },
         {
+          "headline": "Can the ECB and Federal Reserve tame inflation without hurting economic growth?",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeWRUN2FMeUJUenNWMl92NkFJaGZwLWZIdU94U2VjSlV6MGRFcGllQlkwdnBhTVFkVFBtekZzdUo0V1VFdC1JdlJ5dDhPZS1XSEpJZ3AzRzhGY1ZhOVIwckJWUmVuTXJfY2Q2WkdVSF96Yk1fZWdDYUtBM2pWTVZLWmNfM0ZtWEdGdEk3WGRZNkFYazFYRzN5VWxTUdIBmwFBVV95cUxPS0ppMHQ0cEtfODBNRGdMbVpVbkRlTWdKVEhxZHNyeG5fcDlhSWRoZndteFNOTV9hVUZPeGlJYzdnSGdlZEFZLVB4YUllb09GWWg3OWloX3I2X0piUG1aeUR2WU5fTTRLS1NlaU81QWFoNkdEcGpCYTQ5QkE4RTY0bVhmX0V6cms2cTFwaHNhYzBJWkJOMk1wRDV6NA?oc=5",
+          "published_unix": 1796731748,
+          "provider": "DW.com",
+          "region": "EU",
+          "theme": "ECB / rates"
+        },
+        {
           "headline": "Asian markets up, European indices trading flat",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WSlJQRzlHck1zYklFWDRHNUpPQk4wWF9TLTlaZmtfODlMUHVqR3Iydm9tMzJCaGdjYU53VE45VlpwZTRsM2xROUtfX2FOT3AxWHZmU0NWWmRiSllVRzZuOXNEdkl2R2YycDNNVXpIUExVZzBZR2FxWDNHRVg?oc=5",
-          "published_unix": 1796731254,
+          "published_unix": 1796731248,
           "provider": "News On AIR",
           "region": "EU",
           "theme": "Markets"
         },
         {
-          "headline": "CALIBER MINING AND LOG L Share Price - Live NSE: CMLL Stock Price & Chart",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zbzRGYi1LMFMxV3ZEM1JqQWJUUDNtclp1Vkd6S3hGeTV4NXRCdWRORmxsWW9kNTR1TVZ5aHIxNlJCLWpRVEQ3OGMxVmpMX19semR0QjlkSVRLbVFJSzdhNnJHLVlYTEp1OHVxLUVwMF8?oc=5",
-          "published_unix": 1796729307,
-          "provider": "Upstox",
+          "headline": "Stock Market Today: Sensex Ends Lower, Nifty Closes Below 26,000; IT Stocks Drag Market",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeVM2YzJQMElFbk4wbUpXeDFXS0lzWmd0UkZTVUNOaHJMN25uU0p3UW5IOU9IYnlDZFpYLUVtWDJFemlxQXhUbU00d3JrYy1rRVNnaUlWekVpS3RHME5TUlZlTHc3Y0NqX1VaU2R4QkwyWVh4SURNQ1NLSlFOM1kxMWdON2RULUdmTmhCT2NIWGFKaE5M?oc=5",
+          "published_unix": 1796729406,
+          "provider": "APAC Media",
           "region": "India",
-          "theme": "FII / DII flows"
+          "theme": "Markets"
+        },
+        {
+          "headline": "De Cos pledges to prioritize AI at the ECB",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fc1RTTm5SVkRURkEwVkxLUkg3S3JtdzVEX0ZkOVROVnB1c0FpWjk1U2hRUU02RGNDTW9saDA2WW1HV3QtUVEtVWZBX3NLMjVfYTlQWEhlUHJZOGxnWUxkVzEyTTlSOGJhUGFUSEs5bW1naDZPTzlpenlGZFJQQQ?oc=5",
+          "published_unix": 1796729242,
+          "provider": "Mezha.net",
+          "region": "EU",
+          "theme": "ECB / rates"
+        },
+        {
+          "headline": "No SMS alerts for transactions up to Rs 500 from January",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTmtJRFgyVUh1aHFLMFVWdlV5cjN3cnlTZWR4YTNBOGZsdk5oaTZvYTZSaWpQTFRNVWYzbmVFMl95UDRWNWYtalQyVkpoQ01NNzd5UlV6WHJwWU1ld3RZTWhlQ0FMQjhJTks1cnMxZWF0aC1XaHVUQUxWU09WRXdGQ3Z0cjVMUjFqWU9abEp3SGl6QnBx?oc=5",
+          "published_unix": 1796729144,
+          "provider": "India Business Trade",
+          "region": "India",
+          "theme": "Policy"
         },
         {
           "headline": "Gift Nifty Today: Nifty Set for Strong Gap-Up Opening",
@@ -40352,22 +40504,6 @@
           "theme": "Markets"
         },
         {
-          "headline": "Best S&P 500 ETFs for Singapore investors (2026): A complete guide",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54WUdzQ3JNRmcwdGVOdUdCWWhwNVFGUjhVeHl6UUlWOWhjbnpTRkNvVjQ2eFpGVUpINEw5a0VySnhpWFE3cTZOM2RIVmxUOVhQLTJfWWQtWlk2QmNFSGV4dTFPNA?oc=5",
-          "published_unix": 1796728980,
-          "provider": "Beansprout",
-          "region": "ASEAN",
-          "theme": "Markets"
-        },
-        {
-          "headline": "Oil Falls for Fourth Straight Day Despite LNG Carrier Strike; Saudi Arabia's \"Lowest Price in Decades\" Strategy Pays Off",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HNVVHOUFXNEdoaHdGdWhIY0ptOUZLT3FmNlNObVR5bmFjZDVNWVVGM3dBbW1FTDZUQjBSb3JfOGxOai1jUXBYU19JdndhRzRCYUh3YUROcXVHTG5PbTYzSThrM3RWOTJOZ3liTW15Nko1ZjJJSFE?oc=5",
-          "published_unix": 1796727900,
-          "provider": "BigGo Finance",
-          "region": "Global",
-          "theme": "Geopolitics / oil"
-        },
-        {
           "headline": "GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report",
           "link": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-likely-offloads-adani-power-shares-worth-1-35-billion-report/articleshow/136557400.cms",
           "published_unix": 1796726795,
@@ -40376,12 +40512,28 @@
           "theme": "Markets"
         },
         {
+          "headline": "India's Airline Growth Faces Challenges, Says IATA",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVHlUZU1Bcjk1bnVrVEZfVjF5UExoN2M1cnFpSkVDSF9mck1QYWY0VldCQmpEVlczNHJITVJWclV5LUlaTlZYWEZGREhaM29jTXBBTEFjZW5iSlcyX3lQUDRLUk5BTTVEcm5JYmNvT3BZeFBlckJzTkI3SjNDaDhaOXBnWE5pbkpQa0V3MG9RYkZMaW5HN3FOc2h3bkNaYjI2b1ZZdXYzUkrSAagBQVVfeXFMT1R5VGVNQXI5NW51a1RGX1YxeVBMaDdjNXJxaUpFQ0hfZnJNUGFmNFZXQkJqRFZXMzRySE1SVnJVeS1JWk5WWFhGRkRIWjNvY01wQUxBY2VuYkpXMl95UFA0S1JOQU01RHJuSWJjb09wWXhQZXJCc05CN0ozQ2g4WjlwZ1hOaW5KUGtFdzBvUWJGTGluRzdxTnNod25DWmIyNm9WWXV2M1JK?oc=5",
+          "published_unix": 1796726768,
+          "provider": "Rediff MoneyWiz",
+          "region": "India",
+          "theme": "Policy"
+        },
+        {
           "headline": "JATI Plans Online 2026 Annual Public Expose",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZjF6NWFDU1gzT1VGVUNSc3VjNlhzUGJHTmVrTXA1NzVDTWtDU1Bwc2JvdnpBUU16TWZnM3lZSUlNa0ZEZVhBUHJDZUpSRDNqQ1ZfTWltTHVKTzFMWWdVMERuSUU0SEhsOXlrc0ZYcnBRTHU3RU4tSXhIZVlNTUV0SnM2MHFSeWdSYWdmWUFjOTJmc2NSeGpLQ2hjSQ?oc=5",
           "published_unix": 1796726768,
           "provider": "TipRanks",
           "region": "ASEAN",
           "theme": "Markets"
+        },
+        {
+          "headline": "ECB Says It Will Act on French Bonds Only in Panic",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KLVc4Ry1xQTVQX2FjQnE1eTNSNEF1M0VhbmpFQWdGaGlqazlQSk9HTFBlODBManN1dHZVUWh3b3lZUXBUZTJRTlAyZHFDQzNXU1ZTSzdGQVRjaGtGZFhrQ1FRU2NBdHh6QURjd0VvQkl1RU92OGg1VnFVOGg?oc=5",
+          "published_unix": 1796726760,
+          "provider": "Wisevoter",
+          "region": "EU",
+          "theme": "ECB / rates"
         },
         {
           "headline": "Fed set for another 25-bps rate hike? Inflation worries, Trump pressure and what lies ahead",
@@ -40400,12 +40552,12 @@
           "theme": "Markets"
         },
         {
-          "headline": "Oversea-Chinese Banking Corporation Limited (O39.SI) stock price, news, quote and history",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BY0taMi1oSDg1ZnlEUjVkY2YzS05sQnBieGc4Z0lhQkRwQVZOOG5RV0xUREFLelh5LTJBbG43VHBmdE9tOHFKUWpOZjg1UWtuN3p1Zw?oc=5",
-          "published_unix": 1796726337,
-          "provider": "Yahoo Finance Singapore",
-          "region": "ASEAN",
-          "theme": "Markets"
+          "headline": "German Industrial Production Slumps Ahead of ECB Rate Call",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVlKcU1rb3JjSE4wcVFiVml2VEtrODREWWg1cWJGT045dUsyQzdMZi1jX0FwUlZCVnk5VUhzWG1lcWVqdG0tMF9PZXUyMmx5RHdka2hINDdldWtiMkxtaDhZOTYwUWQyZzBEYUVVSnpiWXFyWU54SXdKU1JadTI3Q2tvdWtyZV9wRFdrYllCeWxjVjVYTUFIWTVpTXFDTng5a0NlVg?oc=5",
+          "published_unix": 1796726220,
+          "provider": "WSJ",
+          "region": "EU",
+          "theme": "ECB / rates"
         },
         {
           "headline": "Singapore\u2019s largest bank opens its gold vault to retail with 1-gram tokens",
@@ -40416,20 +40568,20 @@
           "theme": "Markets"
         },
         {
+          "headline": "ECB to intervene in French bond market only in case of panic: Lane",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaUFSWTRTbFRvUFZGOFJiTnphXzhqVEZlX09XWnliSlBGOVAyOGEzRWRVRlZ1TDF6RjVjb2hIejgxd2dOY1BzUm1zYnlqeXlKeDE4YUdteml2dGtPQ1dXalAtaWVCT1RoNjlHYWdTeFptWVFENU55amY1SGlWd2ZkMHBrT29Tbm84dW1HSEIyelNNSUVTaFFacEVWV2JGTExpX05DTFlnZVgwcW9fQUdsOGRxR09yZFJzSTR0UGE3RDFCRWQ1SEcwdmNGZl9PWmYyNHdmQnFTb1dnNXR1NWM3ckZtN1U2Z9IB3wFBVV95cUxNZHNZcl9ES2p2LTdpZWh1T0o3dzhwX3dRbWlucExwMjEtZ0Vmb3UxM3l0SVF5UnJmNERITTFyOFlqS05lV2hWSkQwX2lNT2dGeko1TEc5cWZxSm80aXhETUl3SFFDUGFtUUl6ZXozVGlSWUZJZDFkSGVUWmRDdlB6c1NzeGRMTmxuNnBtenRsdDAyZDF0dUtjNm5LNktjdzV3Uk1OMTlWekU0Y19RX0xoSTJRS0J0QUlIWHkteV9LbF80ZE5uZFM5b1hsUTEzRFZCeDJsWHllbEt1Ri03VklR?oc=5",
+          "published_unix": 1796725837,
+          "provider": "The Economic Times",
+          "region": "EU",
+          "theme": "ECB / rates"
+        },
+        {
           "headline": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 08, 2026",
           "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64147",
           "published_unix": 1796725800,
           "provider": "RBI press releases",
           "region": "India",
           "theme": "RBI official"
-        },
-        {
-          "headline": "SBI FUNDS MANAGEMENT LTD Share Price - Live NSE: SBIFUNDS Stock Price & Chart",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iR3N0X3ZRWmNrR0l0TFpyRkl1R1JfamY0Y1VkdnBsQmxIRWtjNWxPWlhhVElkY01BdlhmNnZNcktvRWdZMmtReWNVTTFmOVotUXp0QkxyTTBjN2gyWTdTVWh1bmtyMU9oMF9OYlpIZUg?oc=5",
-          "published_unix": 1796725180,
-          "provider": "Upstox",
-          "region": "India",
-          "theme": "FII / DII flows"
         },
         {
           "headline": "Petron Malaysia Share Registrar Changes Name",
@@ -40440,12 +40592,20 @@
           "theme": "Markets"
         },
         {
-          "headline": "Oil\u2019s Long View Darkens as Iran War Refuses to End: Bousso",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbGk3YldhYmQyc3FQMGRoZ0VzSWtVNUdGdFRSZUhfVlItZEk1RzgzTTA0NGcycW5NcS1ZLWZ1TlNaUmNFeHVqZEtjenNSMlEyMUFiaWNvMEswWlRTTmY3S1g2RVhxRVFrNDNmWFR5cDlreWNseGd2VnNUS1pBT0pyblQwdkx3ek1hZVZaM3Fmdw?oc=5",
-          "published_unix": 1796723921,
-          "provider": "EnergyNow",
-          "region": "Global",
-          "theme": "Geopolitics / oil"
+          "headline": "ECB Interest Rate Decision December 2026: Will Rates Rise?",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2ZDMGtfNFVjdVZPd2ZVcjY4RE9lX0YyT2hrUjFnUnlydEdiSU8xV2xQX0s4ZHQ0T0ZIWmJmV1FyVnNjaHdDOHFtbzhidFBCTUc0X25zX3FTVW95SktKd2liVnRoWTFTeVBTOXVvUldjMmFMQ3lQS2hROWN1MktNRWpPZ1lkUUF1b29HcVJ2MjJKM0FxTklGaUlZNTlfbXlkRm5LckFCVkhmS1lDWUpqZktKNTQ?oc=5",
+          "published_unix": 1796724502,
+          "provider": "WEEX",
+          "region": "EU",
+          "theme": "ECB / rates"
+        },
+        {
+          "headline": "STI recoups morning losses to close 0.04% lower on Tuesday",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUjljQUViLVZ5RFFQbmgtX0ZTaUk1MHdaVFE3c21JcGdFMEI2OXBCUHB4X1VNWnRpUG5uVFZHZW55NE5iN21FV3F2S0xCYTdxX295LWIzcGFIcTlNRXdZMDFKU2tJU1FYUXlWUEhmZW5NdEpCYnBPZWVSTmlSQnBZQWdCRFZDTVRqUU53c0t5SlljVFNEMWE5RlJUMHJ6alk?oc=5",
+          "published_unix": 1796724429,
+          "provider": "\u8054\u5408\u65e9\u62a5",
+          "region": "ASEAN",
+          "theme": "Markets"
         },
         {
           "headline": "European Shares Advance as Oil Prices Decline Ahead of Federal Reserve Interest Rate Decision",
@@ -40456,20 +40616,12 @@
           "theme": "Markets"
         },
         {
-          "headline": "LALITHAA JEWELLERY MART L Share Price",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoOHdCMlVvaURHMXJ4c2hkbnBTRGttQjByX056NDFPZER4Z1FNVDhUSTlZeXA1WHBEajYtRzVCMHdCTTVYbmlyNkFuYnFqdzBxUE9rZnBuUVdJdloyVGFtYU4ydlk2LXpJNnFFbzVuWHU4dw?oc=5",
-          "published_unix": 1796723525,
-          "provider": "Upstox",
-          "region": "India",
-          "theme": "FII / DII flows"
-        },
-        {
-          "headline": "INDO-MIM LIMITED Share Price - Live NSE: INDOMIM Stock Price & Chart",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zX2xoLUxFV0F5V1dPUnFqUXB2UGZQcDlrZkZST2R5ZEotRFdkX3BsdnJWcHE5SDBWT1ROSDlSd0ptUnlmVm14b3MwSEhQd0VwQWE4Qkg5RTJsNTAxYTF0azBPN2tlZw?oc=5",
-          "published_unix": 1796723081,
-          "provider": "Upstox",
-          "region": "India",
-          "theme": "FII / DII flows"
+          "headline": "ECB's likely next chief backs gradual pace of interest rate hikes",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUmZqdlZSSklYSXVEalNQSVlXc2xZUzZFbVgzbXdKQkZ6aWtrbVc2ZnkxTU1sTjUxYXhSbWZUMjRGcW52dFM0Uy00TGpIejg3RFJfcEkteFZUV0JjT1BrQzhGTEVxbE0tSEx2U3hkQTNnM0xYQkNlRkJXOWQyM3NXMTI3MjNWUUJQNmExdllsTi01T3BHVmR0S0NnQ1VUNWVQRVZfdmd6TUN1VUNzWC13cFpXM3dEMHM5NnpTTlNrOVpIYTQ0a043NUN1Z0VrRDlud1AzSHdyVGxDZTRqc21xZlQ0QUJpNU9Td0HSAe8BQVVfeXFMTy1ac1gwczNGMExWUHpSTk9YVjkwMFExZHd6dVl1NXhCYXI5d2VhbHpfeXZsWElUdHF6Ri1aSWRIV0U2aGFtZjJieWN2dUZXSkFtWDhkanYwSTY1WDc1SDkxQnBEWFZwUXhQRkhxRmlLcENPUlFxT3NtLXRCRE1ja0djVGNsYkFXSVNpbm9PenBOWGtTYVZIYmowd1pzUm9YUDJrSk9vM2lFQXFkVXFKVS0zbHh4VWxKOEVLQUY1QWc4S0dfN21nZUoxeUg5Y0JSUVVSS1VpRGgxMFB4MUNEMXpJckFyRjBuWjVMZHZ5T00?oc=5",
+          "published_unix": 1796723312,
+          "provider": "The Economic Times",
+          "region": "EU",
+          "theme": "ECB / rates"
         },
         {
           "headline": "GBP/USD, DAX Forecast: Two trades to watch",
@@ -40481,9 +40633,9 @@
         },
         {
           "headline": "European stocks rise as focus turns to Fed; defense shares gain; Thyssenkrupp drops on cash flow warning",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOanVheTE5eGFvOWxlaEtWdVBVWGpuYU1laGJEbHBUam42UGFSQldUX3BLRUZxUTg3TU5mRlFHN2tkZzRuV2VKWFVCSW8xQ2otaWFJZDRyM25aZUd2OW9kd0N1UDFtY3dWUXdEUmdLZ21IS3BfYk5jNk4tYnJlU3gtemFMQkZPQ3FHanBlR3BsMzh1LWF1Z3F2d0Z0VmtrdDA2a1ctRmJmYW8yQXUteXZyVW5rR0kzVks0V0FPZEotSEZvUjhMakZ6RWlIanFfXzEyWHpOV0FUOA?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUWVUVS1Jb3B4bXB1aWc3ajdzcnFXenRMZjVqTkhqTF9SbHFLYTZVYXlUWGpBaWxpcnh0Nm1KMGdWYl9tZllka21JdWwwQXltc0lIbUJ1WERIVG81WlNhWVdOWk8yWWpKWXRDY0Z2dGRsUDFVejBIdEtYMTJ1M1hmcDVyMjhLb2Z0eDdJSm5JNjdGX0VELUxzZF9RN2RBalhZRk9HTW0xVWxERFBXYmh2Q1R1M1JGS1B3cTd3TnFiYVBXUmJJTXRjTl9SSHlETXRCRkZ1TlVmSkZoUDVPOWd4aU1QeVlQYjhhQWhhaUVQRWR3UHRwR2RoSw?oc=5",
           "published_unix": 1796720205,
-          "provider": "Seeking Alpha",
+          "provider": "TradingView",
           "region": "EU",
           "theme": "Markets"
         },
@@ -40541,9 +40693,9 @@
           "name": "Google News: SEBI OR GST OR India government policy markets",
           "region": "India",
           "theme": "Policy",
-          "ok": false,
-          "count": 0,
-          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=SEBI%20OR%20GST%20OR%20India%20governm"
+          "ok": true,
+          "count": 10,
+          "error": null
         },
         {
           "name": "Google News: war OR attack OR sanctions oil prices markets",
@@ -40573,9 +40725,9 @@
           "name": "Google News: ECB interest rates",
           "region": "EU",
           "theme": "ECB / rates",
-          "ok": false,
-          "count": 0,
-          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=ECB%20interest%20rates+when:2d&hl=en-I"
+          "ok": true,
+          "count": 10,
+          "error": null
         },
         {
           "name": "Google News: European stocks DAX",
@@ -40662,14 +40814,15 @@
       "symbols_covered": [
         "ADANIPOWER",
         "BEML",
+        "HSCL",
         "FORCEMOT",
         "INTELLECT",
         "SWANCORP",
         "SRF",
+        "BANKINDIA",
         "TATAELXSI",
-        "RRKABEL",
         "PIIND",
-        "CHAMBLFERT",
+        "STARHEALTH",
         "JSWDULUX",
         "CONCOR",
         "TECHM",
@@ -40681,38 +40834,52 @@
       "items": [
         {
           "symbol": "ADANIPOWER",
+          "headline": "GQG sells 3% in Adani Power for over 10,000 crore",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLVpyRmwwUGplMDVvYS1XaFU2YW94RUJPd1VHZlhUQ0hubTc0RmlPQVRSUHZudE9odWQyZzF0Y2FJcEthWHhNVGUzX08tM2VMTXZtUkpzQVFZT0VrUjViUWFoUXpHMzBhNEF6VW43dHBsbVNQNEZndk1QSUdCeC1Cckg4SGlQWXhJdkxmQzBaa1Nwd2k0YnNSaVhiR2R3NVZpSUNDNF9Ec1hvR1djSzUtMXhNU18zalRyYkJiV1EwdzRXUmZBUHJWd0g4Snc1UdIB0wFBVV95cUxPV285ajJ0bGZHakp2Sm9WN1ZFN2hCTGxTcFo3YUVfVDFDdWhZN3pWbzJHUE1ROGcwUjYwbjhwQnZxUW14RUwtWnNEWmhQRnZDOTlpWE9welB5YUtFM0RSbzJvWTM4aWdhWktVajZDbC1CYVF4ZlRic2pFWURjTkJWSGVkV09kSHdLUy1kZi1wenpUNERLVnpDcXVpQzNwOVhLZmRBTzBaNldlb1ZGRi1KT0d0dENzdENtZEd5dzJsLURBLXhjV2h5QU9ZWFVvOVNIWWNV?oc=5",
+          "published_unix": 1796774160,
+          "provider": "The Times of India"
+        },
+        {
+          "symbol": "ADANIPOWER",
+          "headline": "Adani Enterprises to launch its 4th public issue of NCDs of \u20b91,000 crore, offering up to 9.25% per annum",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTE1WX2ltVWlIV1RoUGdId1FuTC1CN21qTl8yTnRWcXBMWVZMdUVjOEhVc0ZPM0RqeVhQMzFlTnBoeHNCYjhMMGEwT2xkbTVEUFdSQlVXVHpTTHZ3ODlEV3lVckFsbWl6TUh6MmVhTDkzVEdNdFRXUENSbktIRVNWX2lTQzlodXhDeGtDNFRqZlZFcHd1Y0NKVHpjOGlqSGxJRTlMYURiUHdseVl6OGlzYWhPcG9vMlk?oc=5",
+          "published_unix": 1796759412,
+          "provider": "Adani"
+        },
+        {
+          "symbol": "ADANIPOWER",
+          "headline": "Adani Green Becomes First Globally To Cross 10 GWh Single-Site Battery Storage",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZl9TTE1PbzBUYnJuNF9LWF92MWVjUFZGMDRrMExqU0k3bllZYlp4eEdOWEJsUWVQUWktMGN4Z3FBNkZXdXUtNnFoZ0kzTVc1eHg0dFd4cTloOGtEVFkzWS00MU9tRHE2aXJfRGduMFhTOHFUMGZSb2Q1SnBodXhMWTBjY1Z1S3ZIZlphZ292Um5kazNhcE5xMFg1NmJQaXdrSGx1dVN1WDB3T3pH?oc=5",
+          "published_unix": 1796758893,
+          "provider": "BW Businessworld"
+        },
+        {
+          "symbol": "ADANIPOWER",
+          "headline": "Adani Power sets up Odisha subsidiary for nuclear power business",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zVmRFcHpNSWEyYzhETmJ5OGtCMWFWY1VHQzM3ZXFNTXVscVZ4ZHFuM2F1anhodmRSS2E2c3BmRE9sZTlKX1lwSDdLMjJtdFJRam9pRkotYlJ3bUFHNUF6V3cxbGFHZVFBaUQ1OG5oWG8zR1lnNWN5NnVlUWM?oc=5",
+          "published_unix": 1796755849,
+          "provider": "Power Peak Digest"
+        },
+        {
+          "symbol": "ADANIPOWER",
           "headline": "GQG EXITING. INDIA TAKES OVER ADANI.",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeTd0YV85dHpuVEh3MUJNR0FkWjVFcWdkX3V2WUotS19kdWs1RVp6RUZyS04zR3prMXAzMGczVkdBcjBDMlpJd2wyN2ZsbzU3Vnl5T1otOE9IRzZMSUpyNWZndDBCdmNYTDRST1JxRUhwdl9lZnVyUlJCSHozb0VqdXNpLUc?oc=5",
           "published_unix": 1796755777,
           "provider": "BW Businessworld"
         },
         {
-          "symbol": "ADANIPOWER",
-          "headline": "Adani Green Energy crosses 10 GWh BESS capacity at Khavda, Gujarat",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWGdDZ3BoXzBnT1hkWGthblBVenNQSDhWbkJRZjVnaXZqbFNBTTNsc1ZfRnFwOG1JU0FwQk9YbVdOYl91OUg0RFFqT3doM0NveXVVTG9aYzBWaUVCTFc5dE81SnBOaXVXdmswUmdEd3JFeWhVOHI0cmNLYXVMaUlZMXp2bG5MUU5HT3JCTWJWcVprejF3eVBoc1JybV9ZdU9BdjhNYVU0UXBadGg5RkJpekNzcDJKQdIBtgFBVV95cUxOWGdDZ3BoXzBnT1hkWGthblBVenNQSDhWbkJRZjVnaXZqbFNBTTNsc1ZfRnFwOG1JU0FwQk9YbVdOYl91OUg0RFFqT3doM0NveXVVTG9aYzBWaUVCTFc5dE81SnBOaXVXdmswUmdEd3JFeWhVOHI0cmNLYXVMaUlZMXp2bG5MUU5HT3JCTWJWcVprejF3eVBoc1JybV9ZdU9BdjhNYVU0UXBadGg5RkJpekNzcDJKQQ?oc=5",
-          "published_unix": 1796752593,
-          "provider": "MillenniumPost"
+          "symbol": "BEML",
+          "headline": "Bharat Forge vs BEML vs Data Patterns Comparison",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMzJnMWRiZndTVmttUjE1elh1RjFPTVI5OXhBSlFzX3FxNlhoN3hucjQ2UmNwUUdwblZpcjZ1WVVsUkxZaFZzbFFxSzZ2TVlEaV96SXhVclEyd3Zzd0kwTVg3UzBFSjBIZm1zcHhSTHR5amxIOXhMUlEzM2xTVFVxd3IzXzJ3VzV3ajBybXp2WmhtSzF0UEhCMGN6SzZCRWZ1X0E?oc=5",
+          "published_unix": 1796756863,
+          "provider": "Dalal Street Investment Journal"
         },
         {
-          "symbol": "ADANIPOWER",
-          "headline": "Two entities, including GQG Partners divest nearly 3% stake in Adani Power",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTJBRFNSSDJGQVZSQlA2YXhnLWYwa2UyNGVkaXNRTFUxTmRDcDdjQ2pDYmwyaFlPWUtPYVNSNnB1cF91TzhQOFV0LTFUOFRxWmtSREhjU2dqZVlNb0gzcnM2MUYxSExSRWp6d3g4NEUxMWs3NklaMkVrbWNNTEd6R21qRFNzWm9CUzNuNDBmRGl0UHQ2QWFPSVZPVGtkaGxrUk1mS1VuYmRoMjlrOUduVFRFYXV3ZHJ5TWfSAb8BQVVfeXFMTVZzdnJuZHo5R0hjNVpWTkRnVmpELTRsWWhJR2JtRVpfVGphNDVoQmRwQWRSUkxGUW1RWlRwTG5Tc2ZqdjlQcDdqbTFobFZ2cmtpRnN1YkhEZUhyVnZhalFURHF6TURCVTVOa3JGOWNhY3Y1ZE50RGVBSmVoN1VSU09VMkQ3aEV5U2VhTzUzaTJyVXVXbk1DV2tTWGpMY1FjNEJMTUhJVzZMM2lYOTVUTWFQNUdvMkozNGhtNHI1S00?oc=5",
-          "published_unix": 1796752523,
-          "provider": "MillenniumPost"
-        },
-        {
-          "symbol": "ADANIPOWER",
-          "headline": "GQG Partners Sells 3% Adani Power Stake for Rs 10,153 Cr",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMHNaNHhLRi1VcG44VnUxVWRlV0RkUmFEX01tN2hKXzRxUllKQ05mT2VWVXZkNmxLSWNQbVo5c1VsVTZTYW9LWm5BX3Z0Y3ZLblNzbzBTSkl3RFBETWI3WlpOTFl1RVRJMXpybW53RnY5ZWRnX0lCTFplWUUyWDZsVGtCVU1wa3ZMSUFsalpxbG5vdmZuVnJSTE94NHc1ZkRWVE96etIBqgFBVV95cUxQSnJsOVpCZHdUNERnSUN2ZTFqeDN4aHpGOVRNZ0c5ek14bVhGZ0RSQng2U1pHWEJVQlEyQ0lzUkxGMU4yQ0U4aFd5ZkR2Vnk4emlnZmxIanF4TmxwcXhzTG9oWHM4Qkd3YllRZWZwbXlYQUFaYkE1Q0xLQzFnTHkyQXVhOV9rcmhiTGpRc0NSRHFnOTZmRl94eDlQcS05dGtyMEpOUmhFOVZ0Zw?oc=5",
-          "published_unix": 1796749841,
-          "provider": "Rediff MoneyWiz"
-        },
-        {
-          "symbol": "ADANIPOWER",
-          "headline": "Adani secures \u20b95,000 cr Hudco loan for first phase of Dharavi redevelopment",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcWZJbURQa1FDdzVrVkRtaTAycTExNUZPQV9zd0pmMjlLamRxaXZybzhKX2lUTnBjUDlzUWNMWUEybTZNQ29ZRUQxcEdRMFhTYWRmWWRhRkY3NkYtYmNUVWZxd3lYQ2FHM2RBNTRYWnYybEJUaWhOZFFJdy0zTk9abXk4MnhvNm5PUHlrTHZLZkQzVXZyVDk5enBtZUFmYzRnNGtWM2ZqcUZMZVc0eW9VbjNteUllV2Z0QTBQek1WNDN5dmoyQ3FpbnlpYUhVVG5zd25nVDJrQzhYYkXSAeABQVVfeXFMT1F3aThUSlBpWk10b1pYNE1iOVJaYUJmWGh3TGRlTXV2MWNqS0Y2MmdWRC1GT3Z5d0NJQWc3MmIyTlRHN29PQVU1M3lVa3AtTHg4MWRjRVdoMFMySU9aUXhleHVJd2hpd1dxa2VJM05KNGpIUkdsaHhUSDRXX1JTWVZhdDR5cVRHX21jY0JoZHc0RzU3eGZYRklDZXdIUVJjTkVmMmN3NzVQWTU3RFZyMnlRNWJUUGNQYWFTdVpKbEdJUXB5SVc0RjN1aFhSSnBRaEJ6YnlwWTkzVGJIbFV3MnY?oc=5",
-          "published_unix": 1796748775,
-          "provider": "Business Standard"
+          "symbol": "BEML",
+          "headline": "Bharat Forge-led group wins AMCA prototype race, HAL misses out",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPelplTzVobDFia3VWU1ZkWE9jNEtvaGdlekYyNEJ3ZU9PbjBvUDdDOEpscm1Nc1Y5eEtZNmk4UTZueDF2R2FrWEFaS1QxQXFiUEN5YURyN2RLa0RXZXpSSkJ3eXJBYnBuTFpRZzY5MnJwRnZyb0lCcWI4MkIwWUQ5dWV6b0RUTS1fdGNlc015a3M1S0d2bGdSaWNjaVY0TDdsZl9aOVRqel9ScE43eFRpYzN3d0F3LW96c2ZRLWNYY252ZmhSZGp3eC1pNTBsTUxnd3d6LTZuS0JNVnRjNHRSQTJjdVZJMFU?oc=5",
+          "published_unix": 1796753751,
+          "provider": "machinetools.economictimes.indiatimes.com"
         },
         {
           "symbol": "BEML",
@@ -40736,18 +40903,39 @@
           "provider": "Dalal Street Investment Journal"
         },
         {
-          "symbol": "BEML",
-          "headline": "BEML Leads India Pavilion at K-DEX 2026 in South Korea, Showcases ARJUN ARRV and Vande Bharat Sleeper Trainset",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNTluVnBVTTFpZ0xoX2NaenVnYWE2TksxWnBkZ2RoUjdYdEFhNXRNdGNwT2R6YVdsTXc3dWEtVGlQSkgwNWY2M2o3Z3FSNWhlVm93b1JSUWZQbTQtcDVETGhIOGJ4aTZZWEJlcGRLb2V6OU5fbEEteG1ISThmbFRSSDhONFloZjR4dWhlRFpB?oc=5",
-          "published_unix": 1796731488,
-          "provider": "Indian Masterminds"
+          "symbol": "HSCL",
+          "headline": "Himadri Speciality Chemical Scores 84 in S&P Global\u2019s 2026 CSA",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWFdUVHZlUG93XzhZMmk3dmFNQkdkTXhUSWFKeEgwVVFrMVF3OVVfMzg1U0NhWEQ3aE1KT2JMVzB1OTg4dldRQWtVMnVMYVNwX2lYYXc1Zk9pbk5GSTBBdVZGX1NJRHpzS3VlZ2ZJaXE3OGpMZGR3SnB2WVplTTc5T0hiMTdoMlJwMmMxNkZfTTlpMnRkMy1fTGFrYkxuc0E0aFFudjcwb2dBNjA5RkZJdW93?oc=5",
+          "published_unix": 1796753644,
+          "provider": "TipRanks"
         },
         {
-          "symbol": "BEML",
-          "headline": "BEML Confirms Indian Stealth Fighter Win",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSmh5N3o1Um9rLVZyaGhVUVREWVN5RVpUdFU2UXFfMVY2a0d6dVF5bHl0OExlcy1fYWlPQzR2Q0NVSzNqaTVUMzNFYWhScVg1aGJISDRSWmUzSGdKUER2N0p6RVgtS0pNWTNHNVdFMjhZUmwwd1hnN2F2RVFTYU5VTldZYjNsUjNEVlBpTjZEaHYxSk1WYW9RXw?oc=5",
-          "published_unix": 1796731291,
-          "provider": "Aviation Week"
+          "symbol": "HSCL",
+          "headline": "Power Grid Corporation of India gets \u20b9373.86 crore investment approval for OPGW project",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSlZoc1ZjMEFOV0lUZnEzRUtEWDFzZVBfcDRLNnF4dTdIYV93Zk0zcTNuWW84OWJrV0NyNnpFMjJNM3FidnlydHVPVGpvRWZZR2dTcHVvT0NxRmdHdEZfUWNrMFl4U0xlX0U5TlFWbG5NTVJJdU9nMU53ZEVJbGZ4QUlXaGlfdmp6UHZTTkIxbVB2c0xhNXBEQXFGMGJySlNGdlprUVZBdUFwbWpiU1dfYUduVGItM2RHYnhidTlBcTl2V1E?oc=5",
+          "published_unix": 1796752794,
+          "provider": "Business Upturn"
+        },
+        {
+          "symbol": "HSCL",
+          "headline": "Dhampur Bio Organics Signs Joint Venture with Planetary SA for Mycoprotein | EquityBulls",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1LMzhNb0ZBQU9VdTRZOExTUGFpYW9VYm5BSkpxY003ajVzdXU0VklpSXVKS2Jlakx5UGhZ?oc=5",
+          "published_unix": 1796751486,
+          "provider": "Howl.Link"
+        },
+        {
+          "symbol": "HSCL",
+          "headline": "Rudrabhishek Enterprises Ltd secures EPC project worth Rs. 5.02 crore | EquityBulls",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0wRFNwbFF5NXZGY2lkY095ejYtWEVqeFR2MXFqN2xiMnNHV3NXN2ZxRkxQc3ZXYjl4UjYw?oc=5",
+          "published_unix": 1796749897,
+          "provider": "Howl.Link"
+        },
+        {
+          "symbol": "HSCL",
+          "headline": "Himadri Speciality Chemical scores 84 in S&P Global CSA 2026",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON1M5cTk0UFF2Z1QtTFdvbWtMTkRPeThvUUVrYnExMFBHQkRTQ25MUDBHMUVZN2pNeE5abkR3WE1QM0NySWtteXhRNnc5TjRGNHN0RjkyVndpczNwY0ZXZDhhdE00aU5xWU9aZG9lR3lRbHZHY1ZQVFJxcVB0MlM5LUI5LXQ4cE5nUThhYVgwTnhHVFFtZXBFZEdpeUI1S2R1MVhIS0ZRTlU1OE5NWjdReWlEOXg?oc=5",
+          "published_unix": 1796749270,
+          "provider": "scanx.trade"
         },
         {
           "symbol": "FORCEMOT",
@@ -40856,6 +41044,27 @@
         },
         {
           "symbol": "SRF",
+          "headline": "Cleveland Approves $50 Million Midline Employment District",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORmdOYjJCMUJod1poSUVnUXhZM3NsdWtmOG00bWk0eGp3MVZENzZoVDFKeHpPLU1NY1BDVllCbkVIS2ZYSC13ajE4N0dkUmhsZ3hXRUQ0RUhGQVI4NTViVUpJT2NQS09VLWdueGE3ZWIwRmlRaC1Ca3dqckgyb1BUSVVBaVlES05BdUFjOEZ0emNKVHJRRElkREtXRkQwRGpucWFr?oc=5",
+          "published_unix": 1796762160,
+          "provider": "Wisevoter"
+        },
+        {
+          "symbol": "SRF",
+          "headline": "Switzerland Women Lose 22:33 to Romania, Exit Handball Euro Before Main Round",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Zb1NqTklhb2hwVDZKYWV6Mm9ocVhCZmx1MUZiblNmOFlrWFBBenZIZXBTWnNFR2MwbFdmVFU2aUFHTG1xSXA0Q1NocW1HV1E?oc=5",
+          "published_unix": 1796761260,
+          "provider": "\u61c2\u7403\u5e1d"
+        },
+        {
+          "symbol": "SRF",
+          "headline": "Dortmund vs Inter: TV channel, live stream and kick-off time",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOGp6QlVXc3pqY050S0kzMzQzLTZTeUlybVp2MVpabVVhcWVfNmxqVzdDVnZKYVRvRVBSZ3VZYVpWUHlKeXBHVTVzTThId0hNd0VjVnV0T1U4cEhGajdDT3V3ZjJlWEVNellqQ3lYcE1PeDhieFpFQ3kwOG9ZZFVjN0RSSVBUN3FZVjNXbXdaSDdhRXVJWmJ6MlZwWnZVQlgwV1FJQ0tBSEF3eDV4WXE1RjEwaDVxcE0?oc=5",
+          "published_unix": 1796760989,
+          "provider": "Goal.com"
+        },
+        {
+          "symbol": "SRF",
           "headline": "Medals for 1 RIFLES soldiers who stood ready in Kosovo",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU2pEN1hnMTdnYXVRUi1CekFJaDhoU3JHZmtmdjJ4U2w5TUlueThBT2NpdWtTTm53NTZKWW1DaDRtcXNSVklXQXc0VmFQLUhuSG1qbTVuLTBULWxTNEt6NWo5eHhHQ3pNNnhkeWZGQkQ1NTRvWVRsWEU4VEc5bzRsWW1PcUp2UjZtc0pqQQ?oc=5",
           "published_unix": 1796745272,
@@ -40869,25 +41078,39 @@
           "provider": "blue News"
         },
         {
-          "symbol": "SRF",
-          "headline": "RCB Project-SRF Recruitment 2026: Walk-in",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMm1lSjZnYVFxQkxLa0JaV1FLZktDYTRFOHlSUTE4b2dvVmF5aTh3RDBWaElIdklDUlVRZjFKSDM5N09FTnBfYVZ4OXFOTUw5MlBhSmRrN25YZm9Td0VkVlFZV19raFh6RWszQm12NWtBc0g5WEhmbzQ2RzgtdHJ6MkZhck0?oc=5",
-          "published_unix": 1796738461,
-          "provider": "FreeJobAlert.Com"
+          "symbol": "BANKINDIA",
+          "headline": "Central Bank eases Foreign Investment Rules in corporate debt market",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQlZRaWxoXzltUDhYUmlzSlZUSGlHbFNrZEpoWkZWbHBwVzlValRkRHYwYTBpaW9mQXNMTEE5M3p0eTA4NWJBblUza2tCTFQtSDJ4cnhCTllSb1hNU1BZS1FscTFxbk1SUWtJcnROc3FROXV6SldtdVJzb3hsWkRUeFZBTGctU3lCc0t0Q0U4QWdUeHMwTVg3R3pwcw?oc=5",
+          "published_unix": 1796763886,
+          "provider": "News On AIR"
         },
         {
-          "symbol": "SRF",
-          "headline": "Gautschi: Switzerland must beat Romania in Cluj to reach handball Euro main round",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RaFJqcFN2UDJKS3pLcnlMX1l0aUwycmlyZUdXYjZaX2haRTNweDJwbmFCMnNWWElLRXBpYVU1cmZBd3VySUdGUnpfeGFzM00?oc=5",
-          "published_unix": 1796717100,
-          "provider": "\u61c2\u7403\u5e1d"
+          "symbol": "BANKINDIA",
+          "headline": "RBI proposes standardised loan-rate disclosures, brings MSMEs under ambit",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM09oT3E1anpSRVNwdmlnN2tXbVpiU0JoWndhQUY3WU5iR2piNlVzWmFtT1lVTTFMXy1Fa2g0YUFBbFpQOG5ORzZsRHFhLTBVeDQ3by10SjFoSGdJellDSmFzRnRTbS1wNjl3dlFoMVNIZDVJZ1h4dmZ3YTZTblNoZVhBMExwNUlSbC1nbzJXNl9mV085ME9KSVNRS2p2cXNNV1NFX1dDNS1GMUQzcU9CMXlRNVI0OFFMVWx5QzRYZGdBNVA1Z0hpVnJFa3pPalcxTHh3S1Jn0gHbAUFVX3lxTFBQNHhOOFdJUGZwZGplUFdOVGxJamhzYTAtZWx5QmprZ1BJZVBzMVYtVVZPNXB2ZkFxMHlpYmtZMy0wRFN5MkhYU3BQQ2RsNFZLQVpJQ0JnblpPcnRUQ3Z5MEVJWVZ0dHduM2EtT3JlcUxSWGNYUWN2UEU3MW8wbU8yVGFKS2o3QWFuZjkwVml1b05CUW1CNlJHOWVMbjY3Z3kxZEEyNUlqVVNKTnVBYnd3Ujh5Q09vWXBRa2EyOFpkSTFGSkxhdFcxU2VZUmhmbkVNNk9xV3lKYWJOZw?oc=5",
+          "published_unix": 1796746734,
+          "provider": "Business Standard"
         },
         {
-          "symbol": "SRF",
-          "headline": "SRF's Chemicals Margin Erosion and Earnings Moderation Warrant a Cautious Outlook",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd1B4Zm9RVmpmT3hYQ0o3UDA0cEZRZUtZVkFqZUlrbjNHUTJCN0phV250bk00bEV3RkJkbS1mRURNQWR3ZWJjMm1YVThqUFkxUTNUMVdsTkpPTXdjczl3S1dxUDVXMzlKWllET1VEa2g0UWRycTJjRHo0UUJURkZzYmhSUVVrSEo2ZnNubHFJc2VwanplcXlYeHhHc0FBWm5DdDMxZlhtSU5faThILWIyVlEtSElTbEVScWhB?oc=5",
-          "published_unix": 1796715544,
-          "provider": "Kalkine"
+          "symbol": "BANKINDIA",
+          "headline": "NaBFID and Union Bank of India lend \u20b93,166 crore to construct Kakinada Gateway Port",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNa2E3Q25yQW9Fd0VyWjVKVGZEeUFVV2M3NnMyRHk5MFp1ZDR6cVpEdWluWnowbm9NdDVpTXlNOFg4UVRGZUR2ZmRsQ1ZaaFdWSXFZZkVYRC1Nel8wU1RsTTFIWTA4ZlZNX1FGcHJBXzF6bkV0TlBOcWlWUE5sYmRpdHgycVR3R2ZUVGcyWjJGd2hBX0owa25LUUppbFNycHJnUEd0YV9nWXRBTzU0bUhvcTVjSGNieS1MNnlrV3h5WlZocHJTZ21WajlaRTdueFgxYmpCWjBFdDFVT3VBaFNVZE4tOTNDd2RieVHSAe8BQVVfeXFMUG15c244M3dKQjVSRXFNWDRWSEhoNVF3VzF4NjRuVjdzdVZlRFNzeXNGSVRoN3NoQnhGSzNCRVBPazREbFA3MG5OYm9tX3FpYWxnbjRCcGJPelROTXZIbHVsMHl5Tzdrb0lVdG1WTmV4LW01X1V5TW0xcjQ2TTd1WUpSd1JvZDBwSUtycmMzUnp0QU5PTmltbHhJYjBqWXM3REhsc0VsNmpQeWRiMGxUVHBWZEJyb2wtTHR0NjNvVGwzZHJ6RWY3SDgtU2FZR21NeTkxN0wyQ3ZTS3N1RFl2bFJ0SHA2X19Ta0FNZExLQzA?oc=5",
+          "published_unix": 1796739468,
+          "provider": "ET Infra"
+        },
+        {
+          "symbol": "BANKINDIA",
+          "headline": "RBI is bringing home India\u2019s gold reserves but not buying more: What explains the change in strategy?",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZGZVZmdlNVZrVG91cU5GRnEtVHJBekowLTIxWkdPWldWOEl4WXBfVDVFOXFOQnBwZUpDV0JhNUgwSlQwN2RiRlJQamR3c0g1UEhKamZGdVRPOFh6eGZTRU9TemNLRjZudUFhN0F2NlY1bzNrbEFvM1lzSURKRXM5OFhBdUh4b1pYaEtWdW93X3ZRODJOOWhCbjlQYmM2ZkYtcDR6a0c5MWlkel96TjBFR0x4aVpXU3E1SFFuQVI3MUM5a01BcnhWck5Pb1JZTy03QkM2UkVTS1dyZHlzR21UUjBabFhUcXYzSFRRWl9vZlJZcEdCd0x1SDBObTNsSU1fN0kyR0xZZzB0YzJxSTU1dTlR?oc=5",
+          "published_unix": 1796737680,
+          "provider": "The Times of India"
+        },
+        {
+          "symbol": "BANKINDIA",
+          "headline": "Union Bank of India ordered to pay man \u20b92.15 lakh for failing to return property papers after loan closure",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbExjV0gtSmRhUmYxeGlvSlNoeWphM0NMOWREOVMyRjNYcF9rZDhRMGVuRTMtSlRtc2ZZdTFvRGQ0bDd3ZTZNWXZnMXhmUGRqUGVCai14VlROUEdPMzlvN1dzNTNqbWpaT1hZTjBRV0F4RmkyZkhVdUFvVE43WkhVT2txT01Ea3hMVnRTbXhjdjIyRXVpMWp6UXpkTk1KN0VFaTUtRzQzMVlaODdMVjJqWkQxd1BXOTh2b2doamNnWlBDck1fczg5TzA3ZEhuLVR4aHZJNWR3TWI2UndsTWRFcERNXy3SAeoBQVVfeXFMTUhRNFltZjVVbE5nQkszVUp1eEpiS1NNV1JoQlJiSGh4ZUNzZlVXN0pIYnNFeE5VT3gyZHlodEdFUVBRQ0c1dkdJQ3k3TnhlOE1LS3l0R1pDYzZicWZzdmZCRWE0Y1R0em1fSXkybXBvUEp0YTA4Y1JwWERCQWQ4S200OFBWQ0Z4SGYyOFpwUmxZUEpLZ3VVaTlTcXVwRWkyT09lZEg2LUdxLXVVXzhybzh4R0xYUEkxRkkzaWNJT29UVTBWWUhqNldUWEFNaHEydjNCWlgzZThFVTJoSHFjUERKMVJUaFNBSFh3?oc=5",
+          "published_unix": 1796734978,
+          "provider": "Livemint"
         },
         {
           "symbol": "TATAELXSI",
@@ -40925,41 +41148,6 @@
           "provider": "Equitymaster"
         },
         {
-          "symbol": "RRKABEL",
-          "headline": "First Bell: Every stock move that matters, the moment it happens",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qNTJtMEE1Ni1hVGItaURXYlVPdy1GWW1TbFdoY2I5V2pHcWVKbm1Zc2p6UHFBbkVJaEppUVB5RE12Z0xhV2E0TWl1RHk2NzA?oc=5",
-          "published_unix": 1796747072,
-          "provider": "MarketsMojo"
-        },
-        {
-          "symbol": "RRKABEL",
-          "headline": "Laser Power & Infra Ltd (LASERPOWER) Share Price",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSlFTaGgxd29JS1hnbC02QWUyVkV1azhVUTRRZk52Y1h3Z0NRYU41WDhtYTg0M256bHF6QndKQU1VekVKbXN2ZTJlTnFFTVdfejBERXJueXFzQW11MG03OHNkVGY0S0J3MUNVV2xxZmUwc2g0SUltRzdlNXBSb1FhN2ZlWVhPQ3NKci03VFNXTzY?oc=5",
-          "published_unix": 1796730210,
-          "provider": "Business Today"
-        },
-        {
-          "symbol": "RRKABEL",
-          "headline": "Rajya Sabha panel to question SBI, LIC, GIC, New India Assurance on government vacancies",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSDF1QTBVSFM4NGt2SWJwMWQ2Qk5qbTlYdGVST3cxWUdvWGNlTUlCSVdhTWtwSk04alNNa2x2cmVCblVFejByMmtkTHRLUmZZRExYRGdUbjlKNEdnZkY4bGY4c2JpaHJOS2VVM0gxb0QzMHZNYlpwMVdOWEdvbHNmN0FqbURfSVN5MElJWUltY3RRZW5GOHdjSE9VWllEMGRIa1lVVWZ4blZiZlk0QXJib3U4RDhBRDNHS2tOcTh4enY1VF9MZy15UnJB?oc=5",
-          "published_unix": 1796725020,
-          "provider": "Zee Business"
-        },
-        {
-          "symbol": "RRKABEL",
-          "headline": "Delhi Police bust Rs 150 crore investment fraud involving fake US defence projects, 2 held",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTXpEZUdRUFVrM0dOUXQ1OHp2Vi1nT2d5T0dJeUpPb3NqS2JzWFdKTnVSM2tSOG1NcTJHOXdGU2NVNlZlWkdyTVZuUzYzcFM3ZnRFZ0JibDFqeFl5TzZNYzNTZ0YyaFZXemlIYlJ6WkJVMzBtaXp3NDZ4ejZzVXBMMkJxVTlOSXkxb3N1TzhTMDZFVWlQR0NnXzdTVm5Nd2hhbm4tN1lZQmVRR0x6QjNuWHVfbFREMVZXanZlQjgzNzZOc2FFZHFiX1pYM1BOeDI0ZWliOTI3UmN0eGg5dmY3VGt3U0loV05Od19HUFBVUXhub1lNdDZLTHhXbWIzU2tzUGI1VA?oc=5",
-          "published_unix": 1796724780,
-          "provider": "Zee Business"
-        },
-        {
-          "symbol": "RRKABEL",
-          "headline": "Som Distill Yearly results, Financial Summary",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHhHX3RqcFpBNk52TElQU3dab0tNYlhIeFJLLTlJS1FSaW1qMVFhMWY3SDlNbWljdDFJdzdZbjZpTThqanZoX1NhRGwwOENwOGIwTFc4dkNSQmJPWWRFQUxpOVdqYk95U1FGc1J4NE15ZG1peUFZTjZUUGs3ODhqeUZwdUh3R1FjQ3Vsa3RqR2p4VW8wZnZpY0RTUQ?oc=5",
-          "published_unix": 1796724561,
-          "provider": "The Economic Times"
-        },
-        {
           "symbol": "PIIND",
           "headline": "PI Industries major client Kumai raises 2026 guidance; Stock surges to day's high - CNBC TV18",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVHdJdWtmN3U2NUpXY25RNlRsQzNKdFdnN0JZaHF1aWY0a2ZXSTRJV0NSdk1ZMnN2aW8zZklrOE9EaVhqY1Y1Y2t6LVhLRnk2b19jTS1pX0h4RlNaTUJSN21HMFAwUGQ0MzlwME5ndThkRktHWVZuMTBzcEdFcjRCOE9VR0lGcHAwN3BadjJlSU5DR0tZN0g3LVY0WVNQVHU4TnRQUDhJeTlFNS1rNGV1Z1NidjZ2WlEzRlFJ?oc=5",
@@ -40995,11 +41183,39 @@
           "provider": "The Economic Times"
         },
         {
-          "symbol": "CHAMBLFERT",
-          "headline": "Zee Business. . Chemplast Sanmar \u092e\u0947\u0902 \u0924\u0917\u0921\u093c\u0940 \u0924\u0947\u091c\u0940\n\n\u0915\u093f\u0938 \u0916\u092c\u0930 \u0938\u0947 \u0926\u094c\u0921\u093c\u093e Chemplast Sanmar?\n\n\u0915\u092e\u094b\u0921\u093f\u091f\u0940 \u0915\u093e\u0930\u094b\u092c\u093e\u0930 \u0938\u0947 Chemplast \u0915\u093e \u090f\u0917\u094d\u091c\u093f\u091f\n\n\u0938\u094d\u092a\u0947\u0936\u093f\u092f\u0932\u093f\u091f\u0940 \u0915\u0947\u092e\u093f\u0915\u0932 \u092a\u0930 \u092b\u094b\u0915\u0938 \u092c\u0922\u093c\u093e\u090f\u0917\u0940 \u0915\u0902\u092a\u0928\u0940?\n\n\u092c\u093f\u091c\u0928\u0947\u0938 \u0930\u0940\u0938\u094d\u091f\u094d\u0930\u0915\u094d\u091a\u0930\u093f\u0902\u0917 \u092a\u0930 \u0915\u0902\u092a\u0928\u0940 \u0915\u0940 \u0928\u091c\u0930\n\n#ChemplastSanmar #ChemicalStocks #SpecialtyChemicals #BusinessRestructuring #StockRally #StockInAction #StockMarket #ShareMarket #CommodityBusiness #BusinessNews",
-          "link": "https://news.google.com/rss/articles/CBMiggVBVV95cUxOMFQ4NG1mXzNpOVgzQ2k3XzRjam5leXRGUG9sbmRLZWd2UGNQQzA4R2tHRE9ReDRsN1FhVmNGQVN4eFloWnNuZ05nV3dNSUxHMWItNlNXLUo1MkQ4S2QwWHh5S2tyYlNfbnRteFJ6S1hZMTJMNTlNZXhrOVdFRjNkeDVXQVFBamtZcHo1cDcwa29zWXJmc0lvOHNuWFhqSExVS0F2dEdLbE5MS2xrYndkR0JzQTZqaXZ3djZFUWg4RV9WZC1WVXhRcjFrbGtmdkhjXzJhUGxNSnJyMXI3aFpDcGl2YVNHckJqYmtsUnIwWGE1Nlc1N243dGRMSzROeTU3ZEVSSjl0Ulk2RnVsRUhfeWZwMERvQVpRYjFYWTJTbGlNS1RBaEpRdkJKbFQwazVuLXUtQ0pUdkc4c05wSkxKSEJHVmY0SmM3eVYwUExMYXQyYnJKT0tlODFtMXQtSGpEaXZjMXFmVWZvUXJKd1BabVhTSUgwUHUzamJUU25LVVV2cXJzRVJFaFBkdmVfb0ppT1IwSjdYNnlDT2ZxTHpxeHdXc2V0UHB1TzBtZVJsc3R4VnZUSTNqbnRLel9pd095YlpnUXZVS1RjNnljMEN2TFctOF9TcjBCOXdUWGZjaHlWc2xyN2tYMkFIcXVlSF94TzFTUldtODlTWWh2RXEwWWJOSGJmd1RFWmR0VFpDQTJDX0VUZlQxR1o1ZE85V3JKMHNta0Rrd0xrR0tqMEVpNDhLN0tnT0pONVJueWE4cWhXTEcwVjRTZVZETUFHMXJiRkpNQzAtQjFoOUVLSWNIVV9IUTRobmhQSU9NaDBES0wzVkZqaWpvTVVvdEowZjFncmc?oc=5",
-          "published_unix": 1796721496,
-          "provider": "Facebook"
+          "symbol": "STARHEALTH",
+          "headline": "Star Health Insurance Organises Mega Health Camp in Hayathnagar, Hyderabad, Benefiting Nearly 300 People",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRWo5TExDZU9ocDBnU1RXY0RiVzBybjBaVXBldDEyX0lmZXQwNmJpeGtBZXR5R25IWFhWR1FZd0tjclZKYW5mb3pyVmd0UmdhNWQ3Uktqc0FvVnRLUlFuVGxvT3F0SzdnRXY3RlNSNlRBY05DWk1rU0dnVnJSclFZUXU2VnMzXzk4dko3NW1SNEc5TUlRZ0NTaXhXMDhENFU3bEE0Z3E0RnBSaEZtOTlLZmdzcnhpNk1VaVVJbXJGY2d6RzJ0dGxDSjd4RWQybTh3Yk1oUW0tTnVUcGk2OFFSbVZ2Rm9udU9Kczhj?oc=5",
+          "published_unix": 1796737007,
+          "provider": "Telugu Times"
+        },
+        {
+          "symbol": "STARHEALTH",
+          "headline": "Star Health Sets FY30 GWP Target of \u20b936,000 Crore at Capital Markets Day",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYThFc3RuSC03c1BkeThaQ3F2LTBYYjNUclZvcXRFVFR4bHN6bzR4ZmxtQzZRRUc5NlZsa0ZaM1Qwd2t6TzlxRnl0REJLaDU4RG92c2N2c1pVTjVmamhkQU9TanU0aFRfWGFvWHJWUEQzUHJZektKWjZ3eFE1VEhORGhBZ2hzdHlFSnVSMmNrZkJhaWZxS3NUdk1PU2VDUVJHelE?oc=5",
+          "published_unix": 1796709404,
+          "provider": "Multibagg AI"
+        },
+        {
+          "symbol": "STARHEALTH",
+          "headline": "Star Health Share Price Near Yearly High: Valuation View",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWENkQTFrRjYzbHF3c1djOHlEcUxLZjNNNEVfazhHdEs0eW52TFFkYmlTbm9MbWxreFpUanZhYlU0U2dyM3FvdVJyR19yUzJuMlNBR0hzNHM3SXkwczhBY3VSXzlJbVhEMDZXX2UxNDlRbGp0cWRoOFllSV9HUlEyWDdySHV1TzhQS0pnTlBWaVdNdExSeEhaR0FIeU9TM1A2R2ZIeG9VMjloZ1hyNURTVWs1Qmo?oc=5",
+          "published_unix": 1796702640,
+          "provider": "Univest"
+        },
+        {
+          "symbol": "STARHEALTH",
+          "headline": "Today\u2019s Stock Recommendation: December 08, 2026",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZy1LWURDQW1LTHUtNGNSbkVjSnlQMllDQzU3OFdGVnVRVW5NZ3FxeDRUMHBHczFWZmJRbHR6M3RFSHMzVmdFRWdaU3FhVjViZDlvYXR4WWdta0k0WTZxbW9JYXJXZUhhUlZ1WE9qYWIydEt3dHZDNDdNcXhzdVA2dFNJM1hzd2xlQklCcUUtVWNOa0hibDZBbXo1T1BaZU5HZTZHYQ?oc=5",
+          "published_unix": 1796695860,
+          "provider": "TradingView"
+        },
+        {
+          "symbol": "STARHEALTH",
+          "headline": "Stock to buy today: Star Health and Allied Insurance Company (\u20b9604.25) \u2013 BUY",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcXVnb1ZUazVNc3QxUWpmQWdEMlk0ZmttMVp3dEtZWlJvUld1T2lSZmctX1VRV1JMRDBRUFNuSEotYm14YVk1TDNicFFhWDBOVVhqYkdQNFRGT29DbjZGa1RuUEVSV0VGUG1JbmtNSjVjWDVVdnJkY3RxMk4tU3JCTWkxcFJvSzdaMGU2aW1oc0JOakJvaTRTa01hRGwzdHNDejNJZXdEdzU2QWUyY09rTUthbGVkQXFGdmxxb3o2bHZ0VzhUS3c0TnlrQ2pfRWhobXR4bUs5SnNjcWJOa0s3dS1HMGdYNHVhVkpj0gHyAUFVX3lxTFBkVnIxeHFnaDBsMTNDWXJCOWw5aHlYVC1Lb2U4MmMxRXhja1ZzTlROa1RWM2lWVjFKM2ZJRkluRXhuTmtRaUp1WE1lSHRSejNoQ3R1QzhSbUpXMTlpVnFoSl96Y1d2TGtTTV95T1gzd0M4Z1Azc2NtTTk3UjZSYmRWVldDY0NQRndZNFpMZ2N0d1dVVGhTV1hXYW1STV90dnN1WXhxNmU0a092YTRiM2UyTE5nUnI1ODF0Y0FpdVctcXZJblZlTmRLS1V2YWVVNjFUY1pkTzl5SnNMZk1ObDJTYWVCV0tYWWtZVkZwbTluMWF3?oc=5",
+          "published_unix": 1796691600,
+          "provider": "BusinessLine"
         },
         {
           "symbol": "JSWDULUX",
@@ -41017,13 +41233,6 @@
         },
         {
           "symbol": "JSWDULUX",
-          "headline": "JSW Dulux seeks approval for 1:10 equity share split via postal ballot",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc2VDS2JTeHpQWGpBX2V4ZWlGMUtIeUozUDh5YjZZdFVuM1J3QkJvdHg0TzBDY21NNW82MjEweHRKVDd3bkc1S2JOOGkxb25XdFkzMFY1YmFHbGFFb2tUWTFMUWU4RGViX0hLWHBueWU4SGNTUUVZMXJrTVRvdWZoY3FjM0hvVnZQcFNWNGVjRzNkNDNQR255aG1mSWRUNjQtaWo1UFkyekJCcTRZZkJtbDU1UGRXUEZVMUNfUWozMmU?oc=5",
-          "published_unix": 1796698080,
-          "provider": "scanx.trade"
-        },
-        {
-          "symbol": "JSWDULUX",
           "headline": "Asian Paints (India) falls Monday, underperforms market",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGE2dHdwcVEwR1pkajhZNkttMkx1LUhQd3hQdnZDTC1nOGVjZ0NQUkpPbE1FbnczTlhVOU5Pc1F3YnRsUk9lanp0Zm5uQWNXVHNXS0R4M0xtbm5MV0dKZTYtck9xTFYxZnZPOXo3MjVSallyMDRkMkpUMTZaMjFYRkRFZ1I3ZGFmaXBZOWYyOVZOR1NoNzZObWdkazJtS2hLMk43SlZtOHFyal9w?oc=5",
           "published_unix": 1796639520,
@@ -41035,6 +41244,13 @@
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZVVQQ0RoLWN1aW9GR204NnJ1LWpjNTVyX3VIQ1NCMy1MTmYyTTZWdk1kQ2FxcU4xV3FJeWFNWWs4bFNSUkgxVERHdmdJQWNSaHYtVm1pSFNseTh1SEZRaDVjMll2V2lPWDhsX0NpZl8xVDhOUHJCalNMMy1UOUNVay05ZGo?oc=5",
           "published_unix": 1796630160,
           "provider": "Univest"
+        },
+        {
+          "symbol": "JSWDULUX",
+          "headline": "JSW Dulux seeks approval for 1:10 equity share split via postal ballot",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc2VDS2JTeHpQWGpBX2V4ZWlGMUtIeUozUDh5YjZZdFVuM1J3QkJvdHg0TzBDY21NNW82MjEweHRKVDd3bkc1S2JOOGkxb25XdFkzMFY1YmFHbGFFb2tUWTFMUWU4RGViX0hLWHBueWU4SGNTUUVZMXJrTVRvdWZoY3FjM0hvVnZQcFNWNGVjRzNkNDNQR255aG1mSWRUNjQtaWo1UFkyekJCcTRZZkJtbDU1UGRXUEZVMUNfUWozMmU?oc=5",
+          "published_unix": 1796582853,
+          "provider": "scanx.trade"
         },
         {
           "symbol": "CONCOR",
@@ -41073,13 +41289,6 @@
         },
         {
           "symbol": "TECHM",
-          "headline": "IIT Delhi records over 1,270 placement offers for 2026-27 season",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzJ1SzdoS3pIQ3NCSkdoa25KUm9xTkt5LXh0X1U1cTNTYVlKc2t6UGdReHRvMnI3N0Y3WWsxR0ZzNURUc21melo5YXRfam1lZlRNNXBLcmdTcThtU0JGOHVmaDNxWmFaMnRPdlhqR2Z2UjBUVGRwSzdjUEZjOGdlN2RBbVdMLUE4Um5ERUNLSHlQZjAwOExPcUh3WlJvdVVuS2dWVUgzaTF5MmZVODN2LVk3dDVYU2ptYlNpa1dyYnNmamlZWTB2X3NzTmYxNmstZWhPRXREVXlHV3gxcFNVUzZzMDhHQdIBtgFBVV95cUxNVnlqMzllaVplSk9RbVU5SlE5Nkk4akg5U1ctWmJTNXNiV2NEZkdzeDZCbUpwQUFOT19FMWM3Z0lGdERQQXFfeEV3ZElaUW9hX2s1OThNcFQzbzc0REYza2ZHdG54NlMzS0NRSEVwVDYwR0JCSXlhVzVMX3ZlTGxHSXY3ekFVckhhT2s2SFN2R1NhT1NuQnFkU1lzYTZKN25Mbkp0NmFlR3dTN0l5aGZCT05rY193dw?oc=5",
-          "published_unix": 1796750210,
-          "provider": "TechGig"
-        },
-        {
-          "symbol": "TECHM",
           "headline": "Tech Mahindra and Mahindra Racing Extend Formula E Partnership",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ3dqTjM3dl9fc0JXekp1TDJQMk9zX2ZjcVF4bnlWRHJfNWs2b2ZFUGdhTzFzRUtsWHQweXRuSmw5ZGlsem9OME1LRkF5Qy1GNUxtQWg1TjZpLW12OEU2cTNHRE1sMHozM1JNZlhybW5pak5ialhGaXZRMGlUdkZXdWJqbmZFNzVaZVotbERfbVUyVWZPTVpUTXk4S2xaMm5qMWfSAaoBQVVfeXFMT3pTZzEwR1pZYTVLYnpSdFA3VXBMbTB0d0V1NGFaaTB0djh2aGlUZzVxS1Vvdm12ZWRscVVEbzV3SDJOdmxySDcycG9FM1FpbGlJTWhXWF90RzFkVlNMVkJ2Y1Z4MHhVWTFQZFRHSDhPVG9CTHJYelYtZkVkNWtTU0VkMWtSbFc2Ym5NU1pEQVh5aUhXaUZBYk1sZU5feEZnVjRNZ3lnNjRKTEE?oc=5",
           "published_unix": 1796740438,
@@ -41107,11 +41316,11 @@
           "provider": "Yahoo Finance Australia"
         },
         {
-          "symbol": "IGIL",
-          "headline": "IGI Introduces Diamond Trust Center to Strengthen Consumer Confidence in Diamond Buying",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSy1iUzROMmg4c2NsYi1ldnBxTk1VYkdZTzBTX0hmOFBnNmJfTk1VaUE5dUtkQ2lGZkRFM29nZG4tT2tqYTRDeG02RWZoWWx0Vllod18wRWhJVjh2b04tSGplQ2pYZHlzZU5MTm9uR3BIVUtNLURwZE1uV3FSYm5sbFROZlkxR0tYNi1NaWlKVFlQU0RSZWVBWmNxUm43U1RicDlqX25Dd0NULXZSaGx6ZG13SUk2NGh2a2xkSjZDeC1yZXFvSnlpSVd30gHKAUFVX3lxTE5LLWJTNE4yaDhzY2xiLWV2cHFOTVViR1lPMFNfSGY4UGc2Yl9OTVVpQTl1S2RDaUZmREUzb2dkbi1Pa2phNEN4bTZFZmhZbHRWWWh3XzBFaElWOHZvTi1IamVDalhkeXNlTkxOb25HcEhVS00tRHBkTW5XcVJibmxsVE5mWTFHS1g2LU1paUpUWVBTRFJlZUFaY3FSbjdTVGJwOWpfbkN3Q1QtdlJobHpkbXdJSTY0aHZrbGRKNkN4LXJlcW9KeWlJV3c?oc=5",
-          "published_unix": 1796713063,
-          "provider": "TheWire.in"
+          "symbol": "TECHM",
+          "headline": "AI models need to be customised for value: Tech Mahindra CEO Mohit Joshi",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWUtrTHR3YVk5MjNfU3Q3ZkpZRHctcVRsWmJCM2t0V1ZVMVlqVURNMDRSeXZvaWkyVEczRnlmTFZZZWdSTHdKbjVxSmZCcFVhdHlFTFh3dGs5Z0R4bldFd2o5VURsSDUyaUNycmlmaU8xUnVFbWhSaUdpXzVzc05rcEUtZHozZ1B5UmNjSWlmWjFLUGJzUXI4YjNoUE5ic3YtOVhIc1VFOHVnWlhHTFpHRTFuYUZoZno2X0wyYk5WeXZOazRFNmtCajVOZnZhYkRaelNqcjln0gHbAUFVX3lxTE83Sjl5YS1DdEE4OHU3dGZNSVdhaHAxemRqZTgwZ28yX1BmS091NFM5QjI0TjVPbFpNYnZFaHBxUGJtWV8xcmNrN3RvRUxhckkzZmhwUmhaVVpRSkw3cWs4cm8wNEhKNTBPWHhNb3RDODVuZlRCNmR3RnNiNjQzXzN2S3pBaWJMYkI3WTZTT0hneG83dmg3cHkyODV4M3hnTDhhdUFhQ2Z3ZUwxYUwzTFVYRnVKeHM4Q2tXeXl6bGJWazVKd0hhUmtrcm9YSXQyVkl5MlVNUVpCVHFjaw?oc=5",
+          "published_unix": 1796726576,
+          "provider": "Business Standard"
         },
         {
           "symbol": "IGIL",
@@ -41122,6 +41331,13 @@
         },
         {
           "symbol": "IGIL",
+          "headline": "IGI Introduces Diamond Trust Center to Strengthen Consumer Confidence in Diamond Buying",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa1UwNEttRk54Q1hTcUNIZkNrSG1JdHg0VDFUblVvcWJDX3V2cEdod3N4VGVVTTBQQU53S0k5bHFrbXV4eE1aNk1peGNFcG5haFBIOXV0N3hOOGhEU3pOMVctb24wNzBUelZva08xR04yNExPeTlkSUFKbDZjd1l5Y1kyZ0Vsb2VCa0owX1ZGUFNmY25meVdSVFRBNU1tNkF2RlhiZzhJeFJNZXZoaTFzR2F3ZDBKVU9tNzhUV3BLREMydTM4R21QbWcteDlDNnk10gHWAUFVX3lxTE41QWh0cTFha3MtTnFKSWtPRDJCZWtnZEgzTmtjR2h1ZWp3VXVYYTBmWnkyRTZXYWNGVy1xZTN3YUx4aW1OSFdicW80Q21IaUhrNUpkczVVbndYZjU0ZktNbWxXRUJCalJkWThMclVUeWtFZ2lKX09jLUk4ajc4M0pWTFNtaUF5RkpZendHeFFyWnpwUjN5V1A5bWE5aEpCSkNUd3k0VndsbmlZblQ1Tmt5RVFMY3FzQk9VZjdmdjdnX053RVRQZmltckFvRU16cFloY0hMUEE?oc=5",
+          "published_unix": 1796646606,
+          "provider": "ThePrint"
+        },
+        {
+          "symbol": "IGIL",
           "headline": "Weekly Winners! 7 Nifty 500 stocks delivered double-digit returns of up to 24%",
           "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQ2xVdGJ5dTBsNGtsZ2lZWEtaNXFIWGVGTUVlcVBBR25jbk5iYkx6NG1qdjNFVXFKU3ZGbXVuekhnaUVYeG5RNm9fb3lzVm02TGc0aDFQZzlGUzhzcENGbzFaeWo4by0yNkNETEJpM1RLTS13M0MwMXNtb3MwRWgxUm9JWkxDS3ljNS04TnVQaEhqWU0tY25xNk1hUUVpajhNcFZtaEJWSnRiZ1I1V214d1lUeFNDNElOaUFudHNJUHlFWFZrd2VFeG93cWw1ai11R3JyMHgtV1hWV0NHem03ZUwxSkFWZGFWaERwakpSQkMwblZDQlFoX0dZMjhGUQ?oc=5",
           "published_unix": 1796451567,
@@ -41129,17 +41345,24 @@
         },
         {
           "symbol": "IGIL",
-          "headline": "IGI Diamond Trust Center launches in Mumbai",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vQnFhOV9RQXpIN0NVcS1zYkxIb3VEdUpNclN6UzRWTWpFQTVmcGR4a2pGSVBWWG0wel82YUpfVVlfZ0RvaUlJME00bEdVNFpweGZnSXhMaDJOV2J3Nk92a0dRTnhoWVowT3NuNGR2U0pDdzR5NXc?oc=5",
-          "published_unix": 1796448489,
-          "provider": "MediaBrief"
-        },
-        {
-          "symbol": "IGIL",
           "headline": "IGIL Analyst Meet Dec 2026: What Investors Should Know",
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTzkxTXJXZkdZVnU5Z3RXVmNnc215SjhrVVljcGhUZUVXdTB1ZGJxUWl1OWtUUVF0eUlhUGhrOGJySHJic3pSSk9EWkpuRURQWkRtZUFhYjFCc1BOZi10aW43Mm9vc1ZTanB1NWt3NjRMaDJYUjZicE5UQi1DclU3T0lOOWNXWHJrY1ZSWUhfNV9USVJsbnc0RTNZWkl3QnBzS0ZXNWY1X0ROSjFHX1JBTXdobDdQWGdZRU9VQkZKOWh5dnNURm9XYU83cUhaQm9iTXAzZXg0cw?oc=5",
           "published_unix": 1796283960,
           "provider": "Kalkine India"
+        },
+        {
+          "symbol": "HEROMOTOCO",
+          "headline": "Hero Motocorp Xtreme 250r vs Tvs Apache Rtx 300 (2026) - Price, Mileage & Features",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYTBfNmlNdlFSamxHV2xpbTdjY1FSUjM3ZWJIN00waHlHTGM4NzlaTzB3dnFnaThUUklueG9OYjB4Qi1MaEJGamxTV2VFVHFQdjRvMlRNa3BaNTIyMlJVeGYyVXhsMXdYVUxwa0U4VjZuN3VzdmdzdFp5M1ZsYTM1alVIUzhlNEFaTHFidm9XRzlaV2R2?oc=5",
+          "published_unix": 1796769828,
+          "provider": "Autocar India"
+        },
+        {
+          "symbol": "HEROMOTOCO",
+          "headline": "Hero Motocorp Glamour Disc Brake OBD2B vs Honda Bikes Livo (2026) - Price, Mileage & Features",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaTZoeUV6Tk14ekIxeUdoUjFudmFZS0x0TjJ0NkI5c1VYWFVfdDdDeXFfa3gwOWhZcnlfX0g1X2o2YVZYdjNibUxMRDNTWkFEVUU1RUtNaXdCRmlWaHhxMUdPdzhXWXNVWHA0Z0xiSzFGaXdSc0JzZTJ6SlZ3NzJQdUxtSTREdVpqUExUeW5Mdkl6V0xYUUlnYVYxM2hLOHd0OE9B?oc=5",
+          "published_unix": 1796766258,
+          "provider": "Autocar India"
         },
         {
           "symbol": "HEROMOTOCO",
@@ -41161,20 +41384,6 @@
           "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNVkFYbWpBbVRFLU9qbmNvV1RtTF9MZG02M0JacThaNVlZOXlCQ09HYmFFZFQ4SXM3V0VnSFYzT2o1QktGaVZESXpQYzVGakItbnZmZGd4MVRlOXB2UTlaZU8tZFBoQ1lGWmhYZjBocGZEb3EzOFhpNkl2aEFyb1JlWG5OYnRoSHVjLWFrZDJCVFdhQ0FmSW4yMjF2bk1WOXJyWjRpYkU5cGh6T0U4LTNtV05tZE5tTWY0Q2tIemxZcnpBNE4yUDJoc3BHRjFMeVVhcmlWRFZmbXFwbkUzc0QzNkZCOFZHZnVuMkctQUZVV25wbHNKd3Z0NU5NVEtBcmtJNVhBVGd5TTJGTGU4cTE0RVp0UmhGc0U2bnZwbU8tMXc4b0ZIdkRoMEVRRE15SlBSZ1l0dGxEVmFwYzBpdllPNHRCMXQwVS1SZVdUeEhuVl96cFRtaWRNbWZ5Z2E4RU93ZFNTN1ZVeERNSG4yU3g4M0s4SFBPM3d0OFFvMk1JUDRJWWZLUTFjZnJBeFFUMVBXLVBTaF9n0gGbA0FVX3lxTE9qZ09xb1Bvdk42ZER1QjhvVG5EVUM2dTR6Tzg4a0VsVktzYUNEYXJORkNKSFZjQVZSTEVWc09UQ2UwNmF6d2ZZUjZFYnN2QXVnVkFlQWRxWjNtS1ZiUWRTT2RTOVdrSXRhV1c1ZV9wUzlQN29CV0JTdWRsQThURm5YRF80allNTENvbFptZEd2QmF4WGRNTDN6U000UEFKUGxDZF8wUllXUkhXVUYtWkFuRWFhU3RCSGNlWEk5bVB1aGNUR1MwbEZDNHdfVHdvX3dEY2VWamw4WmgxUVFMdzM0clJmY3REcURCekhtazA1NVdtOEhMM01QOFFJNlY1N1VQbEZmUno3ZDF2a2xIaUl3WUZ4WWprVlduZFlkSFE4WERVbUtLSDdULWlSOXV3SGs5aEwwTmJUVVAyVzZOLUpaaVZfSVM3bGJWTHVZRFpyQ2huQ2hsb09aRzRRUDI3UmZxUkJpTlROQWhWdUN4dnlUY2pSNnk5UENKWmZWWUZoejc3VU4zcFhheXhmcVhUNElYMGQxdlFNVDVUTQ?oc=5",
           "published_unix": 1796718600,
           "provider": "The Times of India"
-        },
-        {
-          "symbol": "HEROMOTOCO",
-          "headline": "Top 10 2W Brands Nov 2026 - Hero, Honda, TVS, Bajaj, Yamaha, Suzuki",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV2VoSXg0RWtnQXo3eDhPcjFteWxwVGF1a1NYYzBxaWZGdnc1RlE3b09IUTRaYU5GNnNaRnVGWFpncm5BTURlMmV2OGNKSWt2LWJHbjNrczNTYk5rU08tSGF6ZlkzZW1tUjJuZzRnOWpoazJ0czZMUk5wcFd3N01CX1JmLVp1QW9ZTllQMdIBjAFBVV95cUxPV2VoSXg0RWtnQXo3eDhPcjFteWxwVGF1a1NYYzBxaWZGdnc1RlE3b09IUTRaYU5GNnNaRnVGWFpncm5BTURlMmV2OGNKSWt2LWJHbjNrczNTYk5rU08tSGF6ZlkzZW1tUjJuZzRnOWpoazJ0czZMUk5wcFd3N01CX1JmLVp1QW9ZTllQMQ?oc=5",
-          "published_unix": 1796711179,
-          "provider": "Gaadiwaadi.com"
-        },
-        {
-          "symbol": "HEROMOTOCO",
-          "headline": "2W Retail Sales Nov 2026 - Hero, Honda, TVS, Bajaj, RE, Suzuki, Yamaha, Ather, Ampere, Ola, Jawa, River",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcmlvQjdUM3Z3MWc4RVNoT2EwblNPc1FKMF9ScGdxbU41clJrZW5fMzJGWHg5THJlUXhVTDI3QkllWXBkMjZxb19wR0pZWUxxdHBEYVpJdnVDSWJoTnRmRnF1bjNHV3EydC1pakM0dV9mS25sSlo0dFpuZ3gwUUNyc3lXQmo5NjZHYlBLOENYbGNxZnhrcS1HVjdzYVc4MUZOUF8w0gGjAUFVX3lxTE5yaW9CN1QzdncxZzhFU2hPYTBuU09zUUowX1JwZ3FtTjVyUmtlbl8zMkZYeDlMcmVReFVMMjdCSWVZcGQyNnFvX3BHSllZTHF0cERhWkl2dUNJYmhOdGZGcXVuM0dXcTJ0LWlqQzR1X2ZLbmxKWjR0Wm5neDBRQ3JzeVdCajk2NkdiUEs4Q1hsY3FmeGtxLUdWN3NhVzgxRk5QXzA?oc=5",
-          "published_unix": 1796710311,
-          "provider": "RushLane"
         },
         {
           "symbol": "CHOLAFIN",
@@ -41206,10 +41415,10 @@
         },
         {
           "symbol": "CHOLAFIN",
-          "headline": "4 Holding Companies with Strong Revenue Growth",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNmRwY3NNcVFjTEt0SlpBV0d6QzUwM0tGZUFPWW9nMFlTUFo1Y1JZVjJYbWdlLVQ0UEJYTkpDVV9ZODYzZkcxQjVyTzhWUWZpdndrcUlmRk9rTWdVVTZWLW1XY2lhMk1lRm1PTGQ0YUxpSlJTRUdadW9IdFFDV1B2LUYzVFVWQ1pjWHZ0eTRRczJULVp2OUtwVURiSmdkQmQxN3Axb3Fuakd1Ry1nUXFZ0gG2AUFVX3lxTFBqcHluYUxpR2ViR0tPQ3JsMzdsTWpNRmtyR25VT3VLNDEtQU5tdkczQ2c5UFllOTF5VjRDaU1MVHVYeFpKSklIbVFKMW1Jdkd0VFJjblBxblIyTk95NDktSmdlSGhWSWw3c1g2SkI4dElIRzRVal9VMXdiU2lIaFNoc3VtUWN0SDB0SDNkY0h3VTlOY2JoUjZEcFBvV25TdVllTS1ObVNnVGNnc1UxVkFOQkZHNXFB?oc=5",
-          "published_unix": 1796342400,
-          "provider": "The Financial Express"
+          "headline": "Sundaram Finance Limited (SUNDARMFIN.NS) Seasonal returns chart",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nUGFVR201NFY1eVYxWkhnc0p1a2o1cC1ndFB1ZGE2OFJEUExtV29HWHRROGllQVZHX3RpTUROUjR2NE9TQlNMdjlzTTV2cDE3bEdXbklkNW5jWW9iRExnNllpYU1uQW5xZmp5SzRB?oc=5",
+          "published_unix": 1796427873,
+          "provider": "Yahoo Finance UK"
         },
         {
           "symbol": "BAJAJFINSV",
@@ -41228,7 +41437,7 @@
         {
           "symbol": "BAJAJFINSV",
           "headline": "Sachin Bansals Navi Raises $100 Million In Series B Funding Led By Elevation Capital, Prosus",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQN3FEOFdQc2VPbGd6UFJveTdVSENpelB3MnllTnEwWXI5Y0w3NzBIcmNhWVZOQnNyQXhINDR3QjhEX25heDl1OFBRV0QyMjlMTEd2b3VWOU4wSzRVSWNnbjI0RzRMUmREOFZqVlgwTmVsc3FpcW1YWExETncwbHpqSWJFZkpTa1FVS3RadG93dUQyY29nUW9vOEhrNnE4RlJ2VUptNXpoRDFSZTNyMWd5cUdnb2V3U1owYmVfeXRjYjg4VzZveDV0Y1M1aTJaaFVX0gHQAUFVX3lxTFA3cUQ4V1BzZU9sZ3pQUm95N1VIQ2l6UHcyeWVOcTBZcjljTDc3MEhyY2FZVk5Cc3JBeEg0NHdCOERfbmF4OXU4UFFXRDIyOUxMR3ZvdVY5TjBLNFVJY2duMjRHNExSZEQ4VmpWWDBOZWxzcWlxbVhYTEROdzBsempJYkVmSlNrUVVLdFp0b3d1RDJjb2dRb284SGs2cThGUnZVSm01emhEMVJlM3IxZ3lxR2dvZXdTWjBiZV95dGNiODhXNm94NXRjUzVpMlpoVVc?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV3FrVWZmaXJCSXVORmtEaEt5d2JWMzRPT3VGRFY5OXVFTXBkUXdKVDNta1hYNXJ4RlBOSHJ2cXp2dW1qNTZ3cU93Z1NLZTRFX0x0LTlsdC0xV1B5ejBQQnNrekRsZm1pbFhEN3BRQXRwLVVFUUN5dW5VOFRaY3ZmWHRZMDdPNlBMaWpud1czTlhGbnRFTWZoZFJUMlBROVVYSjlXRFdUYm1PdjVlWjhzZWNNWXk0RzdtVlY0UEs4VTRTN193YUpmS3ZMa9IB0AFBVV95cUxQN3FEOFdQc2VPbGd6UFJveTdVSENpelB3MnllTnEwWXI5Y0w3NzBIcmNhWVZOQnNyQXhINDR3QjhEX25heDl1OFBRV0QyMjlMTEd2b3VWOU4wSzRVSWNnbjI0RzRMUmREOFZqVlgwTmVsc3FpcW1YWExETncwbHpqSWJFZkpTa1FVS3RadG93dUQyY29nUW9vOEhrNnE4RlJ2VUptNXpoRDFSZTNyMWd5cUdnb2V3U1owYmVfeXRjYjg4VzZveDV0Y1M1aTJaaFVX?oc=5",
           "published_unix": 1796732520,
           "provider": "Free Press Journal"
         },
@@ -179291,7 +179500,7 @@
       "last_price_time_unix": 1796724600,
       "daily_change_pct": 1.7,
       "screening_close": 31250.0,
-      "pe_trailing": 117.6,
+      "pe_trailing": 117.59,
       "pe_forward": 63.2,
       "price_to_book": 24.61,
       "ev_to_ebitda": 82.93,
@@ -184760,7 +184969,7 @@
       "last_price_time_unix": 1796724004,
       "daily_change_pct": -0.03,
       "screening_close": 183.01,
-      "pe_trailing": 21.76,
+      "pe_trailing": 21.7,
       "pe_forward": 17.02,
       "price_to_book": 3.31,
       "ev_to_ebitda": 14.24,
@@ -207038,7 +207247,7 @@
       "daily_change_pct": 0.58,
       "screening_close": 260.65,
       "pe_trailing": null,
-      "pe_forward": 6.98,
+      "pe_forward": 7.03,
       "price_to_book": 0.92,
       "ev_to_ebitda": 9.03,
       "market_cap": 965510168576,
@@ -220758,14 +220967,6 @@
           "details": "Capri Global Capital Limited has informed the Exchange about Investor Presentation",
           "announced_at": "08-Dec-2026 21:51:45",
           "attachment_url": "https://nsearchives.nseindia.in/corporate/CGCL_08122026215123_CGCLIntimation_Dec_CorporatePresentation.pdf"
-        },
-        {
-          "symbol": "HOMEFIRST",
-          "company": "Home First Finance Company India Limited",
-          "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "details": "Home First Finance Company India Limited has informed the Exchange about Outcome of the Conferece",
-          "announced_at": "08-Dec-2026 21:18:18",
-          "attachment_url": "https://nsearchives.nseindia.in/corporate/HOMEFIRST_08122026211808_Investor_meet_Outcome_081202026.pdf"
         }
       ],
       "source": "nseindia.com official corporate-announcements API \u2014 latest market-wide batch, filtered to this project's universe"
@@ -223949,7 +224150,7 @@
     }
   },
   "global_markets": {
-    "as_of_ist": "2026-12-09T00:17:14.756600+05:30",
+    "as_of_ist": "2026-12-09T05:42:28.582771+05:30",
     "regional_indices": {
       "India": {
         "name": "NIFTY 50",
@@ -223966,12 +224167,12 @@
         "name": "S&P 500",
         "ticker": "^GSPC",
         "available": true,
-        "last": 7248.0498046875,
+        "last": 7257.080078125,
         "last_date": "2026-12-08",
-        "1d_change_pct": 0.35319659686250393,
-        "ret_1w_pct": -2.1089433903186072,
-        "ret_1m_pct": -1.746136716449087,
-        "ret_6m_pct": -1.8763593711443205
+        "1d_change_pct": 0.4782256501963733,
+        "ret_1w_pct": -1.9869818927997107,
+        "ret_1m_pct": -1.6237232016899306,
+        "ret_6m_pct": -1.7541080995003955
       },
       "China": {
         "name": "Hang Seng",
@@ -223988,86 +224189,86 @@
         "name": "Nikkei 225",
         "ticker": "^N225",
         "available": true,
-        "last": 59623.359375,
-        "last_date": "2026-12-07",
-        "1d_change_pct": -0.5361123342068175,
-        "ret_1w_pct": -0.7447728303708545,
-        "ret_1m_pct": -2.3814490997728144,
-        "ret_6m_pct": -10.655523430566415
+        "last": 59587.80859375,
+        "last_date": "2026-12-09",
+        "1d_change_pct": -0.05962559242327359,
+        "ret_1w_pct": -1.272524451013124,
+        "ret_1m_pct": 3.748668411263556,
+        "ret_6m_pct": -12.88603711073063
       },
       "Germany": {
         "name": "DAX",
         "ticker": "^GDAXI",
         "available": true,
-        "last": 25758.990234375,
-        "last_date": "2026-12-08",
-        "1d_change_pct": -0.15647342260799446,
-        "ret_1w_pct": 0.7832505712547233,
-        "ret_1m_pct": -1.9347300922959554,
-        "ret_6m_pct": 3.4746530466313708
+        "last": 25799.359375,
+        "last_date": "2026-12-07",
+        "1d_change_pct": -0.45410802040464215,
+        "ret_1w_pct": 1.6776427098577518,
+        "ret_1m_pct": -0.08133116853645816,
+        "ret_6m_pct": 4.725164933386838
       },
       "Australia": {
         "name": "ASX 200",
         "ticker": "^AXJO",
         "available": true,
-        "last": 9135.7998046875,
-        "last_date": "2026-12-08",
-        "1d_change_pct": -0.06890982330841622,
-        "ret_1w_pct": 1.529190353496257,
-        "ret_1m_pct": 1.1750070000117852,
-        "ret_6m_pct": 2.4882185852310945
+        "last": 9111.2998046875,
+        "last_date": "2026-12-09",
+        "1d_change_pct": -0.3369007777591415,
+        "ret_1w_pct": 1.2569136818484816,
+        "ret_1m_pct": 0.9036801622423818,
+        "ret_6m_pct": 2.2133700323928585
       }
     },
     "commodities_fx": {
       "Gold": {
         "ticker": "GC=F",
         "available": true,
-        "last": 3792.60009765625,
+        "last": 3777.39990234375,
         "last_date": "2026-12-08",
-        "1d_change_pct": 0.20608879537877822,
-        "ret_1w_pct": 4.54558394310165,
-        "ret_1m_pct": -6.927772741733618,
-        "ret_6m_pct": -11.520152480814883
+        "1d_change_pct": -0.19552278558720992,
+        "ret_1w_pct": 4.126580290178539,
+        "ret_1m_pct": -7.300792832454306,
+        "ret_6m_pct": -11.874766974534623
       },
       "Brent Crude Oil": {
         "ticker": "BZ=F",
         "available": true,
-        "last": 90.2699966430664,
+        "last": 90.63999938964844,
         "last_date": "2026-12-08",
-        "1d_change_pct": 0.4227358504818701,
-        "ret_1w_pct": -4.768439950210535,
-        "ret_1m_pct": -8.187553983669904,
-        "ret_6m_pct": -1.2903229574120378
+        "1d_change_pct": 0.8343531038964125,
+        "ret_1w_pct": -4.378100523046946,
+        "ret_1m_pct": -7.811228975807327,
+        "ret_6m_pct": -0.8857272669480554
       },
       "USD/INR": {
         "ticker": "INR=X",
         "available": true,
-        "last": 92.5250015258789,
+        "last": 92.72730255126953,
         "last_date": "2026-12-08",
-        "1d_change_pct": -0.48185822651062304,
-        "ret_1w_pct": 0.27712267368682486,
-        "ret_1m_pct": -1.4674699997253793,
-        "ret_6m_pct": -2.71820894368231
+        "1d_change_pct": -0.2642670695938043,
+        "ret_1w_pct": 0.4963733022256944,
+        "ret_1m_pct": -1.2520338308557921,
+        "ret_6m_pct": -2.5055074494053864
       },
       "Silver": {
         "ticker": "SI=F",
         "available": true,
-        "last": 45.275001525878906,
+        "last": 45.02000045776367,
         "last_date": "2026-12-08",
-        "1d_change_pct": 1.4361309119625743,
-        "ret_1w_pct": 5.787656364215077,
-        "ret_1m_pct": -12.601586203554882,
-        "ret_6m_pct": -30.446738109852546
+        "1d_change_pct": 0.8648151558881656,
+        "ret_1w_pct": 5.191831638491706,
+        "ret_1m_pct": -13.09383773571512,
+        "ret_6m_pct": -30.838480914383393
       },
       "Copper": {
         "ticker": "HG=F",
         "available": true,
-        "last": 5.570499897003174,
+        "last": 5.563499927520752,
         "last_date": "2026-12-08",
-        "1d_change_pct": 1.8559158325285763,
-        "ret_1w_pct": 1.2082069008834573,
-        "ret_1m_pct": -10.413316900932667,
-        "ret_6m_pct": -11.614437139203925
+        "1d_change_pct": 1.7279222384859017,
+        "ret_1w_pct": 1.081027227106257,
+        "ret_1m_pct": -10.5258928024352,
+        "ret_6m_pct": -11.725503695913686
       }
     },
     "source": "yfinance \u2014 same provider as the Nifty 500 universe. 1D/1W/1M/6M are approximated as 1/5/21/126-session returns (trading-session counts, not calendar days) on each instrument's own close series."
